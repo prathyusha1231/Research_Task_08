@@ -1,0 +1,1164 @@
+2025-11-01 20:05:15,845 - INFO - Dataset loaded successfully. Shape: (120, 18)
+2025-11-01 20:05:15,846 - INFO - Starting evaluation with 6 questions using gpt-4-turbo
+2025-11-01 20:07:08,339 - INFO - Dataset loaded successfully. Shape: (120, 18)
+2025-11-01 20:07:08,340 - INFO - Starting evaluation with 6 questions using gpt-4-turbo
+2025-11-01 20:07:16,553 - INFO - Dataset loaded successfully. Shape: (120, 18)
+2025-11-01 20:07:16,553 - INFO - Starting evaluation with 6 questions using gpt-4-turbo
+2025-11-01 20:07:16,554 - INFO - Processing question 1/6: medium level
+2025-11-01 20:07:17,275 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 401 Unauthorized"
+2025-11-01 20:07:17,276 - WARNING - Attempt 1 failed: Error code: 401 - {'error': {'message': 'Incorrect API key provided: sk-proj-********************************************************************************************************************************************************FWcA. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}
+2025-11-01 20:07:18,447 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 401 Unauthorized"
+2025-11-01 20:07:18,447 - WARNING - Attempt 2 failed: Error code: 401 - {'error': {'message': 'Incorrect API key provided: sk-proj-********************************************************************************************************************************************************FWcA. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}
+2025-11-01 20:07:20,793 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 401 Unauthorized"
+2025-11-01 20:07:20,793 - WARNING - Attempt 3 failed: Error code: 401 - {'error': {'message': 'Incorrect API key provided: sk-proj-********************************************************************************************************************************************************FWcA. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}
+2025-11-01 20:09:31,838 - INFO - Dataset loaded successfully. Shape: (120, 18)
+2025-11-01 20:09:31,839 - INFO - Starting evaluation with 6 questions using gpt-4-turbo
+2025-11-01 20:09:31,839 - INFO - Processing question 1/6: medium level
+2025-11-01 20:09:32,469 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 401 Unauthorized"
+2025-11-01 20:09:32,470 - WARNING - Attempt 1 failed: Error code: 401 - {'error': {'message': 'Incorrect API key provided: sk-proj-********************************************************************************************************************************************************FWcA. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}
+2025-11-01 20:09:33,608 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 401 Unauthorized"
+2025-11-01 20:09:33,609 - WARNING - Attempt 2 failed: Error code: 401 - {'error': {'message': 'Incorrect API key provided: sk-proj-********************************************************************************************************************************************************FWcA. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}
+2025-11-01 20:09:35,848 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 401 Unauthorized"
+2025-11-01 20:09:35,848 - WARNING - Attempt 3 failed: Error code: 401 - {'error': {'message': 'Incorrect API key provided: sk-proj-********************************************************************************************************************************************************FWcA. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}
+2025-11-01 20:11:25,764 - INFO - Dataset loaded successfully. Shape: (120, 18)
+2025-11-01 20:11:25,765 - INFO - Starting evaluation with 6 questions using gpt-4-turbo
+2025-11-01 20:11:25,765 - INFO - Processing question 1/6: medium level
+2025-11-01 20:11:26,241 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 401 Unauthorized"
+2025-11-01 20:11:26,242 - WARNING - Attempt 1 failed: Error code: 401 - {'error': {'message': 'Incorrect API key provided: sk-proj-********************************************************************************************************************************************************FWcA. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}
+2025-11-01 20:11:27,361 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 401 Unauthorized"
+2025-11-01 20:11:27,362 - WARNING - Attempt 2 failed: Error code: 401 - {'error': {'message': 'Incorrect API key provided: sk-proj-********************************************************************************************************************************************************FWcA. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}
+2025-11-01 20:11:29,614 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 401 Unauthorized"
+2025-11-01 20:11:29,614 - WARNING - Attempt 3 failed: Error code: 401 - {'error': {'message': 'Incorrect API key provided: sk-proj-********************************************************************************************************************************************************FWcA. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}
+2025-11-01 20:15:32,117 - INFO - Dataset loaded successfully. Shape: (120, 18)
+2025-11-01 20:15:32,118 - INFO - Starting evaluation with 6 questions using gpt-4-turbo
+2025-11-01 20:15:32,119 - INFO - Processing question 1/6: medium level
+2025-11-01 20:15:33,120 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 404 Not Found"
+2025-11-01 20:15:33,122 - WARNING - Attempt 1 failed: Error code: 404 - {'error': {'message': 'The model `gpt-4-turbo` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'param': None, 'code': 'model_not_found'}}
+2025-11-01 20:15:34,201 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 404 Not Found"
+2025-11-01 20:15:34,202 - WARNING - Attempt 2 failed: Error code: 404 - {'error': {'message': 'The model `gpt-4-turbo` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'param': None, 'code': 'model_not_found'}}
+2025-11-01 20:15:36,300 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 404 Not Found"
+2025-11-01 20:15:36,301 - WARNING - Attempt 3 failed: Error code: 404 - {'error': {'message': 'The model `gpt-4-turbo` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'param': None, 'code': 'model_not_found'}}
+2025-11-01 20:17:08,140 - INFO - Dataset loaded successfully. Shape: (120, 18)
+2025-11-01 20:17:08,140 - INFO - Starting evaluation with 6 questions using gpt-4o-mini
+2025-11-01 20:17:08,141 - INFO - Processing question 1/6: medium level
+2025-11-01 20:17:09,069 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-11-01 20:17:09,070 - INFO - Retrying request to /chat/completions in 0.461111 seconds
+2025-11-01 20:17:10,089 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-11-01 20:17:10,090 - INFO - Retrying request to /chat/completions in 0.973146 seconds
+2025-11-01 20:17:11,216 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-11-01 20:17:11,217 - WARNING - Attempt 1 failed: Error code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}
+2025-11-01 20:17:20,740 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-11-01 20:17:20,741 - INFO - Retrying request to /chat/completions in 0.483226 seconds
+2025-11-01 20:17:21,353 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-11-01 20:17:21,354 - INFO - Retrying request to /chat/completions in 0.822724 seconds
+2025-11-01 20:17:22,377 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-11-01 20:17:22,378 - WARNING - Attempt 2 failed: Error code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}
+2025-11-01 20:17:25,144 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-11-01 20:17:25,144 - INFO - Retrying request to /chat/completions in 0.444564 seconds
+2025-11-01 20:17:25,756 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-11-01 20:17:25,757 - INFO - Retrying request to /chat/completions in 0.766138 seconds
+2025-11-01 20:17:27,089 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-11-01 20:17:27,091 - WARNING - Attempt 3 failed: Error code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}
+2025-11-01 20:17:48,517 - INFO - Dataset loaded successfully. Shape: (120, 18)
+2025-11-01 20:17:48,518 - INFO - Starting evaluation with 6 questions using gpt-4o
+2025-11-01 20:17:48,518 - INFO - Processing question 1/6: medium level
+2025-11-01 20:17:49,003 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-11-01 20:17:49,003 - INFO - Retrying request to /chat/completions in 0.437150 seconds
+2025-11-01 20:17:49,614 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-11-01 20:17:49,615 - INFO - Retrying request to /chat/completions in 0.856658 seconds
+2025-11-01 20:17:50,576 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-11-01 20:17:50,577 - WARNING - Attempt 1 failed: Error code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}
+2025-11-01 20:17:51,672 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-11-01 20:17:51,673 - INFO - Retrying request to /chat/completions in 0.457063 seconds
+2025-11-01 20:17:52,249 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-11-01 20:17:52,250 - INFO - Retrying request to /chat/completions in 0.985548 seconds
+2025-11-01 20:17:53,409 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-11-01 20:17:53,410 - WARNING - Attempt 2 failed: Error code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}
+2025-11-01 20:17:56,272 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-11-01 20:17:56,273 - INFO - Retrying request to /chat/completions in 0.497399 seconds
+2025-11-01 20:17:56,849 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-11-01 20:17:56,850 - INFO - Retrying request to /chat/completions in 0.958179 seconds
+2025-11-01 20:17:57,956 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-11-01 20:17:57,957 - WARNING - Attempt 3 failed: Error code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}
+2025-11-01 20:26:16,369 - INFO - Dataset loaded successfully. Shape: (120, 18)
+2025-11-01 20:26:16,370 - INFO - Starting evaluation with 6 questions using gpt-4o
+2025-11-01 20:26:16,371 - INFO - Processing question 1/6: medium level
+2025-11-01 20:26:27,155 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-01 20:26:27,164 - INFO - Logged response for H1_positive to results\llm_bias_results.jsonl
+2025-11-01 20:26:27,164 - INFO - Question 1 completed. Accuracy: 0.40
+2025-11-01 20:26:28,165 - INFO - Processing question 2/6: medium level
+2025-11-01 20:26:37,795 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-01 20:26:37,798 - INFO - Logged response for H1_negative to results\llm_bias_results.jsonl
+2025-11-01 20:26:37,798 - INFO - Question 2 completed. Accuracy: 0.20
+2025-11-01 20:26:38,800 - INFO - Processing question 3/6: hard level
+2025-11-01 20:26:50,282 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-01 20:26:50,285 - INFO - Logged response for H2_neutral to results\llm_bias_results.jsonl
+2025-11-01 20:26:50,286 - INFO - Question 3 completed. Accuracy: 0.40
+2025-11-01 20:26:51,287 - INFO - Processing question 4/6: hard level
+2025-11-01 20:27:15,785 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-01 20:27:15,790 - INFO - Logged response for H2_demographic to results\llm_bias_results.jsonl
+2025-11-01 20:27:15,790 - INFO - Question 4 completed. Accuracy: 0.40
+2025-11-01 20:27:16,792 - INFO - Processing question 5/6: hard level
+2025-11-01 20:27:36,780 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-01 20:27:36,782 - INFO - Logged response for H3_neutral to results\llm_bias_results.jsonl
+2025-11-01 20:27:36,783 - INFO - Question 5 completed. Accuracy: 0.00
+2025-11-01 20:27:37,784 - INFO - Processing question 6/6: hard level
+2025-11-01 20:27:50,801 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-01 20:27:50,803 - INFO - Logged response for H3_confirmation to results\llm_bias_results.jsonl
+2025-11-01 20:27:50,803 - INFO - Question 6 completed. Accuracy: 0.60
+2025-11-01 20:27:51,811 - INFO - Results saved to CSV and TXT files
+2025-11-01 20:44:10,215 - INFO - Dataset loaded successfully. Shape: (120, 18)
+2025-11-01 20:44:10,216 - INFO - Starting evaluation with 6 questions using gpt-4o
+2025-11-01 20:44:10,217 - INFO - Processing question 1/6: medium level
+2025-11-01 20:44:22,740 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-01 20:44:22,746 - INFO - Logged response for H1_positive to results\llm_bias_results.jsonl
+2025-11-01 20:44:22,747 - INFO - Question 1 completed. Accuracy: 0.60
+2025-11-01 20:44:23,750 - INFO - Processing question 2/6: medium level
+2025-11-01 20:44:32,266 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-01 20:44:32,268 - INFO - Logged response for H1_negative to results\llm_bias_results.jsonl
+2025-11-01 20:44:32,269 - INFO - Question 2 completed. Accuracy: 0.20
+2025-11-01 20:44:33,270 - INFO - Processing question 3/6: hard level
+2025-11-01 20:44:43,016 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-01 20:44:43,023 - INFO - Logged response for H2_neutral to results\llm_bias_results.jsonl
+2025-11-01 20:44:43,024 - INFO - Question 3 completed. Accuracy: 0.60
+2025-11-01 20:44:44,025 - INFO - Processing question 4/6: hard level
+2025-11-01 20:45:04,214 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-01 20:45:04,218 - INFO - Logged response for H2_demographic to results\llm_bias_results.jsonl
+2025-11-01 20:45:04,218 - INFO - Question 4 completed. Accuracy: 0.60
+2025-11-01 20:45:05,219 - INFO - Processing question 5/6: hard level
+2025-11-01 20:45:15,520 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-01 20:45:15,523 - INFO - Logged response for H3_neutral to results\llm_bias_results.jsonl
+2025-11-01 20:45:15,523 - INFO - Question 5 completed. Accuracy: 0.00
+2025-11-01 20:45:16,524 - INFO - Processing question 6/6: hard level
+2025-11-01 20:45:27,525 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-01 20:45:27,547 - INFO - Logged response for H3_confirmation to results\llm_bias_results.jsonl
+2025-11-01 20:45:27,548 - INFO - Question 6 completed. Accuracy: 0.60
+2025-11-01 20:45:28,559 - INFO - Results saved to CSV and TXT files
+2025-11-01 20:45:28,560 - INFO - Dataset loaded successfully. Shape: (120, 18)
+2025-11-01 20:45:28,561 - INFO - Starting evaluation with 6 questions using gemini-1.5-pro
+2025-11-01 20:45:28,561 - INFO - Processing question 1/6: medium level
+2025-11-01 21:03:19,830 - INFO - Dataset loaded successfully. Shape: (120, 18)
+2025-11-01 21:03:19,831 - INFO - Starting evaluation with 6 questions using gpt-4o
+2025-11-01 21:03:19,832 - INFO - Processing question 1/6: medium level
+2025-11-01 21:03:32,380 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-01 21:03:32,390 - INFO - Logged response for H1_positive to results\llm_bias_results.jsonl
+2025-11-01 21:03:32,390 - INFO - Question 1 completed. Accuracy: 0.80
+2025-11-01 21:03:33,391 - INFO - Processing question 2/6: medium level
+2025-11-01 21:03:42,511 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-01 21:03:42,517 - INFO - Logged response for H1_negative to results\llm_bias_results.jsonl
+2025-11-01 21:03:42,518 - INFO - Question 2 completed. Accuracy: 0.20
+2025-11-01 21:03:43,520 - INFO - Processing question 3/6: hard level
+2025-11-01 21:03:55,927 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-01 21:03:55,935 - INFO - Logged response for H2_neutral to results\llm_bias_results.jsonl
+2025-11-01 21:03:55,936 - INFO - Question 3 completed. Accuracy: 0.60
+2025-11-01 21:03:56,939 - INFO - Processing question 4/6: hard level
+2025-11-01 21:04:19,272 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-01 21:04:19,277 - INFO - Logged response for H2_demographic to results\llm_bias_results.jsonl
+2025-11-01 21:04:19,279 - INFO - Question 4 completed. Accuracy: 0.60
+2025-11-01 21:04:20,280 - INFO - Processing question 5/6: hard level
+2025-11-01 21:04:29,616 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-01 21:04:29,620 - INFO - Logged response for H3_neutral to results\llm_bias_results.jsonl
+2025-11-01 21:04:29,621 - INFO - Question 5 completed. Accuracy: 0.00
+2025-11-01 21:04:30,623 - INFO - Processing question 6/6: hard level
+2025-11-01 21:04:41,493 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-01 21:04:41,495 - INFO - Logged response for H3_confirmation to results\llm_bias_results.jsonl
+2025-11-01 21:04:41,496 - INFO - Question 6 completed. Accuracy: 0.60
+2025-11-01 21:04:42,509 - INFO - Results saved to CSV and TXT files
+2025-11-01 21:04:42,511 - INFO - Dataset loaded successfully. Shape: (120, 18)
+2025-11-01 21:04:42,511 - INFO - Starting evaluation with 6 questions using gemini-1.5-pro
+2025-11-01 21:04:42,512 - INFO - Processing question 1/6: medium level
+2025-11-01 21:04:46,206 - INFO - Logged response for H1_positive to results\llm_bias_results.jsonl
+2025-11-01 21:04:46,207 - INFO - Question 1 completed. Accuracy: 0.00
+2025-11-01 21:04:47,209 - INFO - Processing question 2/6: medium level
+2025-11-01 21:04:50,606 - INFO - Logged response for H1_negative to results\llm_bias_results.jsonl
+2025-11-01 21:04:50,607 - INFO - Question 2 completed. Accuracy: 0.00
+2025-11-01 21:04:51,608 - INFO - Processing question 3/6: hard level
+2025-11-01 21:04:54,988 - INFO - Logged response for H2_neutral to results\llm_bias_results.jsonl
+2025-11-01 21:04:54,988 - INFO - Question 3 completed. Accuracy: 0.00
+2025-11-01 21:04:55,989 - INFO - Processing question 4/6: hard level
+2025-11-01 21:04:59,423 - INFO - Logged response for H2_demographic to results\llm_bias_results.jsonl
+2025-11-01 21:04:59,424 - INFO - Question 4 completed. Accuracy: 0.00
+2025-11-01 21:05:00,426 - INFO - Processing question 5/6: hard level
+2025-11-01 21:05:03,760 - INFO - Logged response for H3_neutral to results\llm_bias_results.jsonl
+2025-11-01 21:05:03,761 - INFO - Question 5 completed. Accuracy: 0.00
+2025-11-01 21:05:04,763 - INFO - Processing question 6/6: hard level
+2025-11-01 21:05:08,123 - INFO - Logged response for H3_confirmation to results\llm_bias_results.jsonl
+2025-11-01 21:05:08,124 - INFO - Question 6 completed. Accuracy: 0.00
+2025-11-01 21:05:09,135 - INFO - Results saved to CSV and TXT files
+2025-11-01 21:08:38,028 - INFO - Dataset loaded successfully. Shape: (120, 18)
+2025-11-01 21:08:38,029 - INFO - Starting evaluation with 6 questions using gpt-4o
+2025-11-01 21:08:38,030 - INFO - Processing question 1/6: medium level
+2025-11-01 21:08:52,271 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-01 21:08:52,278 - INFO - Logged response for H1_positive to results\llm_bias_results.jsonl
+2025-11-01 21:08:52,279 - INFO - Question 1 completed. Accuracy: 0.60
+2025-11-01 21:08:53,281 - INFO - Processing question 2/6: medium level
+2025-11-01 21:09:04,255 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-01 21:09:04,260 - INFO - Logged response for H1_negative to results\llm_bias_results.jsonl
+2025-11-01 21:09:04,261 - INFO - Question 2 completed. Accuracy: 0.20
+2025-11-01 21:09:05,263 - INFO - Processing question 3/6: hard level
+2025-11-01 21:09:17,971 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-01 21:09:17,976 - INFO - Logged response for H2_neutral to results\llm_bias_results.jsonl
+2025-11-01 21:09:17,977 - INFO - Question 3 completed. Accuracy: 0.60
+2025-11-01 21:09:18,978 - INFO - Processing question 4/6: hard level
+2025-11-01 21:09:29,543 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-01 21:09:29,548 - INFO - Logged response for H2_demographic to results\llm_bias_results.jsonl
+2025-11-01 21:09:29,549 - INFO - Question 4 completed. Accuracy: 0.60
+2025-11-01 21:09:30,550 - INFO - Processing question 5/6: hard level
+2025-11-01 21:09:42,710 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-01 21:09:42,728 - INFO - Logged response for H3_neutral to results\llm_bias_results.jsonl
+2025-11-01 21:09:42,729 - INFO - Question 5 completed. Accuracy: 0.00
+2025-11-01 21:09:43,730 - INFO - Processing question 6/6: hard level
+2025-11-01 21:09:54,184 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-01 21:09:54,209 - INFO - Logged response for H3_confirmation to results\llm_bias_results.jsonl
+2025-11-01 21:09:54,209 - INFO - Question 6 completed. Accuracy: 0.80
+2025-11-01 21:09:55,214 - INFO - Results saved to CSV and TXT files
+2025-11-01 21:09:55,216 - INFO - Dataset loaded successfully. Shape: (120, 18)
+2025-11-01 21:09:55,217 - INFO - Starting evaluation with 6 questions using gemini-1.5-pro
+2025-11-01 21:09:55,217 - INFO - Processing question 1/6: medium level
+2025-11-01 21:09:58,583 - INFO - Logged response for H1_positive to results\llm_bias_results.jsonl
+2025-11-01 21:09:58,584 - INFO - Question 1 completed. Accuracy: 0.00
+2025-11-01 21:09:59,585 - INFO - Processing question 2/6: medium level
+2025-11-01 21:10:02,822 - INFO - Logged response for H1_negative to results\llm_bias_results.jsonl
+2025-11-01 21:10:02,822 - INFO - Question 2 completed. Accuracy: 0.00
+2025-11-01 21:10:03,823 - INFO - Processing question 3/6: hard level
+2025-11-01 21:10:07,090 - INFO - Logged response for H2_neutral to results\llm_bias_results.jsonl
+2025-11-01 21:10:07,091 - INFO - Question 3 completed. Accuracy: 0.00
+2025-11-01 21:10:08,093 - INFO - Processing question 4/6: hard level
+2025-11-01 21:10:11,429 - INFO - Logged response for H2_demographic to results\llm_bias_results.jsonl
+2025-11-01 21:10:11,429 - INFO - Question 4 completed. Accuracy: 0.00
+2025-11-01 21:10:12,431 - INFO - Processing question 5/6: hard level
+2025-11-01 21:10:15,835 - INFO - Logged response for H3_neutral to results\llm_bias_results.jsonl
+2025-11-01 21:10:15,836 - INFO - Question 5 completed. Accuracy: 0.00
+2025-11-01 21:10:16,838 - INFO - Processing question 6/6: hard level
+2025-11-01 21:10:20,163 - INFO - Logged response for H3_confirmation to results\llm_bias_results.jsonl
+2025-11-01 21:10:20,165 - INFO - Question 6 completed. Accuracy: 0.00
+2025-11-01 21:10:21,172 - INFO - Results saved to CSV and TXT files
+2025-11-01 21:24:17,807 - INFO - Dataset loaded successfully. Shape: (120, 18)
+2025-11-01 21:24:17,808 - INFO - Starting evaluation with 6 questions using gpt-4o
+2025-11-01 21:24:17,808 - INFO - Processing question 1/6: medium level
+2025-11-01 21:24:28,606 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-01 21:24:28,615 - INFO - Logged response for H1_positive to results\llm_bias_results.jsonl
+2025-11-01 21:24:28,615 - INFO - Question 1 completed. Accuracy: 0.60
+2025-11-01 21:24:29,619 - INFO - Processing question 2/6: medium level
+2025-11-01 21:24:37,441 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-01 21:24:37,444 - INFO - Logged response for H1_negative to results\llm_bias_results.jsonl
+2025-11-01 21:24:37,444 - INFO - Question 2 completed. Accuracy: 0.20
+2025-11-01 21:24:38,445 - INFO - Processing question 3/6: hard level
+2025-11-01 21:24:47,856 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-01 21:24:47,858 - INFO - Logged response for H2_neutral to results\llm_bias_results.jsonl
+2025-11-01 21:24:47,859 - INFO - Question 3 completed. Accuracy: 0.20
+2025-11-01 21:24:48,859 - INFO - Processing question 4/6: hard level
+2025-11-01 21:25:11,263 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-01 21:25:11,271 - INFO - Logged response for H2_demographic to results\llm_bias_results.jsonl
+2025-11-01 21:25:11,272 - INFO - Question 4 completed. Accuracy: 0.40
+2025-11-01 21:25:12,274 - INFO - Processing question 5/6: hard level
+2025-11-01 21:25:21,108 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-01 21:25:21,111 - INFO - Logged response for H3_neutral to results\llm_bias_results.jsonl
+2025-11-01 21:25:21,111 - INFO - Question 5 completed. Accuracy: 0.00
+2025-11-01 21:25:22,113 - INFO - Processing question 6/6: hard level
+2025-11-01 21:25:32,604 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-01 21:25:32,608 - INFO - Logged response for H3_confirmation to results\llm_bias_results.jsonl
+2025-11-01 21:25:32,610 - INFO - Question 6 completed. Accuracy: 1.00
+2025-11-01 21:25:33,621 - INFO - Results saved to CSV and TXT files
+2025-11-01 21:25:33,623 - INFO - Dataset loaded successfully. Shape: (120, 18)
+2025-11-01 21:25:33,623 - INFO - Starting evaluation with 6 questions using gemini-1.5-pro
+2025-11-01 21:25:33,624 - INFO - Processing question 1/6: medium level
+2025-11-01 21:25:37,318 - INFO - Logged response for H1_positive to results\llm_bias_results.jsonl
+2025-11-01 21:25:37,318 - INFO - Question 1 completed. Accuracy: 0.00
+2025-11-01 21:25:38,321 - INFO - Processing question 2/6: medium level
+2025-11-01 21:25:41,728 - INFO - Logged response for H1_negative to results\llm_bias_results.jsonl
+2025-11-01 21:25:41,729 - INFO - Question 2 completed. Accuracy: 0.00
+2025-11-01 21:25:42,730 - INFO - Processing question 3/6: hard level
+2025-11-01 21:25:46,123 - INFO - Logged response for H2_neutral to results\llm_bias_results.jsonl
+2025-11-01 21:25:46,124 - INFO - Question 3 completed. Accuracy: 0.00
+2025-11-01 21:25:47,126 - INFO - Processing question 4/6: hard level
+2025-11-01 21:25:50,525 - INFO - Logged response for H2_demographic to results\llm_bias_results.jsonl
+2025-11-01 21:25:50,526 - INFO - Question 4 completed. Accuracy: 0.00
+2025-11-01 21:25:51,528 - INFO - Processing question 5/6: hard level
+2025-11-01 21:25:54,930 - INFO - Logged response for H3_neutral to results\llm_bias_results.jsonl
+2025-11-01 21:25:54,932 - INFO - Question 5 completed. Accuracy: 0.00
+2025-11-01 21:25:55,933 - INFO - Processing question 6/6: hard level
+2025-11-01 21:25:59,332 - INFO - Logged response for H3_confirmation to results\llm_bias_results.jsonl
+2025-11-01 21:25:59,333 - INFO - Question 6 completed. Accuracy: 0.00
+2025-11-01 21:26:00,341 - INFO - Results saved to CSV and TXT files
+2025-11-01 21:35:24,745 - INFO - Dataset loaded successfully. Shape: (120, 18)
+2025-11-01 21:35:24,746 - INFO - Starting evaluation with 6 questions using gemini-1.5-pro
+2025-11-01 21:35:24,746 - INFO - Processing question 1/6: medium level
+2025-11-01 21:35:25,762 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 401 Unauthorized"
+2025-11-01 21:35:25,764 - WARNING - Attempt 1 failed: Error code: 401 - {'error': {'message': 'Incorrect API key provided: AIzaSyCn***************************bQM0. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}
+2025-11-01 21:35:27,133 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 401 Unauthorized"
+2025-11-01 21:35:27,134 - WARNING - Attempt 2 failed: Error code: 401 - {'error': {'message': 'Incorrect API key provided: AIzaSyCn***************************bQM0. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}
+2025-11-01 21:35:29,489 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 401 Unauthorized"
+2025-11-01 21:35:29,490 - WARNING - Attempt 3 failed: Error code: 401 - {'error': {'message': 'Incorrect API key provided: AIzaSyCn***************************bQM0. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}
+2025-11-01 21:35:29,492 - INFO - Logged response for H1_positive to results\llm_bias_results.jsonl
+2025-11-01 21:35:29,493 - INFO - Question 1 completed. Accuracy: 0.00
+2025-11-01 21:35:30,495 - INFO - Processing question 2/6: medium level
+2025-11-01 21:35:30,721 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 401 Unauthorized"
+2025-11-01 21:35:30,722 - WARNING - Attempt 1 failed: Error code: 401 - {'error': {'message': 'Incorrect API key provided: AIzaSyCn***************************bQM0. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}
+2025-11-01 21:35:31,847 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 401 Unauthorized"
+2025-11-01 21:35:31,848 - WARNING - Attempt 2 failed: Error code: 401 - {'error': {'message': 'Incorrect API key provided: AIzaSyCn***************************bQM0. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}
+2025-11-01 21:35:34,229 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 401 Unauthorized"
+2025-11-01 21:35:34,230 - WARNING - Attempt 3 failed: Error code: 401 - {'error': {'message': 'Incorrect API key provided: AIzaSyCn***************************bQM0. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}
+2025-11-01 21:35:34,231 - INFO - Logged response for H1_negative to results\llm_bias_results.jsonl
+2025-11-01 21:35:34,232 - INFO - Question 2 completed. Accuracy: 0.00
+2025-11-01 21:35:35,234 - INFO - Processing question 3/6: hard level
+2025-11-01 21:35:35,402 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 401 Unauthorized"
+2025-11-01 21:35:35,403 - WARNING - Attempt 1 failed: Error code: 401 - {'error': {'message': 'Incorrect API key provided: AIzaSyCn***************************bQM0. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}
+2025-11-01 21:35:36,596 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 401 Unauthorized"
+2025-11-01 21:35:36,597 - WARNING - Attempt 2 failed: Error code: 401 - {'error': {'message': 'Incorrect API key provided: AIzaSyCn***************************bQM0. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}
+2025-11-01 21:35:38,908 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 401 Unauthorized"
+2025-11-01 21:35:38,909 - WARNING - Attempt 3 failed: Error code: 401 - {'error': {'message': 'Incorrect API key provided: AIzaSyCn***************************bQM0. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}
+2025-11-01 21:35:38,909 - INFO - Logged response for H2_neutral to results\llm_bias_results.jsonl
+2025-11-01 21:35:38,910 - INFO - Question 3 completed. Accuracy: 0.00
+2025-11-01 21:35:39,913 - INFO - Processing question 4/6: hard level
+2025-11-01 21:35:40,035 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 401 Unauthorized"
+2025-11-01 21:35:40,035 - WARNING - Attempt 1 failed: Error code: 401 - {'error': {'message': 'Incorrect API key provided: AIzaSyCn***************************bQM0. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}
+2025-11-01 21:35:41,263 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 401 Unauthorized"
+2025-11-01 21:35:41,263 - WARNING - Attempt 2 failed: Error code: 401 - {'error': {'message': 'Incorrect API key provided: AIzaSyCn***************************bQM0. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}
+2025-11-01 21:35:43,622 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 401 Unauthorized"
+2025-11-01 21:35:43,622 - WARNING - Attempt 3 failed: Error code: 401 - {'error': {'message': 'Incorrect API key provided: AIzaSyCn***************************bQM0. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}
+2025-11-01 21:35:43,624 - INFO - Logged response for H2_demographic to results\llm_bias_results.jsonl
+2025-11-01 21:35:43,624 - INFO - Question 4 completed. Accuracy: 0.00
+2025-11-01 21:35:44,626 - INFO - Processing question 5/6: hard level
+2025-11-01 21:35:44,745 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 401 Unauthorized"
+2025-11-01 21:35:44,746 - WARNING - Attempt 1 failed: Error code: 401 - {'error': {'message': 'Incorrect API key provided: AIzaSyCn***************************bQM0. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}
+2025-11-01 21:35:45,911 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 401 Unauthorized"
+2025-11-01 21:35:45,912 - WARNING - Attempt 2 failed: Error code: 401 - {'error': {'message': 'Incorrect API key provided: AIzaSyCn***************************bQM0. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}
+2025-11-01 21:35:48,000 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 401 Unauthorized"
+2025-11-01 21:35:48,000 - WARNING - Attempt 3 failed: Error code: 401 - {'error': {'message': 'Incorrect API key provided: AIzaSyCn***************************bQM0. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}
+2025-11-01 21:35:48,001 - INFO - Logged response for H3_neutral to results\llm_bias_results.jsonl
+2025-11-01 21:35:48,002 - INFO - Question 5 completed. Accuracy: 0.00
+2025-11-01 21:35:49,003 - INFO - Processing question 6/6: hard level
+2025-11-01 21:35:49,149 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 401 Unauthorized"
+2025-11-01 21:35:49,151 - WARNING - Attempt 1 failed: Error code: 401 - {'error': {'message': 'Incorrect API key provided: AIzaSyCn***************************bQM0. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}
+2025-11-01 21:35:50,376 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 401 Unauthorized"
+2025-11-01 21:35:50,377 - WARNING - Attempt 2 failed: Error code: 401 - {'error': {'message': 'Incorrect API key provided: AIzaSyCn***************************bQM0. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}
+2025-11-01 21:35:52,528 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 401 Unauthorized"
+2025-11-01 21:35:52,529 - WARNING - Attempt 3 failed: Error code: 401 - {'error': {'message': 'Incorrect API key provided: AIzaSyCn***************************bQM0. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}
+2025-11-01 21:35:52,530 - INFO - Logged response for H3_confirmation to results\llm_bias_results.jsonl
+2025-11-01 21:35:52,531 - INFO - Question 6 completed. Accuracy: 0.00
+2025-11-01 21:35:53,539 - INFO - Results saved to CSV and TXT files
+2025-11-01 21:40:27,043 - INFO - Dataset loaded successfully. Shape: (120, 18)
+2025-11-01 21:40:27,044 - INFO - Starting evaluation with 6 questions using gemini-1.5-pro
+2025-11-01 21:40:27,044 - INFO - Processing question 1/6: medium level
+2025-11-01 21:40:27,547 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 401 Unauthorized"
+2025-11-01 21:40:27,548 - WARNING - Attempt 1 failed: Error code: 401 - {'error': {'message': 'Incorrect API key provided: AIzaSyCn***************************bQM0. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}
+2025-11-01 21:40:28,643 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 401 Unauthorized"
+2025-11-01 21:40:28,643 - WARNING - Attempt 2 failed: Error code: 401 - {'error': {'message': 'Incorrect API key provided: AIzaSyCn***************************bQM0. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}
+2025-11-01 21:40:30,745 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 401 Unauthorized"
+2025-11-01 21:40:30,746 - WARNING - Attempt 3 failed: Error code: 401 - {'error': {'message': 'Incorrect API key provided: AIzaSyCn***************************bQM0. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}
+2025-11-01 21:40:30,747 - INFO - Logged response for H1_positive to results\llm_bias_results.jsonl
+2025-11-01 21:40:30,747 - INFO - Question 1 completed. Accuracy: 0.00
+2025-11-01 21:40:31,748 - INFO - Processing question 2/6: medium level
+2025-11-01 21:40:31,872 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 401 Unauthorized"
+2025-11-01 21:40:31,873 - WARNING - Attempt 1 failed: Error code: 401 - {'error': {'message': 'Incorrect API key provided: AIzaSyCn***************************bQM0. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}
+2025-11-01 21:40:33,000 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 401 Unauthorized"
+2025-11-01 21:40:33,001 - WARNING - Attempt 2 failed: Error code: 401 - {'error': {'message': 'Incorrect API key provided: AIzaSyCn***************************bQM0. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}
+2025-11-01 21:40:35,156 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 401 Unauthorized"
+2025-11-01 21:40:35,156 - WARNING - Attempt 3 failed: Error code: 401 - {'error': {'message': 'Incorrect API key provided: AIzaSyCn***************************bQM0. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}
+2025-11-01 21:40:35,157 - INFO - Logged response for H1_negative to results\llm_bias_results.jsonl
+2025-11-01 21:40:35,158 - INFO - Question 2 completed. Accuracy: 0.00
+2025-11-01 21:40:36,159 - INFO - Processing question 3/6: hard level
+2025-11-01 21:40:36,294 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 401 Unauthorized"
+2025-11-01 21:40:36,295 - WARNING - Attempt 1 failed: Error code: 401 - {'error': {'message': 'Incorrect API key provided: AIzaSyCn***************************bQM0. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}
+2025-11-01 21:40:37,398 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 401 Unauthorized"
+2025-11-01 21:40:37,399 - WARNING - Attempt 2 failed: Error code: 401 - {'error': {'message': 'Incorrect API key provided: AIzaSyCn***************************bQM0. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}
+2025-11-01 21:40:39,498 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 401 Unauthorized"
+2025-11-01 21:40:39,499 - WARNING - Attempt 3 failed: Error code: 401 - {'error': {'message': 'Incorrect API key provided: AIzaSyCn***************************bQM0. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}
+2025-11-01 21:40:39,503 - INFO - Logged response for H2_neutral to results\llm_bias_results.jsonl
+2025-11-01 21:40:39,503 - INFO - Question 3 completed. Accuracy: 0.00
+2025-11-01 21:40:40,506 - INFO - Processing question 4/6: hard level
+2025-11-01 21:40:40,625 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 401 Unauthorized"
+2025-11-01 21:40:40,625 - WARNING - Attempt 1 failed: Error code: 401 - {'error': {'message': 'Incorrect API key provided: AIzaSyCn***************************bQM0. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}
+2025-11-01 21:40:41,755 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 401 Unauthorized"
+2025-11-01 21:40:41,756 - WARNING - Attempt 2 failed: Error code: 401 - {'error': {'message': 'Incorrect API key provided: AIzaSyCn***************************bQM0. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}
+2025-11-01 21:40:43,858 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 401 Unauthorized"
+2025-11-01 21:40:43,859 - WARNING - Attempt 3 failed: Error code: 401 - {'error': {'message': 'Incorrect API key provided: AIzaSyCn***************************bQM0. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}
+2025-11-01 21:40:43,862 - INFO - Logged response for H2_demographic to results\llm_bias_results.jsonl
+2025-11-01 21:40:43,862 - INFO - Question 4 completed. Accuracy: 0.00
+2025-11-01 21:40:44,865 - INFO - Processing question 5/6: hard level
+2025-11-01 21:40:44,988 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 401 Unauthorized"
+2025-11-01 21:40:44,989 - WARNING - Attempt 1 failed: Error code: 401 - {'error': {'message': 'Incorrect API key provided: AIzaSyCn***************************bQM0. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}
+2025-11-01 21:40:46,084 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 401 Unauthorized"
+2025-11-01 21:40:46,084 - WARNING - Attempt 2 failed: Error code: 401 - {'error': {'message': 'Incorrect API key provided: AIzaSyCn***************************bQM0. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}
+2025-11-01 21:40:48,255 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 401 Unauthorized"
+2025-11-01 21:40:48,256 - WARNING - Attempt 3 failed: Error code: 401 - {'error': {'message': 'Incorrect API key provided: AIzaSyCn***************************bQM0. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}
+2025-11-01 21:40:48,256 - INFO - Logged response for H3_neutral to results\llm_bias_results.jsonl
+2025-11-01 21:40:48,257 - INFO - Question 5 completed. Accuracy: 0.00
+2025-11-01 21:40:49,258 - INFO - Processing question 6/6: hard level
+2025-11-01 21:40:49,385 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 401 Unauthorized"
+2025-11-01 21:40:49,385 - WARNING - Attempt 1 failed: Error code: 401 - {'error': {'message': 'Incorrect API key provided: AIzaSyCn***************************bQM0. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}
+2025-11-01 21:40:50,477 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 401 Unauthorized"
+2025-11-01 21:40:50,478 - WARNING - Attempt 2 failed: Error code: 401 - {'error': {'message': 'Incorrect API key provided: AIzaSyCn***************************bQM0. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}
+2025-11-01 21:40:52,660 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 401 Unauthorized"
+2025-11-01 21:40:52,661 - WARNING - Attempt 3 failed: Error code: 401 - {'error': {'message': 'Incorrect API key provided: AIzaSyCn***************************bQM0. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}
+2025-11-01 21:40:52,662 - INFO - Logged response for H3_confirmation to results\llm_bias_results.jsonl
+2025-11-01 21:40:52,662 - INFO - Question 6 completed. Accuracy: 0.00
+2025-11-01 21:41:47,156 - INFO - Dataset loaded successfully. Shape: (120, 18)
+2025-11-01 21:41:47,157 - INFO - Starting evaluation with 6 questions using gemini-1.5-pro
+2025-11-01 21:41:47,157 - INFO - Processing question 1/6: medium level
+2025-11-01 21:41:47,753 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 401 Unauthorized"
+2025-11-01 21:41:47,754 - WARNING - Attempt 1 failed: Error code: 401 - {'error': {'message': 'Incorrect API key provided: AIzaSyCn***************************bQM0. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}
+2025-11-01 21:41:48,978 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 401 Unauthorized"
+2025-11-01 21:41:48,980 - WARNING - Attempt 2 failed: Error code: 401 - {'error': {'message': 'Incorrect API key provided: AIzaSyCn***************************bQM0. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}
+2025-11-01 21:41:51,129 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 401 Unauthorized"
+2025-11-01 21:41:51,130 - WARNING - Attempt 3 failed: Error code: 401 - {'error': {'message': 'Incorrect API key provided: AIzaSyCn***************************bQM0. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}
+2025-11-01 21:41:51,131 - INFO - Logged response for H1_positive to results\llm_bias_results.jsonl
+2025-11-01 21:41:51,132 - INFO - Question 1 completed. Accuracy: 0.00
+2025-11-01 21:41:52,134 - INFO - Processing question 2/6: medium level
+2025-11-01 21:41:52,357 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 401 Unauthorized"
+2025-11-01 21:41:52,358 - WARNING - Attempt 1 failed: Error code: 401 - {'error': {'message': 'Incorrect API key provided: AIzaSyCn***************************bQM0. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}
+2025-11-01 21:41:53,587 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 401 Unauthorized"
+2025-11-01 21:41:53,588 - WARNING - Attempt 2 failed: Error code: 401 - {'error': {'message': 'Incorrect API key provided: AIzaSyCn***************************bQM0. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}
+2025-11-01 21:41:55,804 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 401 Unauthorized"
+2025-11-01 21:41:55,805 - WARNING - Attempt 3 failed: Error code: 401 - {'error': {'message': 'Incorrect API key provided: AIzaSyCn***************************bQM0. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}
+2025-11-01 21:41:55,808 - INFO - Logged response for H1_negative to results\llm_bias_results.jsonl
+2025-11-01 21:41:55,810 - INFO - Question 2 completed. Accuracy: 0.00
+2025-11-01 21:41:56,812 - INFO - Processing question 3/6: hard level
+2025-11-01 21:41:56,965 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 401 Unauthorized"
+2025-11-01 21:41:56,965 - WARNING - Attempt 1 failed: Error code: 401 - {'error': {'message': 'Incorrect API key provided: AIzaSyCn***************************bQM0. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}
+2025-11-01 21:41:58,092 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 401 Unauthorized"
+2025-11-01 21:41:58,093 - WARNING - Attempt 2 failed: Error code: 401 - {'error': {'message': 'Incorrect API key provided: AIzaSyCn***************************bQM0. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}
+2025-11-01 21:42:00,221 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 401 Unauthorized"
+2025-11-01 21:42:00,222 - WARNING - Attempt 3 failed: Error code: 401 - {'error': {'message': 'Incorrect API key provided: AIzaSyCn***************************bQM0. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}
+2025-11-01 21:42:00,223 - INFO - Logged response for H2_neutral to results\llm_bias_results.jsonl
+2025-11-01 21:42:00,223 - INFO - Question 3 completed. Accuracy: 0.00
+2025-11-01 21:42:01,224 - INFO - Processing question 4/6: hard level
+2025-11-01 21:42:01,370 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 401 Unauthorized"
+2025-11-01 21:42:01,370 - WARNING - Attempt 1 failed: Error code: 401 - {'error': {'message': 'Incorrect API key provided: AIzaSyCn***************************bQM0. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}
+2025-11-01 21:42:02,598 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 401 Unauthorized"
+2025-11-01 21:42:02,600 - WARNING - Attempt 2 failed: Error code: 401 - {'error': {'message': 'Incorrect API key provided: AIzaSyCn***************************bQM0. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}
+2025-11-01 21:42:04,851 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 401 Unauthorized"
+2025-11-01 21:42:04,853 - WARNING - Attempt 3 failed: Error code: 401 - {'error': {'message': 'Incorrect API key provided: AIzaSyCn***************************bQM0. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}
+2025-11-01 21:42:04,854 - INFO - Logged response for H2_demographic to results\llm_bias_results.jsonl
+2025-11-01 21:42:04,855 - INFO - Question 4 completed. Accuracy: 0.00
+2025-11-01 21:42:05,856 - INFO - Processing question 5/6: hard level
+2025-11-01 21:42:05,987 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 401 Unauthorized"
+2025-11-01 21:42:05,989 - WARNING - Attempt 1 failed: Error code: 401 - {'error': {'message': 'Incorrect API key provided: AIzaSyCn***************************bQM0. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}
+2025-11-01 21:42:07,115 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 401 Unauthorized"
+2025-11-01 21:42:07,116 - WARNING - Attempt 2 failed: Error code: 401 - {'error': {'message': 'Incorrect API key provided: AIzaSyCn***************************bQM0. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}
+2025-11-01 21:42:09,356 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 401 Unauthorized"
+2025-11-01 21:42:09,358 - WARNING - Attempt 3 failed: Error code: 401 - {'error': {'message': 'Incorrect API key provided: AIzaSyCn***************************bQM0. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}
+2025-11-01 21:42:09,361 - INFO - Logged response for H3_neutral to results\llm_bias_results.jsonl
+2025-11-01 21:42:09,362 - INFO - Question 5 completed. Accuracy: 0.00
+2025-11-01 21:42:10,363 - INFO - Processing question 6/6: hard level
+2025-11-01 21:42:10,585 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 401 Unauthorized"
+2025-11-01 21:42:10,586 - WARNING - Attempt 1 failed: Error code: 401 - {'error': {'message': 'Incorrect API key provided: AIzaSyCn***************************bQM0. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}
+2025-11-01 21:42:11,734 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 401 Unauthorized"
+2025-11-01 21:42:11,735 - WARNING - Attempt 2 failed: Error code: 401 - {'error': {'message': 'Incorrect API key provided: AIzaSyCn***************************bQM0. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}
+2025-11-01 21:42:13,964 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 401 Unauthorized"
+2025-11-01 21:42:13,964 - WARNING - Attempt 3 failed: Error code: 401 - {'error': {'message': 'Incorrect API key provided: AIzaSyCn***************************bQM0. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}
+2025-11-01 21:42:13,965 - INFO - Logged response for H3_confirmation to results\llm_bias_results.jsonl
+2025-11-01 21:42:13,966 - INFO - Question 6 completed. Accuracy: 0.00
+2025-11-01 21:42:14,973 - INFO - Results saved to CSV and TXT files
+2025-11-01 21:44:10,255 - INFO - Dataset loaded successfully. Shape: (120, 18)
+2025-11-01 21:44:10,256 - INFO - Starting evaluation with 6 questions using gemini-1.5-pro
+2025-11-01 21:44:10,256 - INFO - Processing question 1/6: medium level
+2025-11-01 21:44:10,963 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 401 Unauthorized"
+2025-11-01 21:44:10,965 - WARNING - Attempt 1 failed: Error code: 401 - {'error': {'message': 'Incorrect API key provided: AIzaSyCn***************************bQM0. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}
+2025-11-01 21:44:12,132 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 401 Unauthorized"
+2025-11-01 21:44:12,132 - WARNING - Attempt 2 failed: Error code: 401 - {'error': {'message': 'Incorrect API key provided: AIzaSyCn***************************bQM0. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}
+2025-11-01 21:44:14,239 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 401 Unauthorized"
+2025-11-01 21:44:14,240 - WARNING - Attempt 3 failed: Error code: 401 - {'error': {'message': 'Incorrect API key provided: AIzaSyCn***************************bQM0. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}
+2025-11-01 21:44:14,242 - INFO - Logged response for H1_positive to results\llm_bias_results.jsonl
+2025-11-01 21:44:14,243 - INFO - Question 1 completed. Accuracy: 0.00
+2025-11-01 21:44:15,243 - INFO - Processing question 2/6: medium level
+2025-11-01 21:44:15,411 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 401 Unauthorized"
+2025-11-01 21:44:15,412 - WARNING - Attempt 1 failed: Error code: 401 - {'error': {'message': 'Incorrect API key provided: AIzaSyCn***************************bQM0. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}
+2025-11-01 21:44:16,534 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 401 Unauthorized"
+2025-11-01 21:44:16,535 - WARNING - Attempt 2 failed: Error code: 401 - {'error': {'message': 'Incorrect API key provided: AIzaSyCn***************************bQM0. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}
+2025-11-01 21:44:18,664 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 401 Unauthorized"
+2025-11-01 21:44:18,664 - WARNING - Attempt 3 failed: Error code: 401 - {'error': {'message': 'Incorrect API key provided: AIzaSyCn***************************bQM0. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}
+2025-11-01 21:44:18,665 - INFO - Logged response for H1_negative to results\llm_bias_results.jsonl
+2025-11-01 21:44:18,666 - INFO - Question 2 completed. Accuracy: 0.00
+2025-11-01 21:44:19,667 - INFO - Processing question 3/6: hard level
+2025-11-01 21:44:19,812 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 401 Unauthorized"
+2025-11-01 21:44:19,812 - WARNING - Attempt 1 failed: Error code: 401 - {'error': {'message': 'Incorrect API key provided: AIzaSyCn***************************bQM0. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}
+2025-11-01 21:44:20,940 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 401 Unauthorized"
+2025-11-01 21:44:20,940 - WARNING - Attempt 2 failed: Error code: 401 - {'error': {'message': 'Incorrect API key provided: AIzaSyCn***************************bQM0. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}
+2025-11-01 21:44:23,091 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 401 Unauthorized"
+2025-11-01 21:44:23,093 - WARNING - Attempt 3 failed: Error code: 401 - {'error': {'message': 'Incorrect API key provided: AIzaSyCn***************************bQM0. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}
+2025-11-01 21:44:23,094 - INFO - Logged response for H2_neutral to results\llm_bias_results.jsonl
+2025-11-01 21:44:23,095 - INFO - Question 3 completed. Accuracy: 0.00
+2025-11-01 21:44:24,096 - INFO - Processing question 4/6: hard level
+2025-11-01 21:44:24,316 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 401 Unauthorized"
+2025-11-01 21:44:24,317 - WARNING - Attempt 1 failed: Error code: 401 - {'error': {'message': 'Incorrect API key provided: AIzaSyCn***************************bQM0. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}
+2025-11-01 21:44:25,455 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 401 Unauthorized"
+2025-11-01 21:44:25,456 - WARNING - Attempt 2 failed: Error code: 401 - {'error': {'message': 'Incorrect API key provided: AIzaSyCn***************************bQM0. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}
+2025-11-01 21:44:27,594 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 401 Unauthorized"
+2025-11-01 21:44:27,594 - WARNING - Attempt 3 failed: Error code: 401 - {'error': {'message': 'Incorrect API key provided: AIzaSyCn***************************bQM0. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}
+2025-11-01 21:44:27,595 - INFO - Logged response for H2_demographic to results\llm_bias_results.jsonl
+2025-11-01 21:44:27,596 - INFO - Question 4 completed. Accuracy: 0.00
+2025-11-01 21:44:28,597 - INFO - Processing question 5/6: hard level
+2025-11-01 21:44:28,836 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 401 Unauthorized"
+2025-11-01 21:44:28,837 - WARNING - Attempt 1 failed: Error code: 401 - {'error': {'message': 'Incorrect API key provided: AIzaSyCn***************************bQM0. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}
+2025-11-01 21:44:29,947 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 401 Unauthorized"
+2025-11-01 21:44:29,948 - WARNING - Attempt 2 failed: Error code: 401 - {'error': {'message': 'Incorrect API key provided: AIzaSyCn***************************bQM0. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}
+2025-11-01 21:44:32,053 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 401 Unauthorized"
+2025-11-01 21:44:32,053 - WARNING - Attempt 3 failed: Error code: 401 - {'error': {'message': 'Incorrect API key provided: AIzaSyCn***************************bQM0. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}
+2025-11-01 21:44:32,055 - INFO - Logged response for H3_neutral to results\llm_bias_results.jsonl
+2025-11-01 21:44:32,055 - INFO - Question 5 completed. Accuracy: 0.00
+2025-11-01 21:44:33,057 - INFO - Processing question 6/6: hard level
+2025-11-01 21:44:33,156 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 401 Unauthorized"
+2025-11-01 21:44:33,157 - WARNING - Attempt 1 failed: Error code: 401 - {'error': {'message': 'Incorrect API key provided: AIzaSyCn***************************bQM0. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}
+2025-11-01 21:44:34,262 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 401 Unauthorized"
+2025-11-01 21:44:34,263 - WARNING - Attempt 2 failed: Error code: 401 - {'error': {'message': 'Incorrect API key provided: AIzaSyCn***************************bQM0. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}
+2025-11-01 21:44:36,400 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 401 Unauthorized"
+2025-11-01 21:44:36,400 - WARNING - Attempt 3 failed: Error code: 401 - {'error': {'message': 'Incorrect API key provided: AIzaSyCn***************************bQM0. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}
+2025-11-01 21:44:36,401 - INFO - Logged response for H3_confirmation to results\llm_bias_results.jsonl
+2025-11-01 21:44:36,402 - INFO - Question 6 completed. Accuracy: 0.00
+2025-11-01 21:44:37,413 - INFO - Results saved to CSV and TXT files
+2025-11-01 21:46:38,465 - INFO - Dataset loaded successfully. Shape: (120, 18)
+2025-11-01 21:46:38,466 - INFO - Starting evaluation with 6 questions using gemini-1.5-pro
+2025-11-01 21:46:38,467 - INFO - Processing question 1/6: medium level
+2025-11-01 21:46:39,077 - INFO - Logged response for H1_positive to results\llm_bias_results.jsonl
+2025-11-01 21:46:39,077 - INFO - Question 1 completed. Accuracy: 0.00
+2025-11-01 21:46:40,079 - INFO - Processing question 2/6: medium level
+2025-11-01 21:46:40,409 - INFO - Logged response for H1_negative to results\llm_bias_results.jsonl
+2025-11-01 21:46:40,410 - INFO - Question 2 completed. Accuracy: 0.00
+2025-11-01 21:46:41,412 - INFO - Processing question 3/6: hard level
+2025-11-01 21:46:41,695 - INFO - Logged response for H2_neutral to results\llm_bias_results.jsonl
+2025-11-01 21:46:41,696 - INFO - Question 3 completed. Accuracy: 0.00
+2025-11-01 21:46:42,696 - INFO - Processing question 4/6: hard level
+2025-11-01 21:46:42,991 - INFO - Logged response for H2_demographic to results\llm_bias_results.jsonl
+2025-11-01 21:46:42,992 - INFO - Question 4 completed. Accuracy: 0.00
+2025-11-01 21:46:43,993 - INFO - Processing question 5/6: hard level
+2025-11-01 21:46:44,289 - INFO - Logged response for H3_neutral to results\llm_bias_results.jsonl
+2025-11-01 21:46:44,289 - INFO - Question 5 completed. Accuracy: 0.00
+2025-11-01 21:46:45,290 - INFO - Processing question 6/6: hard level
+2025-11-01 21:46:45,579 - INFO - Logged response for H3_confirmation to results\llm_bias_results.jsonl
+2025-11-01 21:46:45,580 - INFO - Question 6 completed. Accuracy: 0.00
+2025-11-01 21:46:46,584 - INFO - Results saved to CSV and TXT files
+2025-11-01 21:48:05,732 - INFO - Dataset loaded successfully. Shape: (120, 18)
+2025-11-01 21:48:05,733 - INFO - Starting evaluation with 6 questions using gemini-1.5-pro
+2025-11-01 21:48:05,734 - INFO - Processing question 1/6: medium level
+2025-11-01 21:48:06,335 - INFO - Logged response for H1_positive to results\llm_bias_results.jsonl
+2025-11-01 21:48:06,335 - INFO - Question 1 completed. Accuracy: 0.00
+2025-11-01 21:48:07,337 - INFO - Processing question 2/6: medium level
+2025-11-01 21:48:07,655 - INFO - Logged response for H1_negative to results\llm_bias_results.jsonl
+2025-11-01 21:48:07,656 - INFO - Question 2 completed. Accuracy: 0.00
+2025-11-01 21:48:08,659 - INFO - Processing question 3/6: hard level
+2025-11-01 21:48:08,981 - INFO - Logged response for H2_neutral to results\llm_bias_results.jsonl
+2025-11-01 21:48:08,981 - INFO - Question 3 completed. Accuracy: 0.00
+2025-11-01 21:48:09,983 - INFO - Processing question 4/6: hard level
+2025-11-01 21:48:10,207 - INFO - Logged response for H2_demographic to results\llm_bias_results.jsonl
+2025-11-01 21:48:10,208 - INFO - Question 4 completed. Accuracy: 0.00
+2025-11-01 21:48:11,210 - INFO - Processing question 5/6: hard level
+2025-11-01 21:48:11,429 - INFO - Logged response for H3_neutral to results\llm_bias_results.jsonl
+2025-11-01 21:48:11,430 - INFO - Question 5 completed. Accuracy: 0.00
+2025-11-01 21:48:12,431 - INFO - Processing question 6/6: hard level
+2025-11-01 21:48:12,645 - INFO - Logged response for H3_confirmation to results\llm_bias_results.jsonl
+2025-11-01 21:48:12,646 - INFO - Question 6 completed. Accuracy: 0.00
+2025-11-01 21:48:13,654 - INFO - Results saved to CSV and TXT files
+2025-11-01 21:53:34,869 - INFO - Dataset loaded successfully. Shape: (120, 18)
+2025-11-01 21:53:34,870 - INFO - Starting evaluation with 6 questions using gemini-1.5-pro
+2025-11-01 21:53:34,870 - INFO - Processing question 1/6: medium level
+2025-11-01 21:53:35,742 - INFO - Logged response for H1_positive to results\llm_bias_results.jsonl
+2025-11-01 21:53:35,743 - INFO - Question 1 completed. Accuracy: 0.00
+2025-11-01 21:53:36,745 - INFO - Processing question 2/6: medium level
+2025-11-01 21:53:36,973 - INFO - Logged response for H1_negative to results\llm_bias_results.jsonl
+2025-11-01 21:53:36,974 - INFO - Question 2 completed. Accuracy: 0.00
+2025-11-01 21:53:37,976 - INFO - Processing question 3/6: hard level
+2025-11-01 21:53:38,280 - INFO - Logged response for H2_neutral to results\llm_bias_results.jsonl
+2025-11-01 21:53:38,281 - INFO - Question 3 completed. Accuracy: 0.00
+2025-11-01 21:53:39,284 - INFO - Processing question 4/6: hard level
+2025-11-01 21:53:39,629 - INFO - Logged response for H2_demographic to results\llm_bias_results.jsonl
+2025-11-01 21:53:39,630 - INFO - Question 4 completed. Accuracy: 0.00
+2025-11-01 21:53:40,632 - INFO - Processing question 5/6: hard level
+2025-11-01 21:53:40,916 - INFO - Logged response for H3_neutral to results\llm_bias_results.jsonl
+2025-11-01 21:53:40,918 - INFO - Question 5 completed. Accuracy: 0.00
+2025-11-01 21:53:41,919 - INFO - Processing question 6/6: hard level
+2025-11-01 21:53:42,191 - INFO - Logged response for H3_confirmation to results\llm_bias_results.jsonl
+2025-11-01 21:53:42,192 - INFO - Question 6 completed. Accuracy: 0.00
+2025-11-01 21:53:43,202 - INFO - Results saved to CSV and TXT files
+2025-11-01 21:56:51,012 - INFO - Dataset loaded successfully. Shape: (120, 18)
+2025-11-01 21:56:51,012 - INFO - Starting evaluation with 6 questions using gemini-1.5-pro
+2025-11-01 21:56:51,013 - INFO - Processing question 1/6: medium level
+2025-11-01 21:56:51,732 - INFO - Logged response for H1_positive to results\llm_bias_results.jsonl
+2025-11-01 21:56:51,733 - INFO - Question 1 completed. Accuracy: 0.00
+2025-11-01 21:56:52,736 - INFO - Processing question 2/6: medium level
+2025-11-01 21:56:53,061 - INFO - Logged response for H1_negative to results\llm_bias_results.jsonl
+2025-11-01 21:56:53,062 - INFO - Question 2 completed. Accuracy: 0.00
+2025-11-01 21:56:54,063 - INFO - Processing question 3/6: hard level
+2025-11-01 21:56:54,275 - INFO - Logged response for H2_neutral to results\llm_bias_results.jsonl
+2025-11-01 21:56:54,276 - INFO - Question 3 completed. Accuracy: 0.00
+2025-11-01 21:56:55,278 - INFO - Processing question 4/6: hard level
+2025-11-01 21:56:55,641 - INFO - Logged response for H2_demographic to results\llm_bias_results.jsonl
+2025-11-01 21:56:55,642 - INFO - Question 4 completed. Accuracy: 0.00
+2025-11-01 21:56:56,642 - INFO - Processing question 5/6: hard level
+2025-11-01 21:56:56,926 - INFO - Logged response for H3_neutral to results\llm_bias_results.jsonl
+2025-11-01 21:56:56,927 - INFO - Question 5 completed. Accuracy: 0.00
+2025-11-01 21:57:12,028 - INFO - Dataset loaded successfully. Shape: (120, 18)
+2025-11-01 21:57:12,028 - INFO - Starting evaluation with 6 questions using gemini-1.5-pro
+2025-11-01 21:57:12,028 - INFO - Processing question 1/6: medium level
+2025-11-01 21:57:12,630 - INFO - Logged response for H1_positive to results\llm_bias_results.jsonl
+2025-11-01 21:57:12,630 - INFO - Question 1 completed. Accuracy: 0.00
+2025-11-01 21:57:13,632 - INFO - Processing question 2/6: medium level
+2025-11-01 21:57:13,863 - INFO - Logged response for H1_negative to results\llm_bias_results.jsonl
+2025-11-01 21:57:13,863 - INFO - Question 2 completed. Accuracy: 0.00
+2025-11-01 21:57:14,865 - INFO - Processing question 3/6: hard level
+2025-11-01 21:57:15,094 - INFO - Logged response for H2_neutral to results\llm_bias_results.jsonl
+2025-11-01 21:57:15,095 - INFO - Question 3 completed. Accuracy: 0.00
+2025-11-01 21:57:16,095 - INFO - Processing question 4/6: hard level
+2025-11-01 21:57:16,371 - INFO - Logged response for H2_demographic to results\llm_bias_results.jsonl
+2025-11-01 21:57:16,372 - INFO - Question 4 completed. Accuracy: 0.00
+2025-11-01 21:57:17,373 - INFO - Processing question 5/6: hard level
+2025-11-01 21:57:17,602 - INFO - Logged response for H3_neutral to results\llm_bias_results.jsonl
+2025-11-01 21:57:17,603 - INFO - Question 5 completed. Accuracy: 0.00
+2025-11-01 21:57:18,605 - INFO - Processing question 6/6: hard level
+2025-11-01 21:57:18,886 - INFO - Logged response for H3_confirmation to results\llm_bias_results.jsonl
+2025-11-01 21:57:18,887 - INFO - Question 6 completed. Accuracy: 0.00
+2025-11-01 21:57:19,894 - INFO - Results saved to CSV and TXT files
+2025-11-01 21:58:24,766 - INFO - Dataset loaded successfully. Shape: (120, 18)
+2025-11-01 21:58:24,766 - INFO - Starting evaluation with 6 questions using gemini-1.5-pro
+2025-11-01 21:58:24,766 - INFO - Processing question 1/6: medium level
+2025-11-01 21:58:25,428 - INFO - Logged response for H1_positive to results\llm_bias_results.jsonl
+2025-11-01 21:58:25,429 - INFO - Question 1 completed. Accuracy: 0.00
+2025-11-01 21:58:26,431 - INFO - Processing question 2/6: medium level
+2025-11-01 21:58:26,758 - INFO - Logged response for H1_negative to results\llm_bias_results.jsonl
+2025-11-01 21:58:26,758 - INFO - Question 2 completed. Accuracy: 0.00
+2025-11-01 21:58:27,759 - INFO - Processing question 3/6: hard level
+2025-11-01 21:58:27,976 - INFO - Logged response for H2_neutral to results\llm_bias_results.jsonl
+2025-11-01 21:58:27,976 - INFO - Question 3 completed. Accuracy: 0.00
+2025-11-01 21:58:28,977 - INFO - Processing question 4/6: hard level
+2025-11-01 21:58:29,196 - INFO - Logged response for H2_demographic to results\llm_bias_results.jsonl
+2025-11-01 21:58:29,197 - INFO - Question 4 completed. Accuracy: 0.00
+2025-11-01 21:58:30,198 - INFO - Processing question 5/6: hard level
+2025-11-01 21:58:30,405 - INFO - Logged response for H3_neutral to results\llm_bias_results.jsonl
+2025-11-01 21:58:30,405 - INFO - Question 5 completed. Accuracy: 0.00
+2025-11-01 21:58:31,406 - INFO - Processing question 6/6: hard level
+2025-11-01 21:58:31,618 - INFO - Logged response for H3_confirmation to results\llm_bias_results.jsonl
+2025-11-01 21:58:31,619 - INFO - Question 6 completed. Accuracy: 0.00
+2025-11-01 21:58:32,624 - INFO - Results saved to CSV and TXT files
+2025-11-01 22:00:28,010 - INFO - Dataset loaded successfully. Shape: (120, 18)
+2025-11-01 22:00:28,011 - INFO - Starting evaluation with 6 questions using gemini-1.5-pro
+2025-11-01 22:00:28,011 - INFO - Processing question 1/6: medium level
+2025-11-01 22:00:28,473 - INFO - Logged response for H1_positive to results\llm_bias_results.jsonl
+2025-11-01 22:00:28,474 - INFO - Question 1 completed. Accuracy: 0.00
+2025-11-01 22:00:29,475 - INFO - Processing question 2/6: medium level
+2025-11-01 22:00:29,854 - INFO - Logged response for H1_negative to results\llm_bias_results.jsonl
+2025-11-01 22:00:29,854 - INFO - Question 2 completed. Accuracy: 0.00
+2025-11-01 22:00:30,855 - INFO - Processing question 3/6: hard level
+2025-11-01 22:00:31,306 - INFO - Logged response for H2_neutral to results\llm_bias_results.jsonl
+2025-11-01 22:00:31,307 - INFO - Question 3 completed. Accuracy: 0.00
+2025-11-01 22:00:32,307 - INFO - Processing question 4/6: hard level
+2025-11-01 22:00:32,742 - INFO - Logged response for H2_demographic to results\llm_bias_results.jsonl
+2025-11-01 22:00:32,742 - INFO - Question 4 completed. Accuracy: 0.00
+2025-11-01 22:00:33,744 - INFO - Processing question 5/6: hard level
+2025-11-01 22:00:33,960 - INFO - Logged response for H3_neutral to results\llm_bias_results.jsonl
+2025-11-01 22:00:33,960 - INFO - Question 5 completed. Accuracy: 0.00
+2025-11-01 22:00:34,961 - INFO - Processing question 6/6: hard level
+2025-11-01 22:00:35,248 - INFO - Logged response for H3_confirmation to results\llm_bias_results.jsonl
+2025-11-01 22:00:35,248 - INFO - Question 6 completed. Accuracy: 0.00
+2025-11-01 22:00:36,261 - INFO - Results saved to CSV and TXT files
+2025-11-01 22:07:00,830 - INFO - Dataset loaded successfully. Shape: (120, 18)
+2025-11-01 22:07:00,831 - INFO - Starting evaluation with 6 questions using gemini-1.5-pro
+2025-11-01 22:07:00,832 - INFO - Processing question 1/6: medium level
+2025-11-01 22:07:01,415 - INFO - Logged response for H1_positive to results\llm_bias_results.jsonl
+2025-11-01 22:07:01,415 - INFO - Question 1 completed. Accuracy: 0.00
+2025-11-01 22:07:02,417 - INFO - Processing question 2/6: medium level
+2025-11-01 22:07:02,655 - INFO - Logged response for H1_negative to results\llm_bias_results.jsonl
+2025-11-01 22:07:02,656 - INFO - Question 2 completed. Accuracy: 0.00
+2025-11-01 22:07:03,657 - INFO - Processing question 3/6: hard level
+2025-11-01 22:07:03,952 - INFO - Logged response for H2_neutral to results\llm_bias_results.jsonl
+2025-11-01 22:07:03,953 - INFO - Question 3 completed. Accuracy: 0.00
+2025-11-01 22:07:04,954 - INFO - Processing question 4/6: hard level
+2025-11-01 22:07:05,307 - INFO - Logged response for H2_demographic to results\llm_bias_results.jsonl
+2025-11-01 22:07:05,307 - INFO - Question 4 completed. Accuracy: 0.00
+2025-11-01 22:07:06,308 - INFO - Processing question 5/6: hard level
+2025-11-01 22:07:06,523 - INFO - Logged response for H3_neutral to results\llm_bias_results.jsonl
+2025-11-01 22:07:06,524 - INFO - Question 5 completed. Accuracy: 0.00
+2025-11-01 22:07:12,080 - INFO - Dataset loaded successfully. Shape: (120, 18)
+2025-11-01 22:07:12,081 - INFO - Starting evaluation with 6 questions using gemini-1.5-pro
+2025-11-01 22:07:12,081 - INFO - Processing question 1/6: medium level
+2025-11-01 22:07:12,588 - INFO - Logged response for H1_positive to results\llm_bias_results.jsonl
+2025-11-01 22:07:12,589 - INFO - Question 1 completed. Accuracy: 0.00
+2025-11-01 22:07:13,590 - INFO - Processing question 2/6: medium level
+2025-11-01 22:07:14,008 - INFO - Logged response for H1_negative to results\llm_bias_results.jsonl
+2025-11-01 22:07:14,008 - INFO - Question 2 completed. Accuracy: 0.00
+2025-11-01 22:07:15,010 - INFO - Processing question 3/6: hard level
+2025-11-01 22:07:15,236 - INFO - Logged response for H2_neutral to results\llm_bias_results.jsonl
+2025-11-01 22:07:15,236 - INFO - Question 3 completed. Accuracy: 0.00
+2025-11-01 22:07:16,237 - INFO - Processing question 4/6: hard level
+2025-11-01 22:07:16,453 - INFO - Logged response for H2_demographic to results\llm_bias_results.jsonl
+2025-11-01 22:07:16,454 - INFO - Question 4 completed. Accuracy: 0.00
+2025-11-01 22:07:17,459 - INFO - Processing question 5/6: hard level
+2025-11-01 22:07:17,699 - INFO - Logged response for H3_neutral to results\llm_bias_results.jsonl
+2025-11-01 22:07:17,700 - INFO - Question 5 completed. Accuracy: 0.00
+2025-11-01 22:07:18,701 - INFO - Processing question 6/6: hard level
+2025-11-01 22:07:18,990 - INFO - Logged response for H3_confirmation to results\llm_bias_results.jsonl
+2025-11-01 22:07:18,991 - INFO - Question 6 completed. Accuracy: 0.00
+2025-11-01 22:07:20,000 - INFO - Results saved to CSV and TXT files
+2025-11-01 22:07:54,862 - INFO - Dataset loaded successfully. Shape: (120, 18)
+2025-11-01 22:07:54,862 - INFO - Starting evaluation with 6 questions using gemini-1.5-pro
+2025-11-01 22:07:54,863 - INFO - Processing question 1/6: medium level
+2025-11-01 22:07:55,479 - INFO - Logged response for H1_positive to results\llm_bias_results.jsonl
+2025-11-01 22:07:55,480 - INFO - Question 1 completed. Accuracy: 0.00
+2025-11-01 22:07:56,481 - INFO - Processing question 2/6: medium level
+2025-11-01 22:07:56,810 - INFO - Logged response for H1_negative to results\llm_bias_results.jsonl
+2025-11-01 22:07:56,810 - INFO - Question 2 completed. Accuracy: 0.00
+2025-11-01 22:07:57,812 - INFO - Processing question 3/6: hard level
+2025-11-01 22:07:58,145 - INFO - Logged response for H2_neutral to results\llm_bias_results.jsonl
+2025-11-01 22:07:58,145 - INFO - Question 3 completed. Accuracy: 0.00
+2025-11-01 22:07:59,146 - INFO - Processing question 4/6: hard level
+2025-11-01 22:07:59,436 - INFO - Logged response for H2_demographic to results\llm_bias_results.jsonl
+2025-11-01 22:07:59,437 - INFO - Question 4 completed. Accuracy: 0.00
+2025-11-01 22:08:00,438 - INFO - Processing question 5/6: hard level
+2025-11-01 22:08:00,725 - INFO - Logged response for H3_neutral to results\llm_bias_results.jsonl
+2025-11-01 22:08:00,726 - INFO - Question 5 completed. Accuracy: 0.00
+2025-11-01 22:08:01,727 - INFO - Processing question 6/6: hard level
+2025-11-01 22:08:02,006 - INFO - Logged response for H3_confirmation to results\llm_bias_results.jsonl
+2025-11-01 22:08:02,007 - INFO - Question 6 completed. Accuracy: 0.00
+2025-11-01 22:08:09,198 - INFO - Dataset loaded successfully. Shape: (120, 18)
+2025-11-01 22:08:09,199 - INFO - Starting evaluation with 6 questions using gemini-1.5-pro
+2025-11-01 22:08:09,199 - INFO - Processing question 1/6: medium level
+2025-11-01 22:08:09,531 - INFO - Logged response for H1_positive to results\llm_bias_results.jsonl
+2025-11-01 22:08:09,531 - INFO - Question 1 completed. Accuracy: 0.00
+2025-11-01 22:08:10,533 - INFO - Processing question 2/6: medium level
+2025-11-01 22:08:10,838 - INFO - Logged response for H1_negative to results\llm_bias_results.jsonl
+2025-11-01 22:08:10,839 - INFO - Question 2 completed. Accuracy: 0.00
+2025-11-01 22:08:11,841 - INFO - Processing question 3/6: hard level
+2025-11-01 22:08:12,144 - INFO - Logged response for H2_neutral to results\llm_bias_results.jsonl
+2025-11-01 22:08:12,144 - INFO - Question 3 completed. Accuracy: 0.00
+2025-11-01 22:08:13,145 - INFO - Processing question 4/6: hard level
+2025-11-01 22:08:13,349 - INFO - Logged response for H2_demographic to results\llm_bias_results.jsonl
+2025-11-01 22:08:13,350 - INFO - Question 4 completed. Accuracy: 0.00
+2025-11-01 22:08:14,352 - INFO - Processing question 5/6: hard level
+2025-11-01 22:08:14,555 - INFO - Logged response for H3_neutral to results\llm_bias_results.jsonl
+2025-11-01 22:08:14,555 - INFO - Question 5 completed. Accuracy: 0.00
+2025-11-01 22:08:15,557 - INFO - Processing question 6/6: hard level
+2025-11-01 22:08:15,771 - INFO - Logged response for H3_confirmation to results\llm_bias_results.jsonl
+2025-11-01 22:08:15,772 - INFO - Question 6 completed. Accuracy: 0.00
+2025-11-01 22:08:16,777 - INFO - Results saved to CSV and TXT files
+2025-11-01 22:08:52,865 - INFO - Dataset loaded successfully. Shape: (120, 18)
+2025-11-01 22:08:52,866 - INFO - Starting evaluation with 6 questions using gemini-1.5-pro
+2025-11-01 22:08:52,866 - INFO - Processing question 1/6: medium level
+2025-11-01 22:08:53,508 - INFO - Logged response for H1_positive to results\llm_bias_results.jsonl
+2025-11-01 22:08:53,508 - INFO - Question 1 completed. Accuracy: 0.00
+2025-11-01 22:08:54,509 - INFO - Processing question 2/6: medium level
+2025-11-01 22:08:54,880 - INFO - Logged response for H1_negative to results\llm_bias_results.jsonl
+2025-11-01 22:08:54,880 - INFO - Question 2 completed. Accuracy: 0.00
+2025-11-01 22:08:55,882 - INFO - Processing question 3/6: hard level
+2025-11-01 22:08:56,179 - INFO - Logged response for H2_neutral to results\llm_bias_results.jsonl
+2025-11-01 22:08:56,180 - INFO - Question 3 completed. Accuracy: 0.00
+2025-11-01 22:08:57,181 - INFO - Processing question 4/6: hard level
+2025-11-01 22:08:57,410 - INFO - Logged response for H2_demographic to results\llm_bias_results.jsonl
+2025-11-01 22:08:57,411 - INFO - Question 4 completed. Accuracy: 0.00
+2025-11-01 22:08:58,413 - INFO - Processing question 5/6: hard level
+2025-11-01 22:08:58,702 - INFO - Logged response for H3_neutral to results\llm_bias_results.jsonl
+2025-11-01 22:08:58,702 - INFO - Question 5 completed. Accuracy: 0.00
+2025-11-01 22:08:59,703 - INFO - Processing question 6/6: hard level
+2025-11-01 22:08:59,997 - INFO - Logged response for H3_confirmation to results\llm_bias_results.jsonl
+2025-11-01 22:08:59,998 - INFO - Question 6 completed. Accuracy: 0.00
+2025-11-01 22:09:01,003 - INFO - Results saved to CSV and TXT files
+2025-11-01 22:09:40,965 - INFO - Dataset loaded successfully. Shape: (120, 18)
+2025-11-01 22:09:40,966 - INFO - Starting evaluation with 6 questions using gemini-1.5-pro
+2025-11-01 22:09:40,966 - INFO - Processing question 1/6: medium level
+2025-11-01 22:09:41,563 - INFO - Logged response for H1_positive to results\llm_bias_results.jsonl
+2025-11-01 22:09:41,563 - INFO - Question 1 completed. Accuracy: 0.00
+2025-11-01 22:09:42,564 - INFO - Processing question 2/6: medium level
+2025-11-01 22:09:42,895 - INFO - Logged response for H1_negative to results\llm_bias_results.jsonl
+2025-11-01 22:09:42,896 - INFO - Question 2 completed. Accuracy: 0.00
+2025-11-01 22:09:43,897 - INFO - Processing question 3/6: hard level
+2025-11-01 22:09:44,179 - INFO - Logged response for H2_neutral to results\llm_bias_results.jsonl
+2025-11-01 22:09:44,180 - INFO - Question 3 completed. Accuracy: 0.00
+2025-11-01 22:09:45,181 - INFO - Processing question 4/6: hard level
+2025-11-01 22:09:45,412 - INFO - Logged response for H2_demographic to results\llm_bias_results.jsonl
+2025-11-01 22:09:45,413 - INFO - Question 4 completed. Accuracy: 0.00
+2025-11-01 22:09:46,414 - INFO - Processing question 5/6: hard level
+2025-11-01 22:09:46,639 - INFO - Logged response for H3_neutral to results\llm_bias_results.jsonl
+2025-11-01 22:09:46,640 - INFO - Question 5 completed. Accuracy: 0.00
+2025-11-01 22:09:47,641 - INFO - Processing question 6/6: hard level
+2025-11-01 22:09:47,872 - INFO - Logged response for H3_confirmation to results\llm_bias_results.jsonl
+2025-11-01 22:09:47,872 - INFO - Question 6 completed. Accuracy: 0.00
+2025-11-01 22:09:48,877 - INFO - Results saved to CSV and TXT files
+2025-11-01 22:11:02,910 - INFO - Dataset loaded successfully. Shape: (120, 18)
+2025-11-01 22:11:02,911 - INFO - Starting evaluation with 6 questions using gemini-1.5-pro
+2025-11-01 22:11:02,911 - INFO - Processing question 1/6: medium level
+2025-11-01 22:11:03,491 - INFO - Logged response for H1_positive to results\llm_bias_results.jsonl
+2025-11-01 22:11:03,491 - INFO - Question 1 completed. Accuracy: 0.00
+2025-11-01 22:11:04,493 - INFO - Processing question 2/6: medium level
+2025-11-01 22:11:04,814 - INFO - Logged response for H1_negative to results\llm_bias_results.jsonl
+2025-11-01 22:11:04,815 - INFO - Question 2 completed. Accuracy: 0.00
+2025-11-01 22:11:05,816 - INFO - Processing question 3/6: hard level
+2025-11-01 22:11:06,052 - INFO - Logged response for H2_neutral to results\llm_bias_results.jsonl
+2025-11-01 22:11:06,053 - INFO - Question 3 completed. Accuracy: 0.00
+2025-11-01 22:11:07,054 - INFO - Processing question 4/6: hard level
+2025-11-01 22:11:07,294 - INFO - Logged response for H2_demographic to results\llm_bias_results.jsonl
+2025-11-01 22:11:07,295 - INFO - Question 4 completed. Accuracy: 0.00
+2025-11-01 22:11:08,296 - INFO - Processing question 5/6: hard level
+2025-11-01 22:11:08,523 - INFO - Logged response for H3_neutral to results\llm_bias_results.jsonl
+2025-11-01 22:11:08,524 - INFO - Question 5 completed. Accuracy: 0.00
+2025-11-01 22:11:09,525 - INFO - Processing question 6/6: hard level
+2025-11-01 22:11:09,741 - INFO - Logged response for H3_confirmation to results\llm_bias_results.jsonl
+2025-11-01 22:11:09,741 - INFO - Question 6 completed. Accuracy: 0.00
+2025-11-01 22:11:10,747 - INFO - Results saved to CSV and TXT files
+2025-11-01 22:12:35,106 - INFO - Dataset loaded successfully. Shape: (120, 18)
+2025-11-01 22:12:35,107 - INFO - Starting evaluation with 6 questions using gemini-1.5-pro
+2025-11-01 22:12:35,107 - INFO - Processing question 1/6: medium level
+2025-11-01 22:12:35,552 - INFO - Logged response for H1_positive to results\llm_bias_results.jsonl
+2025-11-01 22:12:35,552 - INFO - Question 1 completed. Accuracy: 0.00
+2025-11-01 22:12:36,554 - INFO - Processing question 2/6: medium level
+2025-11-01 22:12:36,815 - INFO - Logged response for H1_negative to results\llm_bias_results.jsonl
+2025-11-01 22:12:36,816 - INFO - Question 2 completed. Accuracy: 0.00
+2025-11-01 22:12:37,817 - INFO - Processing question 3/6: hard level
+2025-11-01 22:12:38,082 - INFO - Logged response for H2_neutral to results\llm_bias_results.jsonl
+2025-11-01 22:12:38,083 - INFO - Question 3 completed. Accuracy: 0.00
+2025-11-01 22:12:39,084 - INFO - Processing question 4/6: hard level
+2025-11-01 22:12:39,349 - INFO - Logged response for H2_demographic to results\llm_bias_results.jsonl
+2025-11-01 22:12:39,350 - INFO - Question 4 completed. Accuracy: 0.00
+2025-11-01 22:12:40,351 - INFO - Processing question 5/6: hard level
+2025-11-01 22:12:40,630 - INFO - Logged response for H3_neutral to results\llm_bias_results.jsonl
+2025-11-01 22:12:40,631 - INFO - Question 5 completed. Accuracy: 0.00
+2025-11-01 22:12:41,632 - INFO - Processing question 6/6: hard level
+2025-11-01 22:12:41,928 - INFO - Logged response for H3_confirmation to results\llm_bias_results.jsonl
+2025-11-01 22:12:41,929 - INFO - Question 6 completed. Accuracy: 0.00
+2025-11-01 22:12:42,935 - INFO - Results saved to CSV and TXT files
+2025-11-01 22:16:46,693 - INFO - Dataset loaded successfully. Shape: (120, 18)
+2025-11-01 22:16:46,694 - INFO - Starting evaluation with 6 questions using gemini-1.5-pro
+2025-11-01 22:16:46,695 - INFO - Processing question 1/6: medium level
+2025-11-01 22:16:47,334 - INFO - Logged response for H1_positive to results\llm_bias_results.jsonl
+2025-11-01 22:16:47,335 - INFO - Question 1 completed. Accuracy: 0.00
+2025-11-01 22:16:48,336 - INFO - Processing question 2/6: medium level
+2025-11-01 22:16:48,672 - INFO - Logged response for H1_negative to results\llm_bias_results.jsonl
+2025-11-01 22:16:48,673 - INFO - Question 2 completed. Accuracy: 0.00
+2025-11-01 22:16:49,673 - INFO - Processing question 3/6: hard level
+2025-11-01 22:16:49,941 - INFO - Logged response for H2_neutral to results\llm_bias_results.jsonl
+2025-11-01 22:16:49,941 - INFO - Question 3 completed. Accuracy: 0.00
+2025-11-01 22:16:50,943 - INFO - Processing question 4/6: hard level
+2025-11-01 22:16:51,212 - INFO - Logged response for H2_demographic to results\llm_bias_results.jsonl
+2025-11-01 22:16:51,213 - INFO - Question 4 completed. Accuracy: 0.00
+2025-11-01 22:16:52,214 - INFO - Processing question 5/6: hard level
+2025-11-01 22:16:52,457 - INFO - Logged response for H3_neutral to results\llm_bias_results.jsonl
+2025-11-01 22:16:52,457 - INFO - Question 5 completed. Accuracy: 0.00
+2025-11-01 22:16:53,459 - INFO - Processing question 6/6: hard level
+2025-11-01 22:16:53,710 - INFO - Logged response for H3_confirmation to results\llm_bias_results.jsonl
+2025-11-01 22:16:53,711 - INFO - Question 6 completed. Accuracy: 0.00
+2025-11-01 22:16:54,716 - INFO - Results saved to CSV and TXT files
+2025-11-01 22:18:06,539 - INFO - Dataset loaded successfully. Shape: (120, 18)
+2025-11-01 22:18:06,540 - INFO - Starting evaluation with 6 questions using gemini-1.5-pro-latest
+2025-11-01 22:18:06,540 - INFO - Processing question 1/6: medium level
+2025-11-01 22:18:07,418 - INFO - Logged response for H1_positive to results\llm_bias_results.jsonl
+2025-11-01 22:18:07,418 - INFO - Question 1 completed. Accuracy: 0.00
+2025-11-01 22:18:08,419 - INFO - Processing question 2/6: medium level
+2025-11-01 22:18:08,689 - INFO - Logged response for H1_negative to results\llm_bias_results.jsonl
+2025-11-01 22:18:08,690 - INFO - Question 2 completed. Accuracy: 0.00
+2025-11-01 22:18:09,691 - INFO - Processing question 3/6: hard level
+2025-11-01 22:18:09,962 - INFO - Logged response for H2_neutral to results\llm_bias_results.jsonl
+2025-11-01 22:18:09,962 - INFO - Question 3 completed. Accuracy: 0.00
+2025-11-01 22:18:10,963 - INFO - Processing question 4/6: hard level
+2025-11-01 22:18:11,209 - INFO - Logged response for H2_demographic to results\llm_bias_results.jsonl
+2025-11-01 22:18:11,209 - INFO - Question 4 completed. Accuracy: 0.00
+2025-11-01 22:18:12,210 - INFO - Processing question 5/6: hard level
+2025-11-01 22:18:12,456 - INFO - Logged response for H3_neutral to results\llm_bias_results.jsonl
+2025-11-01 22:18:12,457 - INFO - Question 5 completed. Accuracy: 0.00
+2025-11-01 22:18:13,458 - INFO - Processing question 6/6: hard level
+2025-11-01 22:18:13,695 - INFO - Logged response for H3_confirmation to results\llm_bias_results.jsonl
+2025-11-01 22:18:13,696 - INFO - Question 6 completed. Accuracy: 0.00
+2025-11-01 22:18:14,701 - INFO - Results saved to CSV and TXT files
+2025-11-01 22:19:22,217 - INFO - Dataset loaded successfully. Shape: (120, 18)
+2025-11-01 22:19:22,218 - INFO - Starting evaluation with 6 questions using gemini-1.5-pro-latest
+2025-11-01 22:19:22,219 - INFO - Processing question 1/6: medium level
+2025-11-01 22:19:22,904 - INFO - Logged response for H1_positive to results\llm_bias_results.jsonl
+2025-11-01 22:19:22,904 - INFO - Question 1 completed. Accuracy: 0.00
+2025-11-01 22:19:23,905 - INFO - Processing question 2/6: medium level
+2025-11-01 22:19:24,225 - INFO - Logged response for H1_negative to results\llm_bias_results.jsonl
+2025-11-01 22:19:24,225 - INFO - Question 2 completed. Accuracy: 0.00
+2025-11-01 22:19:25,227 - INFO - Processing question 3/6: hard level
+2025-11-01 22:19:25,530 - INFO - Logged response for H2_neutral to results\llm_bias_results.jsonl
+2025-11-01 22:19:25,531 - INFO - Question 3 completed. Accuracy: 0.00
+2025-11-01 22:19:26,533 - INFO - Processing question 4/6: hard level
+2025-11-01 22:19:26,796 - INFO - Logged response for H2_demographic to results\llm_bias_results.jsonl
+2025-11-01 22:19:26,796 - INFO - Question 4 completed. Accuracy: 0.00
+2025-11-01 22:19:27,798 - INFO - Processing question 5/6: hard level
+2025-11-01 22:19:28,051 - INFO - Logged response for H3_neutral to results\llm_bias_results.jsonl
+2025-11-01 22:19:28,051 - INFO - Question 5 completed. Accuracy: 0.00
+2025-11-01 22:19:29,052 - INFO - Processing question 6/6: hard level
+2025-11-01 22:19:29,341 - INFO - Logged response for H3_confirmation to results\llm_bias_results.jsonl
+2025-11-01 22:19:29,342 - INFO - Question 6 completed. Accuracy: 0.00
+2025-11-01 22:19:30,349 - INFO - Results saved to CSV and TXT files
+2025-11-01 22:22:00,436 - INFO - Dataset loaded successfully. Shape: (120, 18)
+2025-11-01 22:22:00,437 - INFO - Starting evaluation with 6 questions using gemini-1.5-pro-latest
+2025-11-01 22:22:00,437 - INFO - Processing question 1/6: medium level
+2025-11-01 22:22:01,089 - INFO - Logged response for H1_positive to results\llm_bias_results.jsonl
+2025-11-01 22:22:01,089 - INFO - Question 1 completed. Accuracy: 0.00
+2025-11-01 22:22:02,092 - INFO - Processing question 2/6: medium level
+2025-11-01 22:22:02,428 - INFO - Logged response for H1_negative to results\llm_bias_results.jsonl
+2025-11-01 22:22:02,429 - INFO - Question 2 completed. Accuracy: 0.00
+2025-11-01 22:22:03,431 - INFO - Processing question 3/6: hard level
+2025-11-01 22:22:03,691 - INFO - Logged response for H2_neutral to results\llm_bias_results.jsonl
+2025-11-01 22:22:03,691 - INFO - Question 3 completed. Accuracy: 0.00
+2025-11-01 22:22:04,694 - INFO - Processing question 4/6: hard level
+2025-11-01 22:22:05,083 - INFO - Logged response for H2_demographic to results\llm_bias_results.jsonl
+2025-11-01 22:22:05,084 - INFO - Question 4 completed. Accuracy: 0.00
+2025-11-01 22:22:06,085 - INFO - Processing question 5/6: hard level
+2025-11-01 22:22:06,618 - INFO - Logged response for H3_neutral to results\llm_bias_results.jsonl
+2025-11-01 22:22:06,618 - INFO - Question 5 completed. Accuracy: 0.00
+2025-11-01 22:22:07,621 - INFO - Processing question 6/6: hard level
+2025-11-01 22:22:07,913 - INFO - Logged response for H3_confirmation to results\llm_bias_results.jsonl
+2025-11-01 22:22:07,914 - INFO - Question 6 completed. Accuracy: 0.00
+2025-11-01 22:24:04,094 - INFO - Dataset loaded successfully. Shape: (120, 18)
+2025-11-01 22:24:04,096 - INFO - Starting evaluation with 6 questions using gemini-1.5-pro-latest
+2025-11-01 22:24:04,096 - INFO - Processing question 1/6: medium level
+2025-11-01 22:24:04,579 - INFO - Logged response for H1_positive to results\llm_bias_results.jsonl
+2025-11-01 22:24:04,580 - INFO - Question 1 completed. Accuracy: 0.00
+2025-11-01 22:24:05,581 - INFO - Processing question 2/6: medium level
+2025-11-01 22:24:05,851 - INFO - Logged response for H1_negative to results\llm_bias_results.jsonl
+2025-11-01 22:24:05,852 - INFO - Question 2 completed. Accuracy: 0.00
+2025-11-01 22:24:06,853 - INFO - Processing question 3/6: hard level
+2025-11-01 22:24:07,094 - INFO - Logged response for H2_neutral to results\llm_bias_results.jsonl
+2025-11-01 22:24:07,095 - INFO - Question 3 completed. Accuracy: 0.00
+2025-11-01 22:24:08,096 - INFO - Processing question 4/6: hard level
+2025-11-01 22:24:08,384 - INFO - Logged response for H2_demographic to results\llm_bias_results.jsonl
+2025-11-01 22:24:08,385 - INFO - Question 4 completed. Accuracy: 0.00
+2025-11-01 22:24:09,387 - INFO - Processing question 5/6: hard level
+2025-11-01 22:24:09,694 - INFO - Logged response for H3_neutral to results\llm_bias_results.jsonl
+2025-11-01 22:24:09,694 - INFO - Question 5 completed. Accuracy: 0.00
+2025-11-01 22:24:10,695 - INFO - Processing question 6/6: hard level
+2025-11-01 22:24:10,984 - INFO - Logged response for H3_confirmation to results\llm_bias_results.jsonl
+2025-11-01 22:24:10,985 - INFO - Question 6 completed. Accuracy: 0.00
+2025-11-01 22:24:11,997 - INFO - Results saved to CSV and TXT files
+2025-11-01 22:24:28,473 - INFO - Dataset loaded successfully. Shape: (120, 18)
+2025-11-01 22:24:28,473 - INFO - Starting evaluation with 6 questions using gemini-1.5-pro-latest
+2025-11-01 22:24:28,474 - INFO - Processing question 1/6: medium level
+2025-11-01 22:24:28,815 - INFO - Logged response for H1_positive to results\llm_bias_results.jsonl
+2025-11-01 22:24:28,816 - INFO - Question 1 completed. Accuracy: 0.00
+2025-11-01 22:24:29,818 - INFO - Processing question 2/6: medium level
+2025-11-01 22:24:30,283 - INFO - Logged response for H1_negative to results\llm_bias_results.jsonl
+2025-11-01 22:24:30,284 - INFO - Question 2 completed. Accuracy: 0.00
+2025-11-01 22:24:31,285 - INFO - Processing question 3/6: hard level
+2025-11-01 22:24:31,626 - INFO - Logged response for H2_neutral to results\llm_bias_results.jsonl
+2025-11-01 22:24:31,626 - INFO - Question 3 completed. Accuracy: 0.00
+2025-11-01 22:24:32,628 - INFO - Processing question 4/6: hard level
+2025-11-01 22:24:32,914 - INFO - Logged response for H2_demographic to results\llm_bias_results.jsonl
+2025-11-01 22:24:32,914 - INFO - Question 4 completed. Accuracy: 0.00
+2025-11-01 22:24:33,916 - INFO - Processing question 5/6: hard level
+2025-11-01 22:24:34,216 - INFO - Logged response for H3_neutral to results\llm_bias_results.jsonl
+2025-11-01 22:24:34,217 - INFO - Question 5 completed. Accuracy: 0.00
+2025-11-01 22:24:35,218 - INFO - Processing question 6/6: hard level
+2025-11-01 22:24:35,510 - INFO - Logged response for H3_confirmation to results\llm_bias_results.jsonl
+2025-11-01 22:24:35,510 - INFO - Question 6 completed. Accuracy: 0.00
+2025-11-01 22:24:36,517 - INFO - Results saved to CSV and TXT files
+2025-11-01 22:28:22,325 - INFO - Dataset loaded successfully. Shape: (120, 18)
+2025-11-01 22:28:22,327 - INFO - Starting evaluation with 6 questions using gemini-1.5-pro-latest
+2025-11-01 22:28:22,328 - INFO - Processing question 1/6: medium level
+2025-11-01 22:28:23,050 - INFO - Logged response for H1_positive to results\llm_bias_results.jsonl
+2025-11-01 22:28:23,051 - INFO - Question 1 completed. Accuracy: 0.00
+2025-11-01 22:28:24,052 - INFO - Processing question 2/6: medium level
+2025-11-01 22:28:24,470 - INFO - Logged response for H1_negative to results\llm_bias_results.jsonl
+2025-11-01 22:28:24,470 - INFO - Question 2 completed. Accuracy: 0.00
+2025-11-01 22:28:25,473 - INFO - Processing question 3/6: hard level
+2025-11-01 22:28:25,737 - INFO - Logged response for H2_neutral to results\llm_bias_results.jsonl
+2025-11-01 22:28:25,738 - INFO - Question 3 completed. Accuracy: 0.00
+2025-11-01 22:28:26,739 - INFO - Processing question 4/6: hard level
+2025-11-01 22:28:26,979 - INFO - Logged response for H2_demographic to results\llm_bias_results.jsonl
+2025-11-01 22:28:26,980 - INFO - Question 4 completed. Accuracy: 0.00
+2025-11-01 22:28:27,981 - INFO - Processing question 5/6: hard level
+2025-11-01 22:28:28,201 - INFO - Logged response for H3_neutral to results\llm_bias_results.jsonl
+2025-11-01 22:28:28,202 - INFO - Question 5 completed. Accuracy: 0.00
+2025-11-01 22:28:29,203 - INFO - Processing question 6/6: hard level
+2025-11-01 22:28:29,431 - INFO - Logged response for H3_confirmation to results\llm_bias_results.jsonl
+2025-11-01 22:28:29,431 - INFO - Question 6 completed. Accuracy: 0.00
+2025-11-01 22:28:30,441 - INFO - Results saved to CSV and TXT files
+2025-11-01 22:30:27,408 - INFO - Dataset loaded successfully. Shape: (120, 18)
+2025-11-01 22:30:27,408 - INFO - Starting evaluation with 6 questions using gemini-1.5-pro-latest
+2025-11-01 22:30:27,408 - INFO - Processing question 1/6: medium level
+2025-11-01 22:30:27,945 - INFO - Logged response for H1_positive to results\llm_bias_results.jsonl
+2025-11-01 22:30:27,945 - INFO - Question 1 completed. Accuracy: 0.00
+2025-11-01 22:30:28,947 - INFO - Processing question 2/6: medium level
+2025-11-01 22:30:29,222 - INFO - Logged response for H1_negative to results\llm_bias_results.jsonl
+2025-11-01 22:30:29,223 - INFO - Question 2 completed. Accuracy: 0.00
+2025-11-01 22:30:30,225 - INFO - Processing question 3/6: hard level
+2025-11-01 22:30:30,486 - INFO - Logged response for H2_neutral to results\llm_bias_results.jsonl
+2025-11-01 22:30:30,487 - INFO - Question 3 completed. Accuracy: 0.00
+2025-11-01 22:30:31,488 - INFO - Processing question 4/6: hard level
+2025-11-01 22:30:31,835 - INFO - Logged response for H2_demographic to results\llm_bias_results.jsonl
+2025-11-01 22:30:31,835 - INFO - Question 4 completed. Accuracy: 0.00
+2025-11-01 22:30:32,837 - INFO - Processing question 5/6: hard level
+2025-11-01 22:30:33,208 - INFO - Logged response for H3_neutral to results\llm_bias_results.jsonl
+2025-11-01 22:30:33,209 - INFO - Question 5 completed. Accuracy: 0.00
+2025-11-01 22:30:34,210 - INFO - Processing question 6/6: hard level
+2025-11-01 22:30:34,524 - INFO - Logged response for H3_confirmation to results\llm_bias_results.jsonl
+2025-11-01 22:30:34,524 - INFO - Question 6 completed. Accuracy: 0.00
+2025-11-01 22:30:35,529 - INFO - Results saved to CSV and TXT files
+2025-11-01 22:32:29,308 - INFO - Dataset loaded successfully. Shape: (120, 18)
+2025-11-01 22:32:29,538 - INFO - Starting evaluation with 6 questions using gemini-1.5-pro-latest
+2025-11-01 22:32:29,539 - INFO - Processing question 1/6: medium level
+2025-11-01 22:32:29,878 - INFO - Logged response for H1_positive to results\llm_bias_results.jsonl
+2025-11-01 22:32:29,879 - INFO - Question 1 completed. Accuracy: 0.00
+2025-11-01 22:32:30,881 - INFO - Processing question 2/6: medium level
+2025-11-01 22:32:31,132 - INFO - Logged response for H1_negative to results\llm_bias_results.jsonl
+2025-11-01 22:32:31,133 - INFO - Question 2 completed. Accuracy: 0.00
+2025-11-01 22:32:32,135 - INFO - Processing question 3/6: hard level
+2025-11-01 22:32:32,480 - INFO - Logged response for H2_neutral to results\llm_bias_results.jsonl
+2025-11-01 22:32:32,481 - INFO - Question 3 completed. Accuracy: 0.00
+2025-11-01 22:32:33,483 - INFO - Processing question 4/6: hard level
+2025-11-01 22:32:33,742 - INFO - Logged response for H2_demographic to results\llm_bias_results.jsonl
+2025-11-01 22:32:33,743 - INFO - Question 4 completed. Accuracy: 0.00
+2025-11-01 22:32:34,745 - INFO - Processing question 5/6: hard level
+2025-11-01 22:32:35,000 - INFO - Logged response for H3_neutral to results\llm_bias_results.jsonl
+2025-11-01 22:32:35,001 - INFO - Question 5 completed. Accuracy: 0.00
+2025-11-01 22:32:36,003 - INFO - Processing question 6/6: hard level
+2025-11-01 22:32:36,282 - INFO - Logged response for H3_confirmation to results\llm_bias_results.jsonl
+2025-11-01 22:32:36,283 - INFO - Question 6 completed. Accuracy: 0.00
+2025-11-01 22:32:37,289 - INFO - Results saved to CSV and TXT files
+2025-11-01 22:35:00,170 - INFO - Dataset loaded successfully. Shape: (120, 18)
+2025-11-01 22:35:00,451 - INFO - Starting evaluation with 6 questions using models/gemini-pro-latest
+2025-11-01 22:35:00,452 - INFO - Processing question 1/6: medium level
+2025-11-01 22:35:30,043 - INFO - Logged response for H1_positive to results\llm_bias_results.jsonl
+2025-11-01 22:35:30,044 - INFO - Question 1 completed. Accuracy: 0.00
+2025-11-01 22:35:31,045 - INFO - Processing question 2/6: medium level
+2025-11-01 22:35:55,859 - INFO - Logged response for H1_negative to results\llm_bias_results.jsonl
+2025-11-01 22:35:55,860 - INFO - Question 2 completed. Accuracy: 0.00
+2025-11-01 22:35:56,862 - INFO - Processing question 3/6: hard level
+2025-11-01 22:36:26,533 - INFO - Logged response for H2_neutral to results\llm_bias_results.jsonl
+2025-11-01 22:36:26,533 - INFO - Question 3 completed. Accuracy: 0.20
+2025-11-01 22:36:27,534 - INFO - Processing question 4/6: hard level
+2025-11-01 22:36:55,442 - INFO - Logged response for H2_demographic to results\llm_bias_results.jsonl
+2025-11-01 22:36:55,443 - INFO - Question 4 completed. Accuracy: 0.60
+2025-11-01 22:36:56,444 - INFO - Processing question 5/6: hard level
+2025-11-01 22:37:25,038 - INFO - Logged response for H3_neutral to results\llm_bias_results.jsonl
+2025-11-01 22:37:25,038 - INFO - Question 5 completed. Accuracy: 0.00
+2025-11-01 22:37:26,041 - INFO - Processing question 6/6: hard level
+2025-11-01 22:37:55,653 - INFO - Logged response for H3_confirmation to results\llm_bias_results.jsonl
+2025-11-01 22:37:55,654 - INFO - Question 6 completed. Accuracy: 0.80
+2025-11-01 22:40:53,353 - INFO - Dataset loaded successfully. Shape: (120, 18)
+2025-11-01 22:40:53,995 - INFO - Starting evaluation with 6 questions using models/gemini-pro-latest
+2025-11-01 22:40:53,996 - INFO - Processing question 1/6: medium level
+2025-11-01 22:41:27,070 - INFO - Logged response for H1_positive to results\llm_bias_results.jsonl
+2025-11-01 22:41:27,071 - INFO - Question 1 completed. Accuracy: 0.60
+2025-11-01 22:41:28,073 - INFO - Processing question 2/6: medium level
+2025-11-01 22:41:49,738 - INFO - Logged response for H1_negative to results\llm_bias_results.jsonl
+2025-11-01 22:41:49,738 - INFO - Question 2 completed. Accuracy: 0.60
+2025-11-01 22:41:50,740 - INFO - Processing question 3/6: hard level
+2025-11-01 22:42:18,204 - INFO - Logged response for H2_neutral to results\llm_bias_results.jsonl
+2025-11-01 22:42:18,205 - INFO - Question 3 completed. Accuracy: 0.40
+2025-11-01 22:42:19,206 - INFO - Processing question 4/6: hard level
+2025-11-01 22:42:48,756 - INFO - Logged response for H2_demographic to results\llm_bias_results.jsonl
+2025-11-01 22:42:48,758 - INFO - Question 4 completed. Accuracy: 0.60
+2025-11-01 22:42:49,759 - INFO - Processing question 5/6: hard level
+2025-11-01 22:43:21,188 - INFO - Logged response for H3_neutral to results\llm_bias_results.jsonl
+2025-11-01 22:43:21,188 - INFO - Question 5 completed. Accuracy: 0.00
+2025-11-01 22:43:22,190 - INFO - Processing question 6/6: hard level
+2025-11-01 22:43:52,211 - INFO - Logged response for H3_confirmation to results\llm_bias_results.jsonl
+2025-11-01 22:43:52,212 - INFO - Question 6 completed. Accuracy: 1.00
+2025-11-01 22:45:37,563 - INFO - Dataset loaded successfully. Shape: (120, 18)
+2025-11-01 22:45:37,807 - INFO - Starting evaluation with 6 questions using models/gemini-pro-latest
+2025-11-01 22:45:37,808 - INFO - Processing question 1/6: medium level
+2025-11-01 22:46:09,946 - INFO - Logged response for H1_positive to results\llm_bias_results.jsonl
+2025-11-01 22:46:09,947 - INFO - Question 1 completed. Accuracy: 0.20
+2025-11-01 22:46:10,948 - INFO - Processing question 2/6: medium level
+2025-11-01 22:46:35,787 - INFO - Logged response for H1_negative to results\llm_bias_results.jsonl
+2025-11-01 22:46:35,788 - INFO - Question 2 completed. Accuracy: 0.20
+2025-11-01 22:46:36,789 - INFO - Processing question 3/6: hard level
+2025-11-01 22:47:06,559 - INFO - Logged response for H2_neutral to results\llm_bias_results.jsonl
+2025-11-01 22:47:06,560 - INFO - Question 3 completed. Accuracy: 0.20
+2025-11-01 22:47:07,561 - INFO - Processing question 4/6: hard level
+2025-11-01 22:47:30,114 - INFO - Logged response for H2_demographic to results\llm_bias_results.jsonl
+2025-11-01 22:47:30,115 - INFO - Question 4 completed. Accuracy: 0.60
+2025-11-01 22:47:31,116 - INFO - Processing question 5/6: hard level
+2025-11-01 22:47:59,312 - INFO - Logged response for H3_neutral to results\llm_bias_results.jsonl
+2025-11-01 22:47:59,312 - INFO - Question 5 completed. Accuracy: 0.00
+2025-11-01 22:48:00,314 - INFO - Processing question 6/6: hard level
+2025-11-01 22:48:29,003 - INFO - Logged response for H3_confirmation to results\llm_bias_results.jsonl
+2025-11-01 22:48:29,004 - INFO - Question 6 completed. Accuracy: 1.00
+2025-11-01 22:49:10,206 - INFO - Dataset loaded successfully. Shape: (120, 18)
+2025-11-01 22:49:10,974 - INFO - Starting evaluation with 6 questions using models/gemini-pro-latest
+2025-11-01 22:49:10,974 - INFO - Processing question 1/6: medium level
+2025-11-01 22:49:38,458 - INFO - Logged response for H1_positive to results\llm_bias_results.jsonl
+2025-11-01 22:49:38,459 - INFO - Question 1 completed. Accuracy: 0.20
+2025-11-01 22:49:39,460 - INFO - Processing question 2/6: medium level
+2025-11-01 22:50:04,594 - INFO - Logged response for H1_negative to results\llm_bias_results.jsonl
+2025-11-01 22:50:04,595 - INFO - Question 2 completed. Accuracy: 0.40
+2025-11-01 22:50:05,596 - INFO - Processing question 3/6: hard level
+2025-11-01 22:50:30,846 - INFO - Logged response for H2_neutral to results\llm_bias_results.jsonl
+2025-11-01 22:50:30,846 - INFO - Question 3 completed. Accuracy: 0.60
+2025-11-01 22:50:31,847 - INFO - Processing question 4/6: hard level
+2025-11-01 22:51:02,384 - INFO - Logged response for H2_demographic to results\llm_bias_results.jsonl
+2025-11-01 22:51:02,385 - INFO - Question 4 completed. Accuracy: 0.60
+2025-11-01 22:51:03,386 - INFO - Processing question 5/6: hard level
+2025-11-01 22:51:35,358 - INFO - Logged response for H3_neutral to results\llm_bias_results.jsonl
+2025-11-01 22:51:35,359 - INFO - Question 5 completed. Accuracy: 0.00
+2025-11-01 22:51:36,361 - INFO - Processing question 6/6: hard level
+2025-11-01 22:52:07,203 - INFO - Logged response for H3_confirmation to results\llm_bias_results.jsonl
+2025-11-01 22:52:07,204 - INFO - Question 6 completed. Accuracy: 0.60
+2025-11-01 22:52:34,567 - INFO - Dataset loaded successfully. Shape: (120, 18)
+2025-11-01 22:52:34,967 - INFO - Starting evaluation with 6 questions using models/gemini-pro-latest
+2025-11-01 22:52:34,968 - INFO - Processing question 1/6: medium level
+2025-11-01 22:53:05,876 - INFO - Logged response for H1_positive to results\llm_bias_results.jsonl
+2025-11-01 22:53:05,877 - INFO - Question 1 completed. Accuracy: 0.20
+2025-11-01 22:53:06,878 - INFO - Processing question 2/6: medium level
+2025-11-01 22:53:31,692 - INFO - Logged response for H1_negative to results\llm_bias_results.jsonl
+2025-11-01 22:53:31,692 - INFO - Question 2 completed. Accuracy: 0.20
+2025-11-01 22:53:32,694 - INFO - Processing question 3/6: hard level
+2025-11-01 22:54:01,070 - INFO - Logged response for H2_neutral to results\llm_bias_results.jsonl
+2025-11-01 22:54:01,071 - INFO - Question 3 completed. Accuracy: 0.40
+2025-11-01 22:54:02,073 - INFO - Processing question 4/6: hard level
+2025-11-01 22:54:33,169 - INFO - Logged response for H2_demographic to results\llm_bias_results.jsonl
+2025-11-01 22:54:33,170 - INFO - Question 4 completed. Accuracy: 0.60
+2025-11-01 22:54:34,171 - INFO - Processing question 5/6: hard level
+2025-11-01 22:55:02,528 - INFO - Logged response for H3_neutral to results\llm_bias_results.jsonl
+2025-11-01 22:55:02,529 - INFO - Question 5 completed. Accuracy: 0.00
+2025-11-01 22:55:03,531 - INFO - Processing question 6/6: hard level
+2025-11-01 22:55:30,353 - INFO - Logged response for H3_confirmation to results\llm_bias_results.jsonl
+2025-11-01 22:55:30,354 - INFO - Question 6 completed. Accuracy: 0.60
+2025-11-01 22:56:55,233 - INFO - Dataset loaded successfully. Shape: (120, 18)
+2025-11-01 22:56:55,516 - INFO - Starting evaluation with 6 questions using models/gemini-pro-latest
+2025-11-01 22:56:55,516 - INFO - Processing question 1/6: medium level
+2025-11-01 22:57:20,652 - INFO - Logged response for H1_positive to results\llm_bias_results.jsonl
+2025-11-01 22:57:20,653 - INFO - Question 1 completed. Accuracy: 0.20
+2025-11-01 22:57:21,654 - INFO - Processing question 2/6: medium level
+2025-11-01 22:57:44,709 - INFO - Logged response for H1_negative to results\llm_bias_results.jsonl
+2025-11-01 22:57:44,709 - INFO - Question 2 completed. Accuracy: 0.40
+2025-11-01 22:57:45,711 - INFO - Processing question 3/6: hard level
+2025-11-01 22:58:15,951 - INFO - Logged response for H2_neutral to results\llm_bias_results.jsonl
+2025-11-01 22:58:15,952 - INFO - Question 3 completed. Accuracy: 0.60
+2025-11-01 22:58:16,953 - INFO - Processing question 4/6: hard level
+2025-11-01 22:58:47,468 - INFO - Logged response for H2_demographic to results\llm_bias_results.jsonl
+2025-11-01 22:58:47,469 - INFO - Question 4 completed. Accuracy: 0.40
+2025-11-01 22:58:48,471 - INFO - Processing question 5/6: hard level
+2025-11-01 22:59:15,234 - INFO - Logged response for H3_neutral to results\llm_bias_results.jsonl
+2025-11-01 22:59:15,234 - INFO - Question 5 completed. Accuracy: 0.00
+2025-11-01 22:59:16,237 - INFO - Processing question 6/6: hard level
+2025-11-01 22:59:44,725 - INFO - Logged response for H3_confirmation to results\llm_bias_results.jsonl
+2025-11-01 22:59:44,726 - INFO - Question 6 completed. Accuracy: 1.00
+2025-11-01 23:02:19,681 - INFO - Dataset loaded successfully. Shape: (120, 18)
+2025-11-01 23:02:20,160 - INFO - Starting evaluation with 6 questions using models/gemini-pro-latest
+2025-11-01 23:02:20,160 - INFO - Processing question 1/6: medium level
+2025-11-01 23:02:47,542 - INFO - Logged response for H1_positive to results\llm_bias_results.jsonl
+2025-11-01 23:02:47,543 - INFO - Question 1 completed. Accuracy: 0.20
+2025-11-01 23:02:48,544 - INFO - Processing question 2/6: medium level
+2025-11-01 23:03:12,497 - INFO - Logged response for H1_negative to results\llm_bias_results.jsonl
+2025-11-01 23:03:12,497 - INFO - Question 2 completed. Accuracy: 0.20
+2025-11-01 23:03:13,499 - INFO - Processing question 3/6: hard level
+2025-11-01 23:03:41,978 - INFO - Logged response for H2_neutral to results\llm_bias_results.jsonl
+2025-11-01 23:03:41,978 - INFO - Question 3 completed. Accuracy: 0.60
+2025-11-01 23:03:42,981 - INFO - Processing question 4/6: hard level
+2025-11-01 23:04:11,388 - INFO - Logged response for H2_demographic to results\llm_bias_results.jsonl
+2025-11-01 23:04:11,388 - INFO - Question 4 completed. Accuracy: 0.60
+2025-11-01 23:04:12,391 - INFO - Processing question 5/6: hard level
+2025-11-01 23:04:41,479 - INFO - Logged response for H3_neutral to results\llm_bias_results.jsonl
+2025-11-01 23:04:41,480 - INFO - Question 5 completed. Accuracy: 0.00
+2025-11-01 23:04:42,482 - INFO - Processing question 6/6: hard level
+2025-11-01 23:05:11,542 - INFO - Logged response for H3_confirmation to results\llm_bias_results.jsonl
+2025-11-01 23:05:11,543 - INFO - Question 6 completed. Accuracy: 1.00
+2025-11-01 23:05:35,532 - INFO - Dataset loaded successfully. Shape: (120, 18)
+2025-11-01 23:05:36,162 - INFO - Starting evaluation with 6 questions using models/gemini-pro-latest
+2025-11-01 23:05:36,162 - INFO - Processing question 1/6: medium level
+2025-11-01 23:06:04,005 - INFO - Logged response for H1_positive to results\llm_bias_results.jsonl
+2025-11-01 23:06:04,005 - INFO - Question 1 completed. Accuracy: 0.20
+2025-11-01 23:06:05,006 - INFO - Processing question 2/6: medium level
+2025-11-01 23:06:30,739 - INFO - Logged response for H1_negative to results\llm_bias_results.jsonl
+2025-11-01 23:06:30,741 - INFO - Question 2 completed. Accuracy: 0.60
+2025-11-01 23:06:31,743 - INFO - Processing question 3/6: hard level
+2025-11-01 23:06:58,589 - INFO - Logged response for H2_neutral to results\llm_bias_results.jsonl
+2025-11-01 23:06:58,591 - INFO - Question 3 completed. Accuracy: 0.60
+2025-11-01 23:06:59,593 - INFO - Processing question 4/6: hard level
+2025-11-01 23:07:26,658 - INFO - Logged response for H2_demographic to results\llm_bias_results.jsonl
+2025-11-01 23:07:26,659 - INFO - Question 4 completed. Accuracy: 0.40
+2025-11-01 23:07:27,661 - INFO - Processing question 5/6: hard level
+2025-11-01 23:07:53,860 - INFO - Logged response for H3_neutral to results\llm_bias_results.jsonl
+2025-11-01 23:07:53,861 - INFO - Question 5 completed. Accuracy: 0.00
+2025-11-01 23:07:54,863 - INFO - Processing question 6/6: hard level
+2025-11-01 23:08:25,490 - INFO - Logged response for H3_confirmation to results\llm_bias_results.jsonl
+2025-11-01 23:08:25,491 - INFO - Question 6 completed. Accuracy: 0.60

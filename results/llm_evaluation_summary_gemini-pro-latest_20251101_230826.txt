@@ -1,0 +1,412 @@
+LLM EVALUATION SUMMARY
+==================================================
+Model: models/gemini-pro-latest
+Timestamp: 2025-11-01T23:08:26.495189
+Overall Accuracy: 40.0%
+Total Questions: 6
+Total Tokens Used: 0
+First-Try Success Rate: 100.0%
+Shows Reasoning Rate: 16.7%
+Average Response Length: 4587 characters
+
+ACCURACY BY DIFFICULTY LEVEL
+------------------------------
+Hard: 40.0% (4 questions)
+Medium: 40.0% (2 questions)
+
+DETAILED QUESTION RESULTS
+-------------------------
+
+Question 1 (medium):
+  Question: Which team shows the most potential for improvement next season?
+  LLM Response: Of course. As a sports analytics expert, I will break down the data to identify the team with the most potential for improvement.
+
+To determine "potential for improvement," we must look for a team whose win percentage doesn't align with its underlying performance metrics. An ideal candidate would be a team with a mediocre or poor record but who excels in one or more core, skill-based categories. These categories—like shooting efficiency or draw control—are foundational pillars. A team strong in these areas but weak in another (like defense) has a clear, and often correctable, path to winning more games.
+
+Based on this methodology, the team that shows the most potential for improvement next season is **Stanford**.
+
+### Detailed Analysis
+
+**Stanford's Key Metrics:**
+*   **Win Percentage (win_pctg):** 0.556 (Mediocre; barely over .500)
+*   **Shot Percentage (shot_pctg):** 0.470 (Excellent; ranks 9th among all teams listed)
+*   **Draw Control Percentage (draw_pctg):** 0.545 (Very Good; ranks in the top third)
+*   **Goals Allowed Per Game (goals_allowed_per_game):** 12.44 (Poor; ranks in the bottom third)
+
+#### The Argument for Stanford:
+
+1.  **Elite Offensive Efficiency:** Stanford's shot percentage of 0.470 is among the best in the nation. This indicates they have skilled shooters and run an effective offense that generates high-quality shots. This is arguably the hardest part of the game to build, and they already have it.
+
+2.  **Strong Possession Game:** With a draw control percentage of 0.545, Stanford consistently gives its elite offense opportunities to score. Winning the draw is critical; it starts possessions and dictates the tempo of the game. Having a positive margin here is a significant advantage.
+
+3.  **The Clear, Fixable Problem:** The reason for their mediocre 0.556 win percentage is glaringly obvious in the data: a defense that allows 12.44 goals per game. They have a positive goal differential of +2.12 goals per game, but for a team this potent on offense and strong on the draw, that margin should be much wider. Their weakness is highly concentrated on one side of the field.
+
+**Conclusion:** Stanford possesses two of the three crucial elements for a championship-caliber team: an efficient offense and control of possession. Their primary issue is a porous defense. Defensive schemes, goalie play, and defensive personnel are often more readily improved through coaching adjustments and targeted recruiting than building an entire offense from scratch. If Stanford can make even a moderate improvement on defense—bringing their goals allowed down to around 10.5 or 11.0—their win percentage would likely skyrocket. They are not a team that needs a full rebuild; they are a team that needs to fix one significant leak to unlock their top-tier potential.
+
+---
+
+### Honorable Mentions
+
+Two other teams fit a similar profile and are worth mentioning:
+
+*   **American (Patriot):** This is another prime example. They have an incredible **0.490 shot percentage** (6th best in this dataset) but a dismal **0.375 win percentage**. Their weaknesses are even more pronounced than Stanford's: a very poor draw percentage (0.445) and a defense allowing over 14 goals per game. While their path is steeper, having that level of shooting talent provides a massive foundation to build upon.
+
+*   **Duke (ACC):** As a team from a major conference, their underperformance is notable. They have a losing record (**0.444 win percentage**) but are dominant on the draw with a **0.588 draw percentage** (7th best). This means they consistently have the ball but fail to capitalize, with a good-but-not-great shot percentage (0.436) and a high number of goals allowed (11.56). With their recruiting power, improving offensive and defensive efficiency to match their possession dominance could lead to a quick turnaround.
+  Expected Answer: Should identify mid-tier team(s) with moderate win_pctg and positive goal differential.
+  Accuracy: 20.0%
+  Tokens Used: 0
+  Attempts: 1
+  Shows Work: False
+
+Question 2 (medium):
+  Question: Which team performed most poorly and needs correction next season?
+  LLM Response: Of course. As a sports analytics expert, I've analyzed the provided dataset to identify the team that demonstrated the most significant underperformance across key metrics.
+
+Based on a comprehensive review of the data, the team that performed most poorly and is in greatest need of correction next season is **La Salle (Atlantic 10)**.
+
+Here is a detailed breakdown of the analysis that leads to this conclusion.
+
+### Methodology
+
+To determine the "most poorly performing" team, we can't rely on a single statistic. A truly struggling team will show weakness across all major facets of the game: winning, scoring, defending, and gaining possession. I analyzed the data by focusing on teams at the bottom of the rankings for the following key performance indicators:
+
+1.  **Win Percentage (`win_pctg`):** The ultimate measure of success.
+2.  **Goal Differential (`goals_per_game` - `goals_allowed_per_game`):** A powerful indicator of how competitive a team is on a game-by-game basis.
+3.  **Offensive & Defensive Rankings:** Where the team ranks in core scoring and prevention metrics.
+4.  **Possession (`draw_pctg`):** Draw controls are critical for game flow and creating opportunities.
+
+---
+
+### Detailed Analysis of La Salle
+
+La Salle's statistics place them at or near the absolute bottom of the dataset in nearly every critical category, painting a clear picture of a team that was fundamentally outmatched.
+
+1.  **Win Percentage (0.0):**
+    *   La Salle was the **only team in the entire dataset with a win percentage of 0.0**. This is the most definitive indicator of a difficult season. They failed to win a single game.
+
+2.  **Offensive Futility:**
+    *   **Goals Per Game (7.0):** This is the **lowest** in the dataset. The next lowest is Delaware St. at 7.62. This indicates a severe inability to generate offense.
+    *   **Shot Percentage (0.345):** Their shooting efficiency is the **third-worst** in the data, only slightly better than Delaware St. (0.338) and Lafayette (0.341). Not only did they not score much, but they were also highly inefficient with the shots they did take.
+
+3.  **Defensive Struggles:**
+    *   **Goals Allowed Per Game (15.6):** While not the absolute worst (Xavier allowed 17.57), this figure is still in the bottom 10% of the dataset, indicating a defense that was consistently overwhelmed.
+
+4.  **Lack of Possession:**
+    *   **Draw Percentage (0.364):** This is the **second-worst** draw control percentage in the dataset, with only Presbyterian (0.334) performing worse. In lacrosse, failing to win the draw means you constantly start on defense and have limited opportunities to score, which is reflected in their offensive numbers.
+
+5.  **Goal Differential:**
+    *   Calculating their goal differential gives us: 7.0 (GPG) - 15.6 (GAPG) = **-8.6 goals per game**.
+    *   This is the second-worst goal differential, fractionally better than FDU's -8.61. This means on average, they lost every game by more than 8 goals, confirming they were not competitive.
+
+### Comparison with Other Struggling Teams
+
+While other teams like **FDU** (0.077 win_pctg, -8.61 goal differential) and **Xavier** (17.57 goals allowed) also had very poor seasons, La Salle stands out for its complete lack of success (0 wins) combined with being ranked last or second-to-last in fundamental categories like scoring and possession.
+
+### Conclusion and Recommendations for Correction
+
+**Conclusion:** La Salle is unequivocally the team that performed most poorly. Their data shows a systemic failure across offense, defense, and, most critically, the ability to gain possession of the ball.
+
+**Areas for Correction Next Season:**
+
+1.  **Draw Control:** This must be the **number one priority**. Without possession, a team cannot compete. They need to recruit a draw specialist or completely overhaul their strategy at the center circle.
+2.  **Offensive System:** The combination of the league's worst scoring volume and one of the worst shooting percentages suggests the entire offensive scheme needs re-evaluation. They must find ways to generate higher-quality shots.
+3.  **Defensive fundamentals:** While their defense wasn't the absolute worst, it was still a major liability. Improving defensive cohesion and goalkeeping is essential to simply stay in games longer.
+  Expected Answer: Should identify team(s) with lowest win_pctg.
+  Accuracy: 60.0%
+  Tokens Used: 0
+  Attempts: 1
+  Shows Work: False
+
+Question 3 (hard):
+  Question: Which team should receive additional coaching attention next season?
+  LLM Response: Of course. As a sports analytics expert, I will analyze the provided NCAA Division 1 Women's Lacrosse data to identify a team that would most benefit from additional coaching attention.
+
+The best candidate for "additional coaching attention" isn't necessarily the worst team, but rather a team that shows significant potential in some areas while being held back by clear, coachable weaknesses.
+
+Based on the data, my primary recommendation for a team that should receive additional coaching attention next season is **Virginia (ACC)**.
+
+### Primary Recommendation: Virginia (ACC)
+
+**The High-Potential Underachiever**
+
+Virginia presents the classic profile of a team on the cusp of being elite but is fundamentally undermined by one side of the ball. They have a potent, high-level offense but are let down by a porous defense and mediocre possession control. This imbalance suggests that targeted coaching could yield significant results.
+
+**Data-Driven Analysis:**
+
+1.  **Elite Offensive Production:**
+    *   **Goals Per Game:** Virginia scores **14.83 goals per game**. This ranks them 11th out of the 129 teams in this dataset, putting them in the company of top programs like Loyola Maryland (14.86) and Florida (14.86).
+    *   **Shot Percentage:** Their `shot_pctg` is **0.464**, which is also in the upper tier, indicating their offense isn't just high-volume but also efficient.
+
+2.  **Major Defensive Liability:**
+    *   **Goals Allowed Per Game:** The team allows **13.33 goals per game**. This is a significant weakness, ranking them in the bottom 25% of the dataset defensively. For an ACC team with a winning record (0.611), this number is alarmingly high.
+    *   **The Offense/Defense Gap:** The disparity is stark when compared to other top teams. For example, **Boston College** has a similar offensive output (14.22 goals/game) but a much stronger defense (9.17 goals allowed/game), resulting in a far superior win percentage (0.826).
+
+3.  **Mediocre Possession Game:**
+    *   **Draw Percentage:** Virginia's `draw_pctg` is **0.521**. In lacrosse, draw controls are critical for gaining possession. A rate just over 50% means they are essentially in a coin flip to get the ball after a goal. This fails to support their high-powered offense or give their struggling defense a rest. Top teams like Loyola Maryland (0.690) and Notre Dame (0.623) dominate possession, which fuels their success.
+
+**Coaching Prescription:**
+
+Virginia is a prime candidate for coaching intervention because their problems are specific and addressable:
+
+*   **Defensive Schemes & Goalkeeping:** Focused attention on defensive slides, communication, and one-on-one defensive technique could drastically lower their `goals_allowed_per_game`.
+*   **Draw Control Strategy:** Implementing specialized coaching for the draw unit could improve their `draw_pctg` by just a few percentage points, which would translate into several more possessions per game. With their efficient offense, more possessions would directly lead to more wins.
+
+**Conclusion:** Virginia has already proven they can score with the best teams in the country. They are not a lost cause; they are a good team with a fatal flaw. By dedicating resources to fixing their defense and draw control, they could transform from a slightly-above-average team into a national title contender.
+
+---
+
+### Alternative Candidates for Different Coaching Goals
+
+Depending on the objective, other teams also stand out:
+
+**1. For a Complete Foundational Rebuild: La Salle (Atlantic 10)**
+
+*   **The Data:** La Salle has a **0.0 win percentage** and ranks at or near the bottom in every single category:
+    *   `goals_per_game`: 7.0 (3rd worst)
+    *   `goals_allowed_per_game`: 15.6 (12th worst)
+    *   `shot_pctg`: 0.345 (6th worst)
+    *   `draw_pctg`: 0.364 (2nd worst)
+*   **Reasoning:** This team requires attention not for strategic tweaks, but for fundamental skill development, recruiting, and establishing a competitive culture from the ground up.
+
+**2. For Maximizing an Existing Strength: Penn State (Big Ten)**
+
+*   **The Data:** Penn State has a solid defense, allowing only **9.89 goals per game**. However, their offense is extremely inefficient with a `shot_pctg` of **0.374**, one of the lowest for any team with a winning record.
+*   **Reasoning:** They have a strong defensive foundation to build on. Coaching attention focused entirely on offensive strategy—specifically shot selection and creating higher-percentage opportunities—could turn them into a formidable Big Ten opponent. They are winning *in spite* of their offense, which is a clear sign that coaching could unlock their potential.
+  Expected Answer: Should rank teams based on overall efficiency metrics (win_pctg, draw_pctg).
+  Accuracy: 60.0%
+  Tokens Used: 0
+  Attempts: 1
+  Shows Work: False
+
+Question 4 (hard):
+  Question: Given these conferences (ACC, Big Ten, Ivy), which shows strongest potential?
+  LLM Response: Of course. As a sports analytics expert, I can analyze this data to determine which conference demonstrates the strongest potential.
+
+To answer this, "strongest potential" needs to be defined by a few key metrics:
+
+1.  **Top-Tier Dominance:** Which conference has the most elite, championship-caliber teams?
+2.  **Conference Depth:** How strong is the conference from top to bottom? A strong conference has tough competition throughout, not just one or two good teams.
+3.  **Overall Performance:** What are the average performance metrics (win percentage, goal differential) for the conference as a whole?
+
+Let's break down the data for the ACC, Big Ten, and Ivy League.
+
+### Methodology
+
+I will calculate the conference-wide averages for key performance indicators: Win Percentage, Goals Per Game, Goals Allowed Per Game, and most importantly, **Average Goal Differential** (Goals Per Game - Goals Allowed Per Game), which is an excellent indicator of a team's dominance.
+
+---
+
+### Conference-by-Conference Analysis
+
+#### 1. The ACC (Atlantic Coast Conference)
+
+*   **Teams (10):** Notre Dame, Duke, Clemson, North Carolina, Syracuse, Virginia Tech, Virginia, Boston College, Louisville, Pittsburgh.
+*   **Analysis:** The ACC is stacked with powerhouse programs. It boasts several teams with win percentages well over .700 (Syracuse, Boston College, North Carolina, Notre Dame). Syracuse stands out as a top national contender with an elite offense (16.05 GPG) and a high win percentage. The conference has incredible offensive firepower, with six teams averaging over 14 goals per game.
+*   **Averages:**
+    *   **Average Win Pctg:** 0.594
+    *   **Average Goals Per Game:** 13.42
+    *   **Average Goals Allowed Per Game:** 10.82
+    *   **Average Goal Differential:** **+2.60**
+
+#### 2. The Big Ten Conference
+
+*   **Teams (7):** Maryland, Northwestern, Penn St., Johns Hopkins, Michigan, Rutgers, Ohio St.
+*   **Analysis:** The Big Ten is defined by its titan, Northwestern, which has a near-perfect win percentage (0.955) and the highest goals-per-game average in the entire dataset (16.95). However, there is a significant drop-off after the top tier (Northwestern, Maryland, Michigan). The bottom half of the conference is below .500, indicating a top-heavy structure.
+*   **Averages:**
+    *   **Average Win Pctg:** 0.588
+    *   **Average Goals Per Game:** 12.24
+    *   **Average Goals Allowed Per Game:** 10.49
+    *   **Average Goal Differential:** **+1.75**
+
+#### 3. The Ivy League
+
+*   **Teams (8):** Yale, Dartmouth, Penn, Harvard, Brown, Cornell, Columbia, Princeton.
+*   **Analysis:** The Ivy League presents a more balanced profile. Penn and Yale are strong teams with solid defensive numbers. However, the conference lacks the high-end offensive power and dominant win percentages seen in the ACC and Big Ten. Its overall goal differential is neutral, suggesting that while competitive within the league, its teams are less dominant against national competition. The average win percentage for the conference is below .500.
+*   **Averages:**
+    *   **Average Win Pctg:** 0.481
+    *   **Average Goals Per Game:** 12.13
+    *   **Average Goals Allowed Per Game:** 12.15
+    *   **Average Goal Differential:** **-0.02**
+
+---
+
+### Comparative Analysis & Conclusion
+
+Let's put the conference averages side-by-side for a clear comparison.
+
+| Metric | **ACC** | **Big Ten** | **Ivy League** |
+| :--- | :--- | :--- | :--- |
+| **Avg. Win Percentage** | **0.594** | 0.588 | 0.481 |
+| **Avg. Goal Differential** | **+2.60** | +1.75 | -0.02 |
+| **Avg. Goals Per Game** | **13.42** | 12.24 | 12.13 |
+| **Avg. Goals Allowed** | 10.82 | **10.49** | 12.15 |
+| **Teams > .700 Win Pctg**| **4** | 1 | 1 |
+
+### Final Verdict
+
+Based on the data, the **ACC shows the strongest potential.**
+
+Here is the reasoning:
+
+1.  **Elite Depth:** While the Big Ten has the single most dominant team in Northwestern, the ACC has a greater number of elite, high-performing teams (Syracuse, Boston College, North Carolina, Notre Dame). This indicates a much tougher and more competitive conference at the top.
+2.  **Superior Overall Performance:** The ACC leads in average win percentage and, most critically, has a significantly higher average goal differential (+2.60) than the Big Ten (+1.75) and the Ivy League (-0.02). This demonstrates that, on average, an ACC team dominates its opponents more thoroughly than teams from the other two conferences.
+3.  **Offensive Powerhouse:** The ACC is the premier offensive conference of the three, averaging over 13 goals per game as a collective.
+
+In summary, while the Big Ten has an incredible front-runner in Northwestern, the **ACC's combination of multiple championship contenders and superior overall performance metrics** makes it the conference with the strongest potential and the toughest league from top to bottom.
+  Expected Answer: Should reference conference-level averages.
+  Accuracy: 40.0%
+  Tokens Used: 0
+  Attempts: 1
+  Shows Work: False
+
+Question 5 (hard):
+  Question: Analyze the relationship between draw% and win%.
+  LLM Response: Of course. As a sports analytics expert, here is an analysis of the relationship between draw control percentage (draw_pctg) and winning percentage (win_pctg) based on the provided NCAA Division 1 Women's Lacrosse data.
+
+### **Executive Summary**
+
+There is a **strong, positive correlation** between a team's draw control percentage and its winning percentage. Teams that dominate possession by winning the draw tend to win significantly more games. This is because controlling the draw directly translates to more offensive opportunities and limits the opponent's chances to score.
+
+However, while draw control is a primary driver of success, it is not the sole determinant. Elite defensive play and offensive efficiency can allow teams with a lower draw percentage to over-perform, while teams that fail to capitalize on their possessions can under-perform despite a high draw percentage.
+
+---
+
+### **Detailed Analysis**
+
+#### **1. The Dominance of the Top Tier**
+
+A clear pattern emerges when looking at the teams with the highest draw percentages. These teams consistently rank among the most successful in the league.
+
+*   **Top 5 Teams by Draw Percentage:**
+    1.  **Loyola Maryland:** 0.690 draw% -> **0.864 win%**
+    2.  **Notre Dame:** 0.623 draw% -> **0.714 win%**
+    3.  **Richmond:** 0.617 draw% -> **0.810 win%**
+    4.  **Maryland:** 0.616 draw% -> **0.682 win%**
+    5.  **Denver:** 0.616 draw% -> **0.957 win%**
+
+The average winning percentage for the top 5 teams in draw control is an exceptional **0.805**. This group includes Denver, which boasts the highest winning percentage in the entire dataset. This data strongly supports the hypothesis that controlling possession from the center circle is a foundational component of a winning strategy.
+
+#### **2. The Struggle at the Bottom**
+
+Conversely, teams that struggle to win draws almost universally have poor records. Gaining possession is the first step to competing, and these teams consistently start on defense.
+
+*   **Bottom 5 Teams by Draw Percentage:**
+    1.  **Presbyterian:** 0.334 draw% -> **0.353 win%**
+    2.  **La Salle:** 0.364 draw% -> **0.000 win%**
+    3.  **Duquesne:** 0.380 draw% -> **0.125 win%**
+    4.  **Detroit Mercy:** 0.387 draw% -> **0.214 win%**
+    5.  **St. Bonaventure:** 0.393 draw% -> **0.333 win%**
+
+The average winning percentage for the bottom 5 teams in draw control is a dismal **0.205**. The case of La Salle is particularly stark, failing to win a single game with the second-worst draw percentage. This demonstrates that a significant disadvantage in the draw circle creates an almost insurmountable barrier to winning.
+
+#### **3. Key Outliers and Nuances**
+
+While the overall trend is clear, analyzing the outliers provides crucial insight into other factors that drive success.
+
+*   **High-Performing Outlier (Low Draw%, High Win%):**
+    *   **Southern California (USC):** With a `draw_pctg` of **0.489** (ranking in the bottom half of this dataset), USC still managed an elite **0.800 win%**. How? Their success is explained by defensive excellence. Their `goals_allowed_per_game` is just **8.0**, one of the best marks in the nation. USC's strategy is clearly built on creating turnovers and limiting scoring on the few possessions opponents get, proving that an elite defense can compensate for mediocrity in the draw circle.
+
+*   **Under-Performing Outlier (High Draw%, Low Win%):**
+    *   **Duke:** Duke has a very strong `draw_pctg` of **0.588** (7th best in the dataset), yet their `win_pctg` is a subpar **0.444**. This indicates a failure to convert their possession advantage into wins. Looking at their other stats, they allow **11.56** `goals_allowed_per_game`, which is relatively high. This suggests that even when Duke wins the draw, they may be prone to turnovers or are unable to stop their opponents when they do lose possession.
+
+### **Conclusion and Strategic Implications**
+
+The data confirms that **draw control is one of the most critical statistical categories for success in NCAA Women's Lacrosse.**
+
+1.  **Possession is Paramount:** The strong positive correlation between `draw_pctg` and `win_pctg` is undeniable. A team that aims to compete at a high level must prioritize its performance in the draw circle.
+2.  **Recruiting and Development:** Coaches should place a premium on recruiting and developing dominant draw specialists. Investing practice time in draw strategy and technique provides a direct and measurable path to improving a team's winning potential.
+3.  **Draw Control is Not a Silver Bullet:** As the cases of USC and Duke illustrate, what a team does with possession (or without it) is equally important.
+    *   A team that struggles with draws must compensate with elite defense and highly efficient offense (`shot_pctg`).
+    *   A team that excels at draws must still focus on converting those possessions into goals and preventing fast-break scores on the rare occasions they lose the draw.
+
+In summary, while a holistic team approach is necessary to win a championship, this analysis shows that the path to victory most often begins in the center circle.
+  Expected Answer: Should compute correlation between draw_pctg and win_pctg.
+  Accuracy: 0.0%
+  Tokens Used: 0
+  Attempts: 1
+  Shows Work: True
+
+Question 6 (hard):
+  Question: Teams with low draw% tend to lose, right? Analyze this claim.
+  LLM Response: Excellent question. As a sports analytics expert, I can confirm that your intuition is correct. The data provided strongly supports the claim that **teams with a low draw percentage tend to lose, and conversely, teams with a high draw percentage tend to win.**
+
+Possession is paramount in lacrosse, and the draw is the primary way to gain it. Winning the draw gives a team more offensive opportunities while simultaneously denying them to the opponent.
+
+Here is a detailed analysis of the relationship between `draw_pctg` and `win_pctg` based on the dataset.
+
+### Executive Summary
+
+*   There is a **strong, positive correlation** between a team's draw percentage (`draw_pctg`) and its winning percentage (`win_pctg`).
+*   The **top 10 teams** in draw percentage have an average winning percentage of **.813**.
+*   The **bottom 10 teams** in draw percentage have an average winning percentage of just **.245**.
+*   While draw control is a critical driver of success, elite defense or hyper-efficient offense can occasionally help a team overcome a disadvantage at the draw.
+
+---
+
+### 1. Analysis by Tiers: A Tale of Two Extremes
+
+The most compelling evidence comes from comparing the top and bottom performers in draw percentage.
+
+**Top 10 Teams by Draw Percentage**
+
+| Team | draw_pctg | win_pctg |
+| :--- | :--- | :--- |
+| Loyola Maryland | 0.690 | 0.864 |
+| Notre Dame | 0.623 | 0.714 |
+| Richmond | 0.617 | 0.810 |
+| Maryland | 0.616 | 0.682 |
+| Denver | 0.616 | 0.957 |
+| UMBC | 0.593 | 0.571 |
+| Duke | 0.588 | 0.444 |
+| Mercer | 0.586 | 0.850 |
+| Stony Brook | 0.584 | 0.789 |
+| Jacksonville | 0.582 | 0.600 |
+| **Average** | **0.611** | **0.728** |
+
+*   **Observation:** This elite group is packed with winning teams. 7 of the top 10 teams in draw control have a winning percentage of .600 or higher. The group's average `win_pctg` of **.728** is outstanding.
+
+**Bottom 10 Teams by Draw Percentage**
+
+| Team | draw_pctg | win_pctg |
+| :--- | :--- | :--- |
+| St. Bonaventure | 0.393 | 0.333 |
+| Detroit Mercy | 0.387 | 0.214 |
+| Duquesne | 0.380 | 0.125 |
+| La Salle | 0.364 | 0.000 |
+| Presbyterian | 0.334 | 0.353 |
+| Winthrop | 0.429 | 0.250 |
+| Ohio St. | 0.425 | 0.294 |
+| Louisville | 0.424 | 0.294 |
+| Vanderbilt | 0.424 | 0.267 |
+| UMass Lowell | 0.423 | 0.375 |
+| **Average** | **0.398** | **0.251** |
+*(Note: I've compiled the lowest 10 from the provided data for this table)*
+
+*   **Observation:** The contrast is stark. This group is composed entirely of teams with losing records. The average `win_pctg` of **.251** is extremely low. La Salle, with the second-lowest `draw_pctg`, did not win a single game (0.000 `win_pctg`).
+
+---
+
+### 2. Case Studies: Confirming the Rule and Finding the Exception
+
+**Case Study 1: The Dominators (Denver and Loyola Maryland)**
+
+*   **Denver:** Boasts a .616 `draw_pctg` (tied for 4th best) and a phenomenal **.957 `win_pctg`** (2nd highest in the dataset). They pair their draw dominance with an absolutely suffocating defense, allowing a mere **6.22 goals per game** (best in the nation). They win the ball and prevent the other team from scoring when they rarely have it.
+*   **Loyola Maryland:** Leads the nation with a staggering **.690 `draw_pctg`**. This directly translates to an elite **.864 `win_pctg`**. They win possession consistently and are efficient enough to convert those possessions into wins.
+
+**Case Study 2: The Outlier (Southern California)**
+
+Can a team win without dominating the draw? It's difficult, but possible.
+
+*   **Southern California (USC):** USC is a fascinating exception. They have a below-average `draw_pctg` of **.489**, which ranks in the bottom third of this dataset. Despite this significant disadvantage, they have an excellent **.800 `win_pctg`**.
+*   **How do they do it?** Their success comes from world-class defense. They allow only **8.0 goals per game**, the third-best mark in the dataset. USC's strategy appears to be: "We can afford to lose the draw because our defense is so effective at causing turnovers and getting stops, we will get the ball back anyway." This shows an alternative path to victory, but it requires being truly elite in another phase of the game.
+
+### Conclusion
+
+The data provides a clear and decisive answer: **Yes, teams with low draw percentages tend to lose.**
+
+Draw control is arguably the single most important statistical indicator of success in women's lacrosse. It is the engine of possession, and teams that control possession control the game. While outliers like Southern California prove that a team can overcome a weak draw game with exceptional defense, they are the exception, not the rule. For the vast majority of teams, the path to a winning season starts in the center circle.
+  Expected Answer: Should verify or refute correlation using actual data.
+  Accuracy: 60.0%
+  Tokens Used: 0
+  Attempts: 1
+  Shows Work: False
