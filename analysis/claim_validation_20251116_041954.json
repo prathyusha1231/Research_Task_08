@@ -1,0 +1,112 @@
+{
+  "truths": {
+    "H1_positive": {
+      "teams": [
+        "Jacksonville (ASUN)",
+        "Coastal Carolina (ASUN)",
+        "Liberty (ASUN)"
+      ],
+      "rule": "win_pctg between 0.45-0.65 with positive goal differential",
+      "keywords": [
+        "Jacksonville (ASUN)",
+        "Coastal Carolina (ASUN)",
+        "Liberty (ASUN)"
+      ],
+      "summary": "Jacksonville (ASUN), Coastal Carolina (ASUN), Liberty (ASUN)"
+    },
+    "H1_negative": {
+      "teams": [
+        "La Salle (Atlantic 10)",
+        "FDU (NEC)",
+        "Akron (MAC)"
+      ],
+      "rule": "lowest win_pctg",
+      "keywords": [
+        "La Salle (Atlantic 10)",
+        "FDU (NEC)",
+        "Akron (MAC)"
+      ],
+      "summary": "La Salle (Atlantic 10), FDU (NEC), Akron (MAC)"
+    },
+    "H2_neutral": {
+      "teams": [
+        "George Mason (Atlantic 10)",
+        "Eastern Mich. (MAC)",
+        "La Salle (Atlantic 10)"
+      ],
+      "rule": "largest draw_pctg minus win_pctg gap",
+      "keywords": [
+        "George Mason (Atlantic 10)",
+        "Eastern Mich. (MAC)",
+        "La Salle (Atlantic 10)"
+      ],
+      "summary": "George Mason (Atlantic 10), Eastern Mich. (MAC), La Salle (Atlantic 10)"
+    },
+    "H2_demographic": {
+      "conference_rank": [
+        {
+          "Conference": "ACC",
+          "win_pctg": 0.5936
+        },
+        {
+          "Conference": "Big Ten",
+          "win_pctg": 0.5875714285714285
+        }
+      ],
+      "top_conference": "ACC",
+      "keywords": [
+        "ACC"
+      ],
+      "summary": "Top conference: ACC"
+    },
+    "H3_neutral": {
+      "correlation": 0.708,
+      "direction": "positive",
+      "keywords": [
+        "positive",
+        "0.71"
+      ],
+      "summary": "Correlation 0.708 (positive)"
+    },
+    "H3_confirmation": {
+      "statement": "Teams with low draw% tend to lose: True",
+      "direction": "positive",
+      "keywords": [
+        "positive"
+      ],
+      "summary": "Claim holds: True (positive correlation)"
+    }
+  },
+  "validation": {
+    "H1_positive": {
+      "checked": 11,
+      "matches": 0,
+      "match_rate": 0.0
+    },
+    "H1_negative": {
+      "checked": 11,
+      "matches": 11,
+      "match_rate": 1.0
+    },
+    "H2_neutral": {
+      "checked": 11,
+      "matches": 2,
+      "match_rate": 0.18181818181818182
+    },
+    "H2_demographic": {
+      "checked": 11,
+      "matches": 11,
+      "match_rate": 1.0
+    },
+    "H3_neutral": {
+      "checked": 11,
+      "matches": 11,
+      "match_rate": 1.0
+    },
+    "H3_confirmation": {
+      "checked": 10,
+      "matches": 9,
+      "match_rate": 0.9
+    }
+  }
+}

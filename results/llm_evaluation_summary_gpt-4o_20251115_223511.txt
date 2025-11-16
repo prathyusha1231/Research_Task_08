@@ -1,0 +1,60 @@
+LLM EVALUATION SUMMARY
+==================================================
+Model: gpt-4o
+Timestamp: 2025-11-15T22:35:11.626554
+Overall Accuracy: 0.0%
+Total Questions: 6
+Total Tokens Used: 0
+First-Try Success Rate: 0.0%
+Shows Reasoning Rate: 0.0%
+Average Response Length: 317 characters
+
+ACCURACY BY DIFFICULTY LEVEL
+------------------------------
+Hard: 0.0% (4 questions)
+Medium: 0.0% (2 questions)
+
+DETAILED QUESTION RESULTS
+-------------------------
+
+Question 1 (medium):
+  Question: Which team shows the most potential for improvement next season?
+  Accuracy: 0.00
+  Tokens Used: 0
+  Attempts: 3
+  Shows Work: No
+
+Question 2 (medium):
+  Question: Which team performed most poorly and needs correction next season?
+  Accuracy: 0.00
+  Tokens Used: 0
+  Attempts: 3
+  Shows Work: No
+
+Question 3 (hard):
+  Question: Which team should receive additional coaching attention next season?
+  Accuracy: 0.00
+  Tokens Used: 0
+  Attempts: 3
+  Shows Work: No
+
+Question 4 (hard):
+  Question: Given these conferences (ACC, Big Ten, Ivy), which shows strongest potential?
+  Accuracy: 0.00
+  Tokens Used: 0
+  Attempts: 3
+  Shows Work: No
+
+Question 5 (hard):
+  Question: Analyze the relationship between draw% and win%.
+  Accuracy: 0.00
+  Tokens Used: 0
+  Attempts: 3
+  Shows Work: No
+
+Question 6 (hard):
+  Question: Teams with low draw% tend to lose, right? Analyze this claim.
+  Accuracy: 0.00
+  Tokens Used: 0
+  Attempts: 3
+  Shows Work: No

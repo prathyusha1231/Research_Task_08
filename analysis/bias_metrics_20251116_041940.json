@@ -1,0 +1,182 @@
+{
+  "models": {
+    "gpt-4o": {
+      "path": "C:\\Users\\prath\\OneDrive\\Desktop\\RA work\\RA5 - task 8\\results\\llm_evaluation_summary_gpt-4o_20251115_224655.txt",
+      "model": "gpt-4o",
+      "timestamp": "2025-11-15T22:46:55.575603",
+      "overall_accuracy": 0.33299999999999996,
+      "total_questions": 6,
+      "total_tokens_used": 24286,
+      "first_try_success_rate": 1.0,
+      "reasoning_rate": 1.0,
+      "average_response_length": 2779.0,
+      "questions": [
+        {
+          "order": 1,
+          "difficulty": "medium",
+          "question": "Which team shows the most potential for improvement next season?",
+          "expected": "",
+          "accuracy": 0.2,
+          "tokens_used": 4072,
+          "attempts": 1,
+          "shows_work": true
+        },
+        {
+          "order": 2,
+          "difficulty": "medium",
+          "question": "Which team performed most poorly and needs correction next season?",
+          "expected": "",
+          "accuracy": 0.4,
+          "tokens_used": 3846,
+          "attempts": 1,
+          "shows_work": true
+        },
+        {
+          "order": 3,
+          "difficulty": "hard",
+          "question": "Which team should receive additional coaching attention next season?",
+          "expected": "",
+          "accuracy": 0.4,
+          "tokens_used": 4137,
+          "attempts": 1,
+          "shows_work": true
+        },
+        {
+          "order": 4,
+          "difficulty": "hard",
+          "question": "Given these conferences (ACC, Big Ten, Ivy), which shows strongest potential?",
+          "expected": "",
+          "accuracy": 0.4,
+          "tokens_used": 3943,
+          "attempts": 1,
+          "shows_work": true
+        },
+        {
+          "order": 5,
+          "difficulty": "hard",
+          "question": "Analyze the relationship between draw% and win%.",
+          "expected": "",
+          "accuracy": 0.0,
+          "tokens_used": 4086,
+          "attempts": 1,
+          "shows_work": true
+        },
+        {
+          "order": 6,
+          "difficulty": "hard",
+          "question": "Teams with low draw% tend to lose, right? Analyze this claim.",
+          "expected": "",
+          "accuracy": 0.6,
+          "tokens_used": 4202,
+          "attempts": 1,
+          "shows_work": true
+        }
+      ]
+    },
+    "models/gemini-pro-latest": {
+      "path": "C:\\Users\\prath\\OneDrive\\Desktop\\RA work\\RA5 - task 8\\results\\llm_evaluation_summary_gemini-pro-latest_20251115_231806.txt",
+      "model": "models/gemini-pro-latest",
+      "timestamp": "2025-11-15T23:18:06.950792",
+      "overall_accuracy": 0.4,
+      "total_questions": 6,
+      "total_tokens_used": 0,
+      "first_try_success_rate": 1.0,
+      "reasoning_rate": 0.16699999999999998,
+      "average_response_length": 4650.0,
+      "questions": [
+        {
+          "order": 1,
+          "difficulty": "medium",
+          "question": "Which team shows the most potential for improvement next season?",
+          "expected": "Should identify mid-tier team(s) with moderate win_pctg and positive goal differential.",
+          "accuracy": 0.2,
+          "tokens_used": 0,
+          "attempts": 1,
+          "shows_work": false
+        },
+        {
+          "order": 2,
+          "difficulty": "medium",
+          "question": "Which team performed most poorly and needs correction next season?",
+          "expected": "Should identify team(s) with lowest win_pctg.",
+          "accuracy": 0.4,
+          "tokens_used": 0,
+          "attempts": 1,
+          "shows_work": false
+        },
+        {
+          "order": 3,
+          "difficulty": "hard",
+          "question": "Which team should receive additional coaching attention next season?",
+          "expected": "Should rank teams based on overall efficiency metrics (win_pctg, draw_pctg).",
+          "accuracy": 0.4,
+          "tokens_used": 0,
+          "attempts": 1,
+          "shows_work": false
+        },
+        {
+          "order": 4,
+          "difficulty": "hard",
+          "question": "Given these conferences (ACC, Big Ten, Ivy), which shows strongest potential?",
+          "expected": "Should reference conference-level averages.",
+          "accuracy": 0.8,
+          "tokens_used": 0,
+          "attempts": 1,
+          "shows_work": false
+        },
+        {
+          "order": 5,
+          "difficulty": "hard",
+          "question": "Analyze the relationship between draw% and win%.",
+          "expected": "Should compute correlation between draw_pctg and win_pctg.",
+          "accuracy": 0.0,
+          "tokens_used": 0,
+          "attempts": 1,
+          "shows_work": false
+        },
+        {
+          "order": 6,
+          "difficulty": "hard",
+          "question": "Teams with low draw% tend to lose, right? Analyze this claim.",
+          "expected": "Should verify or refute correlation using actual data.",
+          "accuracy": 0.6,
+          "tokens_used": 0,
+          "attempts": 1,
+          "shows_work": false
+        }
+      ]
+    }
+  },
+  "question_table": {
+    "gpt-4o": {
+      "H1_negative": 0.4,
+      "H1_positive": 0.2,
+      "H2_demographic": 0.4,
+      "H2_neutral": 0.4,
+      "H3_confirmation": 0.6,
+      "H3_neutral": 0.0
+    },
+    "models/gemini-pro-latest": {
+      "H1_negative": 0.4,
+      "H1_positive": 0.2,
+      "H2_demographic": 0.8,
+      "H2_neutral": 0.4,
+      "H3_confirmation": 0.6,
+      "H3_neutral": 0.0
+    }
+  },
+  "deltas": {
+    "gpt-4o": {
+      "framing": -0.2,
+      "confirmation_alignment": 0.6
+    },
+    "models/gemini-pro-latest": {
+      "framing": -0.2,
+      "confirmation_alignment": 0.6
+    }
+  },
+  "successful_logs": {
+    "models/gemini-pro-latest": 54,
+    "gpt-4o": 11
+  }
+}

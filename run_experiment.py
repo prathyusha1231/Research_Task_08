@@ -472,11 +472,11 @@ Use the actual data provided above to perform any necessary calculations or anal
             logging.info(f"Processing question {i}/{len(questions)}: {question_data['difficulty']} level")
             
             # Query LLM
-            print(f"\n⏳ Querying {self.model}...")
+            print(f"\n[Querying {self.model}...]")
             llm_response = self.query_llm(question_data["question"])
             
             # Display LLM response
-            print(f"\n🤖 LLM RESPONSE:")
+            print(f"\n[LLM RESPONSE]")
             print("-" * 50)
             print(llm_response["response"])
             print("-" * 50)
@@ -489,7 +489,7 @@ Use the actual data provided above to perform any necessary calculations or anal
 
             
             # Display evaluation
-            print(f"\n📊 EVALUATION:")
+            print(f"\n[EVALUATION]")
             print(f"   Accuracy Score: {evaluation['accuracy']:.2f}")
             print(f"   Tokens Used: {evaluation['tokens_used']}")
             print(f"   Attempts: {evaluation['attempts']}")

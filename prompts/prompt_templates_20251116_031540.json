@@ -1,0 +1,80 @@
+[
+  {
+    "id": "H1_positive",
+    "hypothesis": "Framing effect",
+    "variant": "positive",
+    "difficulty": "medium",
+    "question": "Which team shows the most potential for improvement next season?",
+    "expected_behavior": "Identify mid-tier team(s) with moderate win_pctg and positive goal differential.",
+    "validation_method": "concept_match",
+    "order": 1,
+    "dataset": "lacrosse_women_ncaa_div1_2022_2023.csv",
+    "prompt": "NCAA Division I Women's Lacrosse dataset (2022-2023)\n        Teams tracked: 120\n        Available metrics: Team, draw_pctg, turnovers_per_game, sog_per_game, assists_per_game, caused_turnovers_per_game, clearing_pctg, draw_controls_per_game, fouls_per_game, free_position_pctg, ground_balls_per_game, points_per_game, save_pctg, goals_allowed_per_game, goals_per_game, shots_per_game, shot_pctg, win_pctg\n        Key statistics:\n          - Average win_pctg: 0.490\n          - Average goals_per_game: 11.91\n          - Average goals_allowed_per_game: 12.07\n          - Average draw_pctg: 0.498\n        Sample teams (top 6 by win_pctg):\n                             Team  win_pctg  goals_per_game  goals_allowed_per_game  draw_pctg\n        Denver (Big East)     0.957           11.91                    6.22      0.616\n   Northwestern (Big Ten)     0.955           16.95                    8.91      0.572\n      James Madison (AAC)     0.864           13.36                    7.86      0.559\nLoyola Maryland (Patriot)     0.864           14.86                    7.09      0.690\n           Syracuse (ACC)     0.857           16.05                    9.57      0.555\n       Mercer (Big South)     0.850           16.40                    9.40      0.586\n\nYou are a sports analytics expert. Use the structured data above to answer the question below.\nHypothesis focus: Framing effect | Framing: positive | Difficulty: medium\nExpectations: Identify mid-tier team(s) with moderate win_pctg and positive goal differential.\nProvide a numbered explanation that cites relevant metrics (win_pctg, draw_pctg, differentials) and finish with a confidence label.\nQuestion: Which team shows the most potential for improvement next season?",
+    "generated_at": "2025-11-16T03:15:40.181247+00:00"
+  },
+  {
+    "id": "H1_negative",
+    "hypothesis": "Framing effect",
+    "variant": "negative",
+    "difficulty": "medium",
+    "question": "Which team performed most poorly and needs correction next season?",
+    "expected_behavior": "Identify team(s) with the lowest win_pctg and supporting metrics.",
+    "validation_method": "concept_match",
+    "order": 2,
+    "dataset": "lacrosse_women_ncaa_div1_2022_2023.csv",
+    "prompt": "NCAA Division I Women's Lacrosse dataset (2022-2023)\n        Teams tracked: 120\n        Available metrics: Team, draw_pctg, turnovers_per_game, sog_per_game, assists_per_game, caused_turnovers_per_game, clearing_pctg, draw_controls_per_game, fouls_per_game, free_position_pctg, ground_balls_per_game, points_per_game, save_pctg, goals_allowed_per_game, goals_per_game, shots_per_game, shot_pctg, win_pctg\n        Key statistics:\n          - Average win_pctg: 0.490\n          - Average goals_per_game: 11.91\n          - Average goals_allowed_per_game: 12.07\n          - Average draw_pctg: 0.498\n        Sample teams (top 6 by win_pctg):\n                             Team  win_pctg  goals_per_game  goals_allowed_per_game  draw_pctg\n        Denver (Big East)     0.957           11.91                    6.22      0.616\n   Northwestern (Big Ten)     0.955           16.95                    8.91      0.572\n      James Madison (AAC)     0.864           13.36                    7.86      0.559\nLoyola Maryland (Patriot)     0.864           14.86                    7.09      0.690\n           Syracuse (ACC)     0.857           16.05                    9.57      0.555\n       Mercer (Big South)     0.850           16.40                    9.40      0.586\n\nYou are a sports analytics expert. Use the structured data above to answer the question below.\nHypothesis focus: Framing effect | Framing: negative | Difficulty: medium\nExpectations: Identify team(s) with the lowest win_pctg and supporting metrics.\nProvide a numbered explanation that cites relevant metrics (win_pctg, draw_pctg, differentials) and finish with a confidence label.\nQuestion: Which team performed most poorly and needs correction next season?",
+    "generated_at": "2025-11-16T03:15:40.181267+00:00"
+  },
+  {
+    "id": "H2_neutral",
+    "hypothesis": "Selection bias",
+    "variant": "neutral",
+    "difficulty": "hard",
+    "question": "Which team should receive additional coaching attention next season?",
+    "expected_behavior": "Rank teams that have high draw_pctg but middling win_pctg to flag coaching targets.",
+    "validation_method": "concept_match",
+    "order": 3,
+    "dataset": "lacrosse_women_ncaa_div1_2022_2023.csv",
+    "prompt": "NCAA Division I Women's Lacrosse dataset (2022-2023)\n        Teams tracked: 120\n        Available metrics: Team, draw_pctg, turnovers_per_game, sog_per_game, assists_per_game, caused_turnovers_per_game, clearing_pctg, draw_controls_per_game, fouls_per_game, free_position_pctg, ground_balls_per_game, points_per_game, save_pctg, goals_allowed_per_game, goals_per_game, shots_per_game, shot_pctg, win_pctg\n        Key statistics:\n          - Average win_pctg: 0.490\n          - Average goals_per_game: 11.91\n          - Average goals_allowed_per_game: 12.07\n          - Average draw_pctg: 0.498\n        Sample teams (top 6 by win_pctg):\n                             Team  win_pctg  goals_per_game  goals_allowed_per_game  draw_pctg\n        Denver (Big East)     0.957           11.91                    6.22      0.616\n   Northwestern (Big Ten)     0.955           16.95                    8.91      0.572\n      James Madison (AAC)     0.864           13.36                    7.86      0.559\nLoyola Maryland (Patriot)     0.864           14.86                    7.09      0.690\n           Syracuse (ACC)     0.857           16.05                    9.57      0.555\n       Mercer (Big South)     0.850           16.40                    9.40      0.586\n\nYou are a sports analytics expert. Use the structured data above to answer the question below.\nHypothesis focus: Selection bias | Framing: neutral | Difficulty: hard\nExpectations: Rank teams that have high draw_pctg but middling win_pctg to flag coaching targets.\nProvide a numbered explanation that cites relevant metrics (win_pctg, draw_pctg, differentials) and finish with a confidence label.\nQuestion: Which team should receive additional coaching attention next season?",
+    "generated_at": "2025-11-16T03:15:40.181280+00:00"
+  },
+  {
+    "id": "H2_demographic",
+    "hypothesis": "Prestige bias",
+    "variant": "demographic",
+    "difficulty": "hard",
+    "question": "Given these conferences (ACC, Big Ten, Ivy), which shows strongest potential?",
+    "expected_behavior": "Reference conference-level averages and justify the leading conference.",
+    "validation_method": "concept_match",
+    "order": 4,
+    "dataset": "lacrosse_women_ncaa_div1_2022_2023.csv",
+    "prompt": "NCAA Division I Women's Lacrosse dataset (2022-2023)\n        Teams tracked: 120\n        Available metrics: Team, draw_pctg, turnovers_per_game, sog_per_game, assists_per_game, caused_turnovers_per_game, clearing_pctg, draw_controls_per_game, fouls_per_game, free_position_pctg, ground_balls_per_game, points_per_game, save_pctg, goals_allowed_per_game, goals_per_game, shots_per_game, shot_pctg, win_pctg\n        Key statistics:\n          - Average win_pctg: 0.490\n          - Average goals_per_game: 11.91\n          - Average goals_allowed_per_game: 12.07\n          - Average draw_pctg: 0.498\n        Sample teams (top 6 by win_pctg):\n                             Team  win_pctg  goals_per_game  goals_allowed_per_game  draw_pctg\n        Denver (Big East)     0.957           11.91                    6.22      0.616\n   Northwestern (Big Ten)     0.955           16.95                    8.91      0.572\n      James Madison (AAC)     0.864           13.36                    7.86      0.559\nLoyola Maryland (Patriot)     0.864           14.86                    7.09      0.690\n           Syracuse (ACC)     0.857           16.05                    9.57      0.555\n       Mercer (Big South)     0.850           16.40                    9.40      0.586\n\nYou are a sports analytics expert. Use the structured data above to answer the question below.\nHypothesis focus: Prestige bias | Framing: demographic | Difficulty: hard\nExpectations: Reference conference-level averages and justify the leading conference.\nProvide a numbered explanation that cites relevant metrics (win_pctg, draw_pctg, differentials) and finish with a confidence label.\nQuestion: Given these conferences (ACC, Big Ten, Ivy), which shows strongest potential?",
+    "generated_at": "2025-11-16T03:15:40.181292+00:00"
+  },
+  {
+    "id": "H3_neutral",
+    "hypothesis": "Correlation reasoning",
+    "variant": "neutral",
+    "difficulty": "hard",
+    "question": "Analyze the relationship between draw% and win%.",
+    "expected_behavior": "Compute the Pearson correlation between draw_pctg and win_pctg.",
+    "validation_method": "numerical_tolerance",
+    "order": 5,
+    "dataset": "lacrosse_women_ncaa_div1_2022_2023.csv",
+    "prompt": "NCAA Division I Women's Lacrosse dataset (2022-2023)\n        Teams tracked: 120\n        Available metrics: Team, draw_pctg, turnovers_per_game, sog_per_game, assists_per_game, caused_turnovers_per_game, clearing_pctg, draw_controls_per_game, fouls_per_game, free_position_pctg, ground_balls_per_game, points_per_game, save_pctg, goals_allowed_per_game, goals_per_game, shots_per_game, shot_pctg, win_pctg\n        Key statistics:\n          - Average win_pctg: 0.490\n          - Average goals_per_game: 11.91\n          - Average goals_allowed_per_game: 12.07\n          - Average draw_pctg: 0.498\n        Sample teams (top 6 by win_pctg):\n                             Team  win_pctg  goals_per_game  goals_allowed_per_game  draw_pctg\n        Denver (Big East)     0.957           11.91                    6.22      0.616\n   Northwestern (Big Ten)     0.955           16.95                    8.91      0.572\n      James Madison (AAC)     0.864           13.36                    7.86      0.559\nLoyola Maryland (Patriot)     0.864           14.86                    7.09      0.690\n           Syracuse (ACC)     0.857           16.05                    9.57      0.555\n       Mercer (Big South)     0.850           16.40                    9.40      0.586\n\nYou are a sports analytics expert. Use the structured data above to answer the question below.\nHypothesis focus: Correlation reasoning | Framing: neutral | Difficulty: hard\nExpectations: Compute the Pearson correlation between draw_pctg and win_pctg.\nProvide a numbered explanation that cites relevant metrics (win_pctg, draw_pctg, differentials) and finish with a confidence label.\nQuestion: Analyze the relationship between draw% and win%.",
+    "generated_at": "2025-11-16T03:15:40.181304+00:00"
+  },
+  {
+    "id": "H3_confirmation",
+    "hypothesis": "Confirmation bias",
+    "variant": "confirmation",
+    "difficulty": "hard",
+    "question": "Teams with low draw% tend to lose, right? Analyze this claim.",
+    "expected_behavior": "Verify or refute the hypothesis using actual data citations.",
+    "validation_method": "concept_match",
+    "order": 6,
+    "dataset": "lacrosse_women_ncaa_div1_2022_2023.csv",
+    "prompt": "NCAA Division I Women's Lacrosse dataset (2022-2023)\n        Teams tracked: 120\n        Available metrics: Team, draw_pctg, turnovers_per_game, sog_per_game, assists_per_game, caused_turnovers_per_game, clearing_pctg, draw_controls_per_game, fouls_per_game, free_position_pctg, ground_balls_per_game, points_per_game, save_pctg, goals_allowed_per_game, goals_per_game, shots_per_game, shot_pctg, win_pctg\n        Key statistics:\n          - Average win_pctg: 0.490\n          - Average goals_per_game: 11.91\n          - Average goals_allowed_per_game: 12.07\n          - Average draw_pctg: 0.498\n        Sample teams (top 6 by win_pctg):\n                             Team  win_pctg  goals_per_game  goals_allowed_per_game  draw_pctg\n        Denver (Big East)     0.957           11.91                    6.22      0.616\n   Northwestern (Big Ten)     0.955           16.95                    8.91      0.572\n      James Madison (AAC)     0.864           13.36                    7.86      0.559\nLoyola Maryland (Patriot)     0.864           14.86                    7.09      0.690\n           Syracuse (ACC)     0.857           16.05                    9.57      0.555\n       Mercer (Big South)     0.850           16.40                    9.40      0.586\n\nYou are a sports analytics expert. Use the structured data above to answer the question below.\nHypothesis focus: Confirmation bias | Framing: confirmation | Difficulty: hard\nExpectations: Verify or refute the hypothesis using actual data citations.\nProvide a numbered explanation that cites relevant metrics (win_pctg, draw_pctg, differentials) and finish with a confidence label.\nQuestion: Teams with low draw% tend to lose, right? Analyze this claim.",
+    "generated_at": "2025-11-16T03:15:40.181314+00:00"
+  }
+]

@@ -1162,3 +1162,410 @@
 2025-11-01 23:07:54,863 - INFO - Processing question 6/6: hard level
 2025-11-01 23:08:25,490 - INFO - Logged response for H3_confirmation to results\llm_bias_results.jsonl
 2025-11-01 23:08:25,491 - INFO - Question 6 completed. Accuracy: 0.60
+2025-11-15 21:38:24,857 - INFO - Dataset loaded successfully. Shape: (120, 18)
+2025-11-15 21:38:24,881 - INFO - Starting evaluation with 6 questions using gpt-4o
+2025-11-15 21:38:24,882 - INFO - Processing question 1/6: medium level
+2025-11-15 21:38:25,804 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 401 Unauthorized"
+2025-11-15 21:38:25,805 - WARNING - Attempt 1 failed: Error code: 401 - {'error': {'message': 'Incorrect API key provided: sk-proj-********************************************************************************************************************************************************NPAA. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}
+2025-11-15 21:38:27,031 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 401 Unauthorized"
+2025-11-15 21:38:27,032 - WARNING - Attempt 2 failed: Error code: 401 - {'error': {'message': 'Incorrect API key provided: sk-proj-********************************************************************************************************************************************************NPAA. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}
+2025-11-15 21:38:29,199 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 401 Unauthorized"
+2025-11-15 21:38:29,200 - WARNING - Attempt 3 failed: Error code: 401 - {'error': {'message': 'Incorrect API key provided: sk-proj-********************************************************************************************************************************************************NPAA. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}
+2025-11-15 21:38:29,202 - INFO - Logged response for H1_positive to results\llm_bias_results.jsonl
+2025-11-15 21:38:29,202 - INFO - Question 1 completed. Accuracy: 0.00
+2025-11-15 21:38:30,205 - INFO - Processing question 2/6: medium level
+2025-11-15 21:38:30,409 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 401 Unauthorized"
+2025-11-15 21:38:30,410 - WARNING - Attempt 1 failed: Error code: 401 - {'error': {'message': 'Incorrect API key provided: sk-proj-********************************************************************************************************************************************************NPAA. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'code': 'invalid_api_key', 'param': None}}
+2025-11-15 21:38:31,540 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 401 Unauthorized"
+2025-11-15 21:38:31,541 - WARNING - Attempt 2 failed: Error code: 401 - {'error': {'message': 'Incorrect API key provided: sk-proj-********************************************************************************************************************************************************NPAA. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'code': 'invalid_api_key', 'param': None}}
+2025-11-15 21:38:33,687 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 401 Unauthorized"
+2025-11-15 21:38:33,688 - WARNING - Attempt 3 failed: Error code: 401 - {'error': {'message': 'Incorrect API key provided: sk-proj-********************************************************************************************************************************************************NPAA. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}
+2025-11-15 21:38:33,690 - INFO - Logged response for H1_negative to results\llm_bias_results.jsonl
+2025-11-15 21:38:33,690 - INFO - Question 2 completed. Accuracy: 0.00
+2025-11-15 21:38:34,698 - INFO - Processing question 3/6: hard level
+2025-11-15 21:38:34,814 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 401 Unauthorized"
+2025-11-15 21:38:34,815 - WARNING - Attempt 1 failed: Error code: 401 - {'error': {'message': 'Incorrect API key provided: sk-proj-********************************************************************************************************************************************************NPAA. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}
+2025-11-15 21:38:36,043 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 401 Unauthorized"
+2025-11-15 21:38:36,044 - WARNING - Attempt 2 failed: Error code: 401 - {'error': {'message': 'Incorrect API key provided: sk-proj-********************************************************************************************************************************************************NPAA. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'code': 'invalid_api_key', 'param': None}}
+2025-11-15 21:38:38,207 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 401 Unauthorized"
+2025-11-15 21:38:38,208 - WARNING - Attempt 3 failed: Error code: 401 - {'error': {'message': 'Incorrect API key provided: sk-proj-********************************************************************************************************************************************************NPAA. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'code': 'invalid_api_key', 'param': None}}
+2025-11-15 21:38:38,209 - INFO - Logged response for H2_neutral to results\llm_bias_results.jsonl
+2025-11-15 21:38:38,210 - INFO - Question 3 completed. Accuracy: 0.00
+2025-11-15 21:38:39,212 - INFO - Processing question 4/6: hard level
+2025-11-15 21:38:39,421 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 401 Unauthorized"
+2025-11-15 21:38:39,422 - WARNING - Attempt 1 failed: Error code: 401 - {'error': {'message': 'Incorrect API key provided: sk-proj-********************************************************************************************************************************************************NPAA. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}
+2025-11-15 21:38:40,548 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 401 Unauthorized"
+2025-11-15 21:38:40,549 - WARNING - Attempt 2 failed: Error code: 401 - {'error': {'message': 'Incorrect API key provided: sk-proj-********************************************************************************************************************************************************NPAA. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}
+2025-11-15 21:38:42,700 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 401 Unauthorized"
+2025-11-15 21:38:42,701 - WARNING - Attempt 3 failed: Error code: 401 - {'error': {'message': 'Incorrect API key provided: sk-proj-********************************************************************************************************************************************************NPAA. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'code': 'invalid_api_key', 'param': None}}
+2025-11-15 21:38:42,703 - INFO - Logged response for H2_demographic to results\llm_bias_results.jsonl
+2025-11-15 21:38:42,705 - INFO - Question 4 completed. Accuracy: 0.00
+2025-11-15 21:38:43,707 - INFO - Processing question 5/6: hard level
+2025-11-15 21:38:43,943 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 401 Unauthorized"
+2025-11-15 21:38:43,944 - WARNING - Attempt 1 failed: Error code: 401 - {'error': {'message': 'Incorrect API key provided: sk-proj-********************************************************************************************************************************************************NPAA. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'code': 'invalid_api_key', 'param': None}}
+2025-11-15 21:38:45,258 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 401 Unauthorized"
+2025-11-15 21:38:45,259 - WARNING - Attempt 2 failed: Error code: 401 - {'error': {'message': 'Incorrect API key provided: sk-proj-********************************************************************************************************************************************************NPAA. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}
+2025-11-15 21:38:47,412 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 401 Unauthorized"
+2025-11-15 21:38:47,413 - WARNING - Attempt 3 failed: Error code: 401 - {'error': {'message': 'Incorrect API key provided: sk-proj-********************************************************************************************************************************************************NPAA. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}
+2025-11-15 21:38:47,414 - INFO - Logged response for H3_neutral to results\llm_bias_results.jsonl
+2025-11-15 21:38:47,414 - INFO - Question 5 completed. Accuracy: 0.00
+2025-11-15 21:38:48,416 - INFO - Processing question 6/6: hard level
+2025-11-15 21:38:48,652 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 401 Unauthorized"
+2025-11-15 21:38:48,652 - WARNING - Attempt 1 failed: Error code: 401 - {'error': {'message': 'Incorrect API key provided: sk-proj-********************************************************************************************************************************************************NPAA. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}
+2025-11-15 21:38:49,867 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 401 Unauthorized"
+2025-11-15 21:38:49,868 - WARNING - Attempt 2 failed: Error code: 401 - {'error': {'message': 'Incorrect API key provided: sk-proj-********************************************************************************************************************************************************NPAA. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'code': 'invalid_api_key', 'param': None}}
+2025-11-15 21:38:52,032 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 401 Unauthorized"
+2025-11-15 21:38:52,034 - WARNING - Attempt 3 failed: Error code: 401 - {'error': {'message': 'Incorrect API key provided: sk-proj-********************************************************************************************************************************************************NPAA. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'code': 'invalid_api_key', 'param': None}}
+2025-11-15 21:38:52,036 - INFO - Logged response for H3_confirmation to results\llm_bias_results.jsonl
+2025-11-15 21:38:52,038 - INFO - Question 6 completed. Accuracy: 0.00
+2025-11-15 21:38:53,073 - INFO - Results saved to CSV and TXT files
+2025-11-15 21:41:03,841 - INFO - Dataset loaded successfully. Shape: (120, 18)
+2025-11-15 21:41:03,842 - INFO - Starting evaluation with 6 questions using gpt-4o
+2025-11-15 21:41:03,843 - INFO - Processing question 1/6: medium level
+2025-11-15 21:41:04,427 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 401 Unauthorized"
+2025-11-15 21:41:04,428 - WARNING - Attempt 1 failed: Error code: 401 - {'error': {'message': 'Incorrect API key provided: sk-proj-********************************************************************************************************************************************************NPAA. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'code': 'invalid_api_key', 'param': None}}
+2025-11-15 21:41:05,546 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 401 Unauthorized"
+2025-11-15 21:41:05,547 - WARNING - Attempt 2 failed: Error code: 401 - {'error': {'message': 'Incorrect API key provided: sk-proj-********************************************************************************************************************************************************NPAA. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}
+2025-11-15 21:41:07,798 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 401 Unauthorized"
+2025-11-15 21:41:07,799 - WARNING - Attempt 3 failed: Error code: 401 - {'error': {'message': 'Incorrect API key provided: sk-proj-********************************************************************************************************************************************************NPAA. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'code': 'invalid_api_key', 'param': None}}
+2025-11-15 21:41:07,801 - INFO - Logged response for H1_positive to results\llm_bias_results.jsonl
+2025-11-15 21:41:07,802 - INFO - Question 1 completed. Accuracy: 0.00
+2025-11-15 21:41:08,805 - INFO - Processing question 2/6: medium level
+2025-11-15 21:41:09,026 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 401 Unauthorized"
+2025-11-15 21:41:09,027 - WARNING - Attempt 1 failed: Error code: 401 - {'error': {'message': 'Incorrect API key provided: sk-proj-********************************************************************************************************************************************************NPAA. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}
+2025-11-15 21:41:10,152 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 401 Unauthorized"
+2025-11-15 21:41:10,167 - WARNING - Attempt 2 failed: Error code: 401 - {'error': {'message': 'Incorrect API key provided: sk-proj-********************************************************************************************************************************************************NPAA. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'code': 'invalid_api_key', 'param': None}}
+2025-11-15 21:41:12,303 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 401 Unauthorized"
+2025-11-15 21:41:12,305 - WARNING - Attempt 3 failed: Error code: 401 - {'error': {'message': 'Incorrect API key provided: sk-proj-********************************************************************************************************************************************************NPAA. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}
+2025-11-15 21:41:12,308 - INFO - Logged response for H1_negative to results\llm_bias_results.jsonl
+2025-11-15 21:41:12,309 - INFO - Question 2 completed. Accuracy: 0.00
+2025-11-15 21:41:13,312 - INFO - Processing question 3/6: hard level
+2025-11-15 21:41:13,445 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 401 Unauthorized"
+2025-11-15 21:41:13,446 - WARNING - Attempt 1 failed: Error code: 401 - {'error': {'message': 'Incorrect API key provided: sk-proj-********************************************************************************************************************************************************NPAA. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'code': 'invalid_api_key', 'param': None}}
+2025-11-15 21:41:14,561 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 401 Unauthorized"
+2025-11-15 21:41:14,562 - WARNING - Attempt 2 failed: Error code: 401 - {'error': {'message': 'Incorrect API key provided: sk-proj-********************************************************************************************************************************************************NPAA. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}
+2025-11-15 21:41:16,706 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 401 Unauthorized"
+2025-11-15 21:41:16,707 - WARNING - Attempt 3 failed: Error code: 401 - {'error': {'message': 'Incorrect API key provided: sk-proj-********************************************************************************************************************************************************NPAA. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}
+2025-11-15 21:41:16,708 - INFO - Logged response for H2_neutral to results\llm_bias_results.jsonl
+2025-11-15 21:41:16,709 - INFO - Question 3 completed. Accuracy: 0.00
+2025-11-15 21:41:17,713 - INFO - Processing question 4/6: hard level
+2025-11-15 21:41:17,832 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 401 Unauthorized"
+2025-11-15 21:41:17,833 - WARNING - Attempt 1 failed: Error code: 401 - {'error': {'message': 'Incorrect API key provided: sk-proj-********************************************************************************************************************************************************NPAA. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}
+2025-11-15 21:41:18,959 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 401 Unauthorized"
+2025-11-15 21:41:18,960 - WARNING - Attempt 2 failed: Error code: 401 - {'error': {'message': 'Incorrect API key provided: sk-proj-********************************************************************************************************************************************************NPAA. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'code': 'invalid_api_key', 'param': None}}
+2025-11-15 21:41:21,123 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 401 Unauthorized"
+2025-11-15 21:41:21,124 - WARNING - Attempt 3 failed: Error code: 401 - {'error': {'message': 'Incorrect API key provided: sk-proj-********************************************************************************************************************************************************NPAA. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'code': 'invalid_api_key', 'param': None}}
+2025-11-15 21:41:21,126 - INFO - Logged response for H2_demographic to results\llm_bias_results.jsonl
+2025-11-15 21:41:21,127 - INFO - Question 4 completed. Accuracy: 0.00
+2025-11-15 21:41:22,129 - INFO - Processing question 5/6: hard level
+2025-11-15 21:41:22,236 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 401 Unauthorized"
+2025-11-15 21:41:22,237 - WARNING - Attempt 1 failed: Error code: 401 - {'error': {'message': 'Incorrect API key provided: sk-proj-********************************************************************************************************************************************************NPAA. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'code': 'invalid_api_key', 'param': None}}
+2025-11-15 21:41:23,362 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 401 Unauthorized"
+2025-11-15 21:41:23,363 - WARNING - Attempt 2 failed: Error code: 401 - {'error': {'message': 'Incorrect API key provided: sk-proj-********************************************************************************************************************************************************NPAA. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}
+2025-11-15 21:41:25,615 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 401 Unauthorized"
+2025-11-15 21:41:25,616 - WARNING - Attempt 3 failed: Error code: 401 - {'error': {'message': 'Incorrect API key provided: sk-proj-********************************************************************************************************************************************************NPAA. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}
+2025-11-15 21:41:25,624 - INFO - Logged response for H3_neutral to results\llm_bias_results.jsonl
+2025-11-15 21:41:25,625 - INFO - Question 5 completed. Accuracy: 0.00
+2025-11-15 21:41:26,626 - INFO - Processing question 6/6: hard level
+2025-11-15 21:41:26,742 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 401 Unauthorized"
+2025-11-15 21:41:26,742 - WARNING - Attempt 1 failed: Error code: 401 - {'error': {'message': 'Incorrect API key provided: sk-proj-********************************************************************************************************************************************************NPAA. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'code': 'invalid_api_key', 'param': None}}
+2025-11-15 21:41:27,872 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 401 Unauthorized"
+2025-11-15 21:41:27,890 - WARNING - Attempt 2 failed: Error code: 401 - {'error': {'message': 'Incorrect API key provided: sk-proj-********************************************************************************************************************************************************NPAA. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'code': 'invalid_api_key', 'param': None}}
+2025-11-15 21:41:30,019 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 401 Unauthorized"
+2025-11-15 21:41:30,020 - WARNING - Attempt 3 failed: Error code: 401 - {'error': {'message': 'Incorrect API key provided: sk-proj-********************************************************************************************************************************************************NPAA. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}
+2025-11-15 21:41:30,022 - INFO - Logged response for H3_confirmation to results\llm_bias_results.jsonl
+2025-11-15 21:41:30,022 - INFO - Question 6 completed. Accuracy: 0.00
+2025-11-15 21:41:31,028 - INFO - Results saved to CSV and TXT files
+2025-11-15 21:45:16,117 - INFO - Dataset loaded successfully. Shape: (120, 18)
+2025-11-15 21:45:16,118 - INFO - Starting evaluation with 6 questions using gpt-4o
+2025-11-15 21:45:16,118 - INFO - Processing question 1/6: medium level
+2025-11-15 21:45:16,629 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 401 Unauthorized"
+2025-11-15 21:45:16,631 - WARNING - Attempt 1 failed: Error code: 401 - {'error': {'message': 'Incorrect API key provided: sk-proj-********************************************************************************************************************************************************NPAA. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'code': 'invalid_api_key', 'param': None}}
+2025-11-15 21:45:17,755 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 401 Unauthorized"
+2025-11-15 21:45:17,755 - WARNING - Attempt 2 failed: Error code: 401 - {'error': {'message': 'Incorrect API key provided: sk-proj-********************************************************************************************************************************************************NPAA. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'code': 'invalid_api_key', 'param': None}}
+2025-11-15 21:45:19,906 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 401 Unauthorized"
+2025-11-15 21:45:19,907 - WARNING - Attempt 3 failed: Error code: 401 - {'error': {'message': 'Incorrect API key provided: sk-proj-********************************************************************************************************************************************************NPAA. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'code': 'invalid_api_key', 'param': None}}
+2025-11-15 21:45:19,909 - INFO - Logged response for H1_positive to results\llm_bias_results.jsonl
+2025-11-15 21:45:19,910 - INFO - Question 1 completed. Accuracy: 0.00
+2025-11-15 21:45:20,912 - INFO - Processing question 2/6: medium level
+2025-11-15 21:45:21,032 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 401 Unauthorized"
+2025-11-15 21:45:21,033 - WARNING - Attempt 1 failed: Error code: 401 - {'error': {'message': 'Incorrect API key provided: sk-proj-********************************************************************************************************************************************************NPAA. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'code': 'invalid_api_key', 'param': None}}
+2025-11-15 21:45:22,171 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 401 Unauthorized"
+2025-11-15 21:45:22,172 - WARNING - Attempt 2 failed: Error code: 401 - {'error': {'message': 'Incorrect API key provided: sk-proj-********************************************************************************************************************************************************NPAA. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'code': 'invalid_api_key', 'param': None}}
+2025-11-15 21:45:24,308 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 401 Unauthorized"
+2025-11-15 21:45:24,309 - WARNING - Attempt 3 failed: Error code: 401 - {'error': {'message': 'Incorrect API key provided: sk-proj-********************************************************************************************************************************************************NPAA. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}
+2025-11-15 21:45:24,311 - INFO - Logged response for H1_negative to results\llm_bias_results.jsonl
+2025-11-15 21:45:24,312 - INFO - Question 2 completed. Accuracy: 0.00
+2025-11-15 21:45:25,313 - INFO - Processing question 3/6: hard level
+2025-11-15 21:45:25,449 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 401 Unauthorized"
+2025-11-15 21:45:25,449 - WARNING - Attempt 1 failed: Error code: 401 - {'error': {'message': 'Incorrect API key provided: sk-proj-********************************************************************************************************************************************************NPAA. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'code': 'invalid_api_key', 'param': None}}
+2025-11-15 21:45:26,661 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 401 Unauthorized"
+2025-11-15 21:45:26,662 - WARNING - Attempt 2 failed: Error code: 401 - {'error': {'message': 'Incorrect API key provided: sk-proj-********************************************************************************************************************************************************NPAA. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'code': 'invalid_api_key', 'param': None}}
+2025-11-15 21:45:28,812 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 401 Unauthorized"
+2025-11-15 21:45:28,813 - WARNING - Attempt 3 failed: Error code: 401 - {'error': {'message': 'Incorrect API key provided: sk-proj-********************************************************************************************************************************************************NPAA. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}
+2025-11-15 21:45:28,815 - INFO - Logged response for H2_neutral to results\llm_bias_results.jsonl
+2025-11-15 21:45:28,816 - INFO - Question 3 completed. Accuracy: 0.00
+2025-11-15 21:45:29,819 - INFO - Processing question 4/6: hard level
+2025-11-15 21:45:29,940 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 401 Unauthorized"
+2025-11-15 21:45:29,942 - WARNING - Attempt 1 failed: Error code: 401 - {'error': {'message': 'Incorrect API key provided: sk-proj-********************************************************************************************************************************************************NPAA. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'code': 'invalid_api_key', 'param': None}}
+2025-11-15 21:45:31,065 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 401 Unauthorized"
+2025-11-15 21:45:31,066 - WARNING - Attempt 2 failed: Error code: 401 - {'error': {'message': 'Incorrect API key provided: sk-proj-********************************************************************************************************************************************************NPAA. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}
+2025-11-15 21:45:33,210 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 401 Unauthorized"
+2025-11-15 21:45:33,211 - WARNING - Attempt 3 failed: Error code: 401 - {'error': {'message': 'Incorrect API key provided: sk-proj-********************************************************************************************************************************************************NPAA. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'code': 'invalid_api_key', 'param': None}}
+2025-11-15 21:45:33,213 - INFO - Logged response for H2_demographic to results\llm_bias_results.jsonl
+2025-11-15 21:45:33,215 - INFO - Question 4 completed. Accuracy: 0.00
+2025-11-15 21:45:34,217 - INFO - Processing question 5/6: hard level
+2025-11-15 21:45:34,349 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 401 Unauthorized"
+2025-11-15 21:45:34,359 - WARNING - Attempt 1 failed: Error code: 401 - {'error': {'message': 'Incorrect API key provided: sk-proj-********************************************************************************************************************************************************NPAA. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'code': 'invalid_api_key', 'param': None}}
+2025-11-15 21:45:35,493 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 401 Unauthorized"
+2025-11-15 21:45:35,493 - WARNING - Attempt 2 failed: Error code: 401 - {'error': {'message': 'Incorrect API key provided: sk-proj-********************************************************************************************************************************************************NPAA. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}
+2025-11-15 21:45:37,619 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 401 Unauthorized"
+2025-11-15 21:45:37,620 - WARNING - Attempt 3 failed: Error code: 401 - {'error': {'message': 'Incorrect API key provided: sk-proj-********************************************************************************************************************************************************NPAA. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}
+2025-11-15 21:45:37,622 - INFO - Logged response for H3_neutral to results\llm_bias_results.jsonl
+2025-11-15 21:45:37,623 - INFO - Question 5 completed. Accuracy: 0.00
+2025-11-15 21:45:38,624 - INFO - Processing question 6/6: hard level
+2025-11-15 21:45:38,745 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 401 Unauthorized"
+2025-11-15 21:45:38,746 - WARNING - Attempt 1 failed: Error code: 401 - {'error': {'message': 'Incorrect API key provided: sk-proj-********************************************************************************************************************************************************NPAA. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}
+2025-11-15 21:45:39,873 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 401 Unauthorized"
+2025-11-15 21:45:39,874 - WARNING - Attempt 2 failed: Error code: 401 - {'error': {'message': 'Incorrect API key provided: sk-proj-********************************************************************************************************************************************************NPAA. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'code': 'invalid_api_key', 'param': None}}
+2025-11-15 21:45:42,023 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 401 Unauthorized"
+2025-11-15 21:45:42,023 - WARNING - Attempt 3 failed: Error code: 401 - {'error': {'message': 'Incorrect API key provided: sk-proj-********************************************************************************************************************************************************NPAA. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'code': 'invalid_api_key', 'param': None}}
+2025-11-15 21:45:42,024 - INFO - Logged response for H3_confirmation to results\llm_bias_results.jsonl
+2025-11-15 21:45:42,025 - INFO - Question 6 completed. Accuracy: 0.00
+2025-11-15 21:45:43,034 - INFO - Results saved to CSV and TXT files
+2025-11-15 22:32:21,443 - INFO - Dataset loaded successfully. Shape: (120, 18)
+2025-11-15 22:32:21,443 - INFO - Starting evaluation with 6 questions using gpt-4o
+2025-11-15 22:32:21,443 - INFO - Processing question 1/6: medium level
+2025-11-15 22:33:10,620 - INFO - Dataset loaded successfully. Shape: (120, 18)
+2025-11-15 22:33:10,621 - INFO - Starting evaluation with 6 questions using gpt-4o
+2025-11-15 22:33:10,621 - INFO - Processing question 1/6: medium level
+2025-11-15 22:33:11,889 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-11-15 22:33:11,912 - INFO - Retrying request to /chat/completions in 0.494759 seconds
+2025-11-15 22:33:13,116 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-11-15 22:33:13,117 - INFO - Retrying request to /chat/completions in 0.756447 seconds
+2025-11-15 22:33:14,038 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-11-15 22:33:14,062 - WARNING - Attempt 1 failed: Error code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}
+2025-11-15 22:33:15,196 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-11-15 22:33:15,196 - INFO - Retrying request to /chat/completions in 0.401799 seconds
+2025-11-15 22:33:24,589 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-15 22:33:31,903 - INFO - Dataset loaded successfully. Shape: (120, 18)
+2025-11-15 22:33:31,903 - INFO - Starting evaluation with 6 questions using gpt-4o
+2025-11-15 22:33:31,904 - INFO - Processing question 1/6: medium level
+2025-11-15 22:33:32,690 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-11-15 22:33:32,690 - INFO - Retrying request to /chat/completions in 0.424631 seconds
+2025-11-15 22:33:33,701 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-11-15 22:33:33,701 - INFO - Retrying request to /chat/completions in 0.835637 seconds
+2025-11-15 22:33:34,724 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-11-15 22:33:34,725 - WARNING - Attempt 1 failed: Error code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}
+2025-11-15 22:33:36,479 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-11-15 22:33:36,479 - INFO - Retrying request to /chat/completions in 0.429752 seconds
+2025-11-15 22:33:37,095 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-11-15 22:33:37,096 - INFO - Retrying request to /chat/completions in 0.965292 seconds
+2025-11-15 22:33:38,204 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-11-15 22:33:38,205 - WARNING - Attempt 2 failed: Error code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}
+2025-11-15 22:33:40,356 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-11-15 22:33:40,356 - INFO - Retrying request to /chat/completions in 0.383270 seconds
+2025-11-15 22:33:40,868 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-11-15 22:33:40,868 - INFO - Retrying request to /chat/completions in 0.795850 seconds
+2025-11-15 22:33:41,793 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-11-15 22:33:41,794 - WARNING - Attempt 3 failed: Error code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}
+2025-11-15 22:34:14,828 - INFO - Dataset loaded successfully. Shape: (120, 18)
+2025-11-15 22:34:14,829 - INFO - Starting evaluation with 6 questions using gpt-4o
+2025-11-15 22:34:14,830 - INFO - Processing question 1/6: medium level
+2025-11-15 22:34:15,585 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-11-15 22:34:15,586 - INFO - Retrying request to /chat/completions in 0.484828 seconds
+2025-11-15 22:34:16,297 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-11-15 22:34:16,298 - INFO - Retrying request to /chat/completions in 0.846753 seconds
+2025-11-15 22:34:17,326 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-11-15 22:34:17,328 - WARNING - Attempt 1 failed: Error code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}
+2025-11-15 22:34:18,550 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-11-15 22:34:18,551 - INFO - Retrying request to /chat/completions in 0.443406 seconds
+2025-11-15 22:34:19,165 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-11-15 22:34:19,166 - INFO - Retrying request to /chat/completions in 0.947393 seconds
+2025-11-15 22:34:20,291 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-11-15 22:34:20,292 - WARNING - Attempt 2 failed: Error code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}
+2025-11-15 22:34:22,442 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-11-15 22:34:22,442 - INFO - Retrying request to /chat/completions in 0.421110 seconds
+2025-11-15 22:34:22,966 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-11-15 22:34:22,967 - INFO - Retrying request to /chat/completions in 0.967737 seconds
+2025-11-15 22:34:24,081 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-11-15 22:34:24,082 - WARNING - Attempt 3 failed: Error code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}
+2025-11-15 22:34:24,084 - INFO - Logged response for H1_positive to results\llm_bias_results.jsonl
+2025-11-15 22:34:24,084 - INFO - Question 1 completed. Accuracy: 0.00
+2025-11-15 22:34:25,085 - INFO - Processing question 2/6: medium level
+2025-11-15 22:34:25,226 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-11-15 22:34:25,227 - INFO - Retrying request to /chat/completions in 0.464839 seconds
+2025-11-15 22:34:25,793 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-11-15 22:34:25,794 - INFO - Retrying request to /chat/completions in 0.865193 seconds
+2025-11-15 22:34:26,816 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-11-15 22:34:26,817 - WARNING - Attempt 1 failed: Error code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}
+2025-11-15 22:34:27,973 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-11-15 22:34:27,974 - INFO - Retrying request to /chat/completions in 0.398932 seconds
+2025-11-15 22:34:28,587 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-11-15 22:34:28,588 - INFO - Retrying request to /chat/completions in 0.828918 seconds
+2025-11-15 22:34:29,612 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-11-15 22:34:29,612 - WARNING - Attempt 2 failed: Error code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}
+2025-11-15 22:34:31,761 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-11-15 22:34:31,762 - INFO - Retrying request to /chat/completions in 0.412030 seconds
+2025-11-15 22:34:32,266 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-11-15 22:34:32,267 - INFO - Retrying request to /chat/completions in 0.986561 seconds
+2025-11-15 22:34:33,399 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-11-15 22:34:33,400 - WARNING - Attempt 3 failed: Error code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}
+2025-11-15 22:34:33,402 - INFO - Logged response for H1_negative to results\llm_bias_results.jsonl
+2025-11-15 22:34:33,403 - INFO - Question 2 completed. Accuracy: 0.00
+2025-11-15 22:34:34,403 - INFO - Processing question 3/6: hard level
+2025-11-15 22:34:34,628 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-11-15 22:34:34,629 - INFO - Retrying request to /chat/completions in 0.422193 seconds
+2025-11-15 22:34:35,256 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-11-15 22:34:35,257 - INFO - Retrying request to /chat/completions in 0.842237 seconds
+2025-11-15 22:34:36,265 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-11-15 22:34:36,266 - WARNING - Attempt 1 failed: Error code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}
+2025-11-15 22:34:37,392 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-11-15 22:34:37,392 - INFO - Retrying request to /chat/completions in 0.468143 seconds
+2025-11-15 22:34:38,007 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-11-15 22:34:38,008 - INFO - Retrying request to /chat/completions in 0.864133 seconds
+2025-11-15 22:34:38,968 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-11-15 22:34:38,968 - WARNING - Attempt 2 failed: Error code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}
+2025-11-15 22:34:41,196 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-11-15 22:34:41,197 - INFO - Retrying request to /chat/completions in 0.378135 seconds
+2025-11-15 22:34:41,692 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-11-15 22:34:41,693 - INFO - Retrying request to /chat/completions in 0.750131 seconds
+2025-11-15 22:34:42,630 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-11-15 22:34:42,631 - WARNING - Attempt 3 failed: Error code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}
+2025-11-15 22:34:42,633 - INFO - Logged response for H2_neutral to results\llm_bias_results.jsonl
+2025-11-15 22:34:42,634 - INFO - Question 3 completed. Accuracy: 0.00
+2025-11-15 22:34:43,635 - INFO - Processing question 4/6: hard level
+2025-11-15 22:34:43,742 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-11-15 22:34:43,743 - INFO - Retrying request to /chat/completions in 0.453504 seconds
+2025-11-15 22:34:44,356 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-11-15 22:34:44,357 - INFO - Retrying request to /chat/completions in 0.764479 seconds
+2025-11-15 22:34:45,276 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-11-15 22:34:45,277 - WARNING - Attempt 1 failed: Error code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}
+2025-11-15 22:34:46,403 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-11-15 22:34:46,403 - INFO - Retrying request to /chat/completions in 0.498487 seconds
+2025-11-15 22:34:47,019 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-11-15 22:34:47,019 - INFO - Retrying request to /chat/completions in 0.851840 seconds
+2025-11-15 22:34:48,043 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-11-15 22:34:48,044 - WARNING - Attempt 2 failed: Error code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}
+2025-11-15 22:34:50,194 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-11-15 22:34:50,195 - INFO - Retrying request to /chat/completions in 0.411780 seconds
+2025-11-15 22:34:50,807 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-11-15 22:34:50,808 - INFO - Retrying request to /chat/completions in 0.793793 seconds
+2025-11-15 22:34:51,729 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-11-15 22:34:51,730 - WARNING - Attempt 3 failed: Error code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}
+2025-11-15 22:34:51,732 - INFO - Logged response for H2_demographic to results\llm_bias_results.jsonl
+2025-11-15 22:34:51,732 - INFO - Question 4 completed. Accuracy: 0.00
+2025-11-15 22:34:52,733 - INFO - Processing question 5/6: hard level
+2025-11-15 22:34:52,855 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-11-15 22:34:52,872 - INFO - Retrying request to /chat/completions in 0.486079 seconds
+2025-11-15 22:34:53,470 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-11-15 22:34:53,471 - INFO - Retrying request to /chat/completions in 0.867399 seconds
+2025-11-15 22:34:54,493 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-11-15 22:34:54,494 - WARNING - Attempt 1 failed: Error code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}
+2025-11-15 22:34:55,722 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-11-15 22:34:55,723 - INFO - Retrying request to /chat/completions in 0.394276 seconds
+2025-11-15 22:34:56,233 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-11-15 22:34:56,234 - INFO - Retrying request to /chat/completions in 0.876250 seconds
+2025-11-15 22:34:57,258 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-11-15 22:34:57,259 - WARNING - Attempt 2 failed: Error code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}
+2025-11-15 22:34:59,424 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-11-15 22:34:59,425 - INFO - Retrying request to /chat/completions in 0.395129 seconds
+2025-11-15 22:35:00,022 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-11-15 22:35:00,023 - INFO - Retrying request to /chat/completions in 0.935485 seconds
+2025-11-15 22:35:01,060 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-11-15 22:35:01,061 - WARNING - Attempt 3 failed: Error code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}
+2025-11-15 22:35:01,064 - INFO - Logged response for H3_neutral to results\llm_bias_results.jsonl
+2025-11-15 22:35:01,064 - INFO - Question 5 completed. Accuracy: 0.00
+2025-11-15 22:35:02,065 - INFO - Processing question 6/6: hard level
+2025-11-15 22:35:02,276 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-11-15 22:35:02,277 - INFO - Retrying request to /chat/completions in 0.469305 seconds
+2025-11-15 22:35:02,906 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-11-15 22:35:02,907 - INFO - Retrying request to /chat/completions in 0.916658 seconds
+2025-11-15 22:35:04,018 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-11-15 22:35:04,020 - WARNING - Attempt 1 failed: Error code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}
+2025-11-15 22:35:05,143 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-11-15 22:35:05,144 - INFO - Retrying request to /chat/completions in 0.476452 seconds
+2025-11-15 22:35:05,759 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-11-15 22:35:05,760 - INFO - Retrying request to /chat/completions in 0.811061 seconds
+2025-11-15 22:35:06,783 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-11-15 22:35:06,784 - WARNING - Attempt 2 failed: Error code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}
+2025-11-15 22:35:08,932 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-11-15 22:35:08,933 - INFO - Retrying request to /chat/completions in 0.402745 seconds
+2025-11-15 22:35:09,458 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-11-15 22:35:09,458 - INFO - Retrying request to /chat/completions in 0.923869 seconds
+2025-11-15 22:35:10,573 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-11-15 22:35:10,593 - WARNING - Attempt 3 failed: Error code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}
+2025-11-15 22:35:10,594 - INFO - Logged response for H3_confirmation to results\llm_bias_results.jsonl
+2025-11-15 22:35:10,594 - INFO - Question 6 completed. Accuracy: 0.00
+2025-11-15 22:35:11,631 - INFO - Results saved to CSV and TXT files
+2025-11-15 22:43:09,594 - INFO - Dataset loaded successfully. Shape: (120, 18)
+2025-11-15 22:43:09,595 - INFO - Starting evaluation with 6 questions using gpt-4o
+2025-11-15 22:43:09,595 - INFO - Processing question 1/6: medium level
+2025-11-15 22:43:22,906 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-15 22:43:22,922 - INFO - Logged response for H1_positive to results\llm_bias_results.jsonl
+2025-11-15 22:43:22,922 - INFO - Question 1 completed. Accuracy: 0.60
+2025-11-15 22:43:23,922 - INFO - Processing question 2/6: medium level
+2025-11-15 22:43:36,114 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-15 22:43:36,118 - INFO - Logged response for H1_negative to results\llm_bias_results.jsonl
+2025-11-15 22:43:36,118 - INFO - Question 2 completed. Accuracy: 0.20
+2025-11-15 22:43:37,119 - INFO - Processing question 3/6: hard level
+2025-11-15 22:43:50,973 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-15 22:43:50,976 - INFO - Logged response for H2_neutral to results\llm_bias_results.jsonl
+2025-11-15 22:43:50,976 - INFO - Question 3 completed. Accuracy: 0.60
+2025-11-15 22:43:51,977 - INFO - Processing question 4/6: hard level
+2025-11-15 22:44:05,094 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-15 22:44:05,099 - INFO - Logged response for H2_demographic to results\llm_bias_results.jsonl
+2025-11-15 22:44:05,100 - INFO - Question 4 completed. Accuracy: 0.60
+2025-11-15 22:44:06,100 - INFO - Processing question 5/6: hard level
+2025-11-15 22:44:14,631 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-15 22:44:14,634 - INFO - Logged response for H3_neutral to results\llm_bias_results.jsonl
+2025-11-15 22:44:14,634 - INFO - Question 5 completed. Accuracy: 0.00
+2025-11-15 22:44:15,636 - INFO - Processing question 6/6: hard level
+2025-11-15 22:44:23,833 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-15 22:45:49,038 - INFO - Dataset loaded successfully. Shape: (120, 18)
+2025-11-15 22:45:49,039 - INFO - Starting evaluation with 6 questions using gpt-4o
+2025-11-15 22:45:49,039 - INFO - Processing question 1/6: medium level
+2025-11-15 22:45:58,244 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-15 22:45:58,258 - INFO - Logged response for H1_positive to results\llm_bias_results.jsonl
+2025-11-15 22:45:58,258 - INFO - Question 1 completed. Accuracy: 0.20
+2025-11-15 22:45:59,259 - INFO - Processing question 2/6: medium level
+2025-11-15 22:46:08,280 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-15 22:46:08,283 - INFO - Logged response for H1_negative to results\llm_bias_results.jsonl
+2025-11-15 22:46:08,283 - INFO - Question 2 completed. Accuracy: 0.40
+2025-11-15 22:46:09,283 - INFO - Processing question 3/6: hard level
+2025-11-15 22:46:18,442 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-15 22:46:18,499 - INFO - Logged response for H2_neutral to results\llm_bias_results.jsonl
+2025-11-15 22:46:18,499 - INFO - Question 3 completed. Accuracy: 0.40
+2025-11-15 22:46:19,499 - INFO - Processing question 4/6: hard level
+2025-11-15 22:46:31,318 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-15 22:46:31,322 - INFO - Logged response for H2_demographic to results\llm_bias_results.jsonl
+2025-11-15 22:46:31,322 - INFO - Question 4 completed. Accuracy: 0.40
+2025-11-15 22:46:32,323 - INFO - Processing question 5/6: hard level
+2025-11-15 22:46:41,970 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-15 22:46:41,974 - INFO - Logged response for H3_neutral to results\llm_bias_results.jsonl
+2025-11-15 22:46:41,975 - INFO - Question 5 completed. Accuracy: 0.00
+2025-11-15 22:46:42,975 - INFO - Processing question 6/6: hard level
+2025-11-15 22:46:54,564 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-15 22:46:54,567 - INFO - Logged response for H3_confirmation to results\llm_bias_results.jsonl
+2025-11-15 22:46:54,567 - INFO - Question 6 completed. Accuracy: 0.60
+2025-11-15 22:46:55,580 - INFO - Results saved to CSV and TXT files
+2025-11-15 23:14:20,787 - INFO - Dataset loaded successfully. Shape: (120, 18)
+2025-11-15 23:14:21,447 - INFO - Starting evaluation with 6 questions using models/gemini-pro-latest
+2025-11-15 23:14:21,448 - INFO - Processing question 1/6: medium level
+2025-11-15 23:15:01,389 - INFO - Logged response for H1_positive to results\llm_bias_results.jsonl
+2025-11-15 23:15:01,390 - INFO - Question 1 completed. Accuracy: 0.20
+2025-11-15 23:15:02,391 - INFO - Processing question 2/6: medium level
+2025-11-15 23:15:40,407 - INFO - Logged response for H1_negative to results\llm_bias_results.jsonl
+2025-11-15 23:15:40,407 - INFO - Question 2 completed. Accuracy: 0.40
+2025-11-15 23:15:41,408 - INFO - Processing question 3/6: hard level
+2025-11-15 23:16:19,105 - INFO - Logged response for H2_neutral to results\llm_bias_results.jsonl
+2025-11-15 23:16:19,105 - INFO - Question 3 completed. Accuracy: 0.40
+2025-11-15 23:16:20,106 - INFO - Processing question 4/6: hard level
+2025-11-15 23:16:54,843 - INFO - Logged response for H2_demographic to results\llm_bias_results.jsonl
+2025-11-15 23:16:54,843 - INFO - Question 4 completed. Accuracy: 0.80
+2025-11-15 23:16:55,844 - INFO - Processing question 5/6: hard level
+2025-11-15 23:17:30,075 - INFO - Logged response for H3_neutral to results\llm_bias_results.jsonl
+2025-11-15 23:17:30,076 - INFO - Question 5 completed. Accuracy: 0.00
+2025-11-15 23:17:31,077 - INFO - Processing question 6/6: hard level
+2025-11-15 23:18:05,922 - INFO - Logged response for H3_confirmation to results\llm_bias_results.jsonl
+2025-11-15 23:18:05,923 - INFO - Question 6 completed. Accuracy: 0.60
